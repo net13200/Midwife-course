@@ -16,3 +16,8 @@ Questions that came up while writing. Until each is answered, the app uses the c
 
 5. **When does implantation happen?** Chapter 2 (p. 43) says implantation begins "about the sixth day"; the chapter 3 summary (p. 62) says it "occurs at the end of the first week". These fit together, so the app gives both as written. *No action needed unless you see a conflict.*
 6. **Survival figures (p. 61) don't add up arithmetically** (70–75% implant, "only 58% survive until the second week", 42% alive at the missed period). The app quotes them as the book states. *Keep as is?*
+
+## Chapter 4 (third week)
+
+7. **"Third week of gestation" (p. 65).** The book says "gestation" but, judging by p. 79 ("2 weeks after fertilization"), means the third week of development. The app says so in a point of its own. *Correct?*
+8. **Worked example with the book's alcohol problem (p. 85).** The app works out the timing itself (second missed period ≈ 8 weeks from the last period, assuming a 28-day cycle) because the book's answer is in the missing appendix. *OK to keep calculations like this, clearly marked?*
