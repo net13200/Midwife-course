@@ -68,6 +68,398 @@ const MODULES = [
     ]
   },
   {
+    id: "gameto", unit: 1, src: "EMB", draft: 1, title: "יצירת תאי המין (גמטוגנזה)", pages: "EMB 3–30",
+    concept: {
+      what: "תאי המין, הביצית והזרע, נוצרים מתאי נבט ראשוניים. בדרך הם עוברים מיוזה, שמפחיתה את מספר הכרומוזומים בחצי, ומבשילים. אצל האישה ההבשלה מתחילה לפני הלידה. אצל הגבר היא מתחילה בגיל ההתבגרות.",
+      why: "הביצית ממתינה עשרות שנים באמצע המיוזה. זה מסביר למה הסיכון לחריגות כרומוזומליות עולה עם גיל האם, נושא שמיילדת פוגשת במעקב ההיריון.",
+      c: [{ s: "EMB", p: 29, q: "maturation from primitive germ cell to mature gamete, which is called oogenesis, begins before birth" }, { s: "EMB", p: 21, q: "primary oocytes are vulnerable to damage as they age" }]
+    },
+    lesson: [
+      { h: "תאי נבט ראשוניים", covers: ["Gametogenesis: Conversion of Germ Cells Into Male and Female Gametes", "Primordial Germ Cells", "Primordial Germ Cells (PGCs) and Teratomas"], pts: [
+        { t: "ההתפתחות מתחילה בהפריה (fertilization). בהפריה מתאחדים תא הזרע (sperm) והביצית (oocyte), ונוצרת זיגוטה (zygote).", c: [{ s: "EMB", p: 3, q: "unite to give rise to a zygote" }] },
+        { t: "תאי המין (gametes) מתפתחים מתאי נבט ראשוניים (PGCs, primordial germ cells).", c: [{ s: "EMB", p: 3, q: "Gametes are derived from primordial germ cells" }] },
+        { t: "תאי הנבט הראשוניים נוצרים באפיבלסט (epiblast) בשבוע השני, ועוברים לדופן שק החלמון (yolk sac).", c: [{ s: "EMB", p: 3, q: "formed in the epiblast during the second week" }, { s: "EMB", p: 4, fig: "1.1" }] },
+        { t: "בשבוע הרביעי הם מתחילים לנדוד משק החלמון אל בלוטות המין המתפתחות (gonads). הם מגיעים אליהן בסוף השבוע החמישי. השבועות נספרים מההפריה.", c: [{ s: "EMB", p: 3, q: "During the fourth week these cells begin to migrate" }] },
+        { t: "בזמן הנדידה, וגם אחרי ההגעה לבלוטת המין, מספרם גדל בחלוקות מיטוטיות.", c: [{ s: "EMB", p: 3, q: "Mitotic divisions increase their number" }] },
+        { t: "לקראת ההפריה עוברים תאי הנבט גמטוגנזה (gametogenesis). היא כוללת מיוזה (meiosis), שמפחיתה את מספר הכרומוזומים, והתמיינות תאית (cytodifferentiation), שמשלימה את ההבשלה.", c: [{ s: "EMB", p: 3, q: "germ cells undergo gametogenesis, which includes meiosis" }] },
+        { t: "טרטומות (teratomas) הן גידולים שמקורם שנוי במחלוקת. לרוב יש בהן רקמות מגוונות, כמו עצם, שיער, שריר ואפיתל מעי.", c: [{ s: "EMB", p: 3, q: "Teratomas are tumors of disputed origin" }] },
+        { t: "לפי ההשערה, טרטומה נובעת מתא גזע פלוריפוטנטי (pluripotent stem cell). תא כזה יכול להתמיין לכל אחת משלוש שכבות הנבט (germ layers) או לתוצריהן.", c: [{ s: "EMB", p: 3, q: "arise from a pluripotent stem cell" }] },
+        { t: "חלק מהטרטומות אולי נובעות מתאי נבט ראשוניים שסטו ממסלול הנדידה. מקור אפשרי נוסף: תאי אפיבלסט שנודדים דרך הפס הראשוני (primitive streak) בזמן הגסטרולציה (gastrulation).", c: [{ s: "EMB", p: 4, q: "strayed from their normal migratory paths" }] }
+      ] },
+      { h: "כרומוזומים וחלוקה מיטוטית", covers: ["The Chromosome Theory of Inheritance", "MITOSIS"], pts: [
+        { t: "תכונות האדם נקבעות בגנים (genes) שעל הכרומוזומים (chromosomes). את הכרומוזומים יורשים מהאב ומהאם.", c: [{ s: "EMB", p: 4, q: "determined by specific genes on chromosomes" }] },
+        { t: "לפי הספר, לאדם כ־35,000 גנים על 46 כרומוזומים. גנים על אותו כרומוזום נוטים לעבור בתורשה יחד, ולכן נקראים גנים צמודים (linked genes).", c: [{ s: "EMB", p: 4, q: "approximately 35,000 genes on 46 chromosomes" }] },
+        { t: "בתאי הגוף (somatic cells) הכרומוזומים מסודרים ב־23 זוגות הומולוגיים (homologous). זה המספר הדיפלואידי (diploid): 46.", c: [{ s: "EMB", p: 4, q: "23 homologous pairs to form the diploid number of 46" }] },
+        { t: "22 זוגות הם אוטוזומים (autosomes). זוג אחד הוא זוג כרומוזומי המין (sex chromosomes): XX אצל נקבה גנטית, XY אצל זכר גנטי.", c: [{ s: "EMB", p: 4, q: "If the sex pair is XX, the individual is genetically female" }] },
+        { t: "כרומוזום אחד מכל זוג מגיע מהביצית, והשני מתא הזרע. לכן בכל תא מין יש 23 כרומוזומים, המספר ההפלואידי (haploid). ההפריה מחזירה את המספר ל־46.", c: [{ s: "EMB", p: 5, q: "each gamete contains a haploid number of 23 chromosomes" }] },
+        { t: "מיטוזה (mitosis) היא חלוקה של תא אחד לשני תאי בת זהים לו מבחינה גנטית. כל תא בת מקבל את כל 46 הכרומוזומים.", c: [{ s: "EMB", p: 5, q: "giving rise to two daughter cells that are genetically identical" }, { s: "EMB", p: 5, fig: "1.2" }] },
+        { t: "לפני המיטוזה כל כרומוזום משכפל את ה־DNA שלו (deoxyribonucleic acid, חומצה דאוקסיריבונוקלאית).", c: [{ s: "EMB", p: 5, q: "each chromosome replicates its deoxyribonucleic acid" }] },
+        { t: "פרופאזה (prophase): הכרומוזומים מתפתלים ומתעבים. כל כרומוזום בנוי משתי כרומטידות (chromatids) המחוברות בצנטרומר (centromere).", c: [{ s: "EMB", p: 5, q: "these events mark the beginning of prophase" }] },
+        { t: "פרומטפאזה (prometaphase): רק בשלב זה אפשר להבחין בכרומטידות.", c: [{ s: "EMB", p: 5, q: "only at prometaphase do the chromatids become distinguishable" }] },
+        { t: "מטפאזה (metaphase): הכרומוזומים מסתדרים במישור המשווני. סיבים זעירים (microtubules) מחברים כל צנטרומר לצנטריול (centriole), ויוצרים את הכישור המיטוטי (mitotic spindle).", c: [{ s: "EMB", p: 5, q: "During metaphase the chromosomes line up in the equatorial plane" }, { s: "EMB", p: 6, q: "forming the mitotic spindle" }] },
+        { t: "אנאפאזה (anaphase): הצנטרומר מתחלק, והכרומטידות נודדות לקטבים מנוגדים.", c: [{ s: "EMB", p: 6, q: "marking the beginning of anaphase" }] },
+        { t: "טלופאזה (telophase): הכרומוזומים מתארכים, מעטפת הגרעין נבנית מחדש, והציטופלזמה מתחלקת. לכל תא בת אותו מספר כרומוזומים כמו לתא האם.", c: [{ s: "EMB", p: 6, q: "the nuclear envelope reforms, and the cytoplasm divides" }] }
+      ] },
+      { h: "מיוזה: חצי ממספר הכרומוזומים", fig: "meiosis", covers: ["MEIOSIS", "Crossover", "Polar Bodies"], pts: [
+        { t: "מיוזה (meiosis) היא החלוקה שיוצרת את תאי המין. יש בה שתי חלוקות, מיוזה I ומיוזה II, ובסופן 23 כרומוזומים בכל תא.", c: [{ s: "EMB", p: 6, q: "Meiosis requires two cell divisions" }, { s: "EMB", p: 7, fig: "1.3" }] },
+        { t: "בתחילת מיוזה I התאים משכפלים את ה־DNA. כל אחד מ־46 הכרומוזומים בנוי עכשיו משתי כרומטידות אחיות (sister chromatids).", c: [{ s: "EMB", p: 6, q: "each of the 46 chromosomes is duplicated into sister chromatids" }] },
+        { t: "ההבדל ממיטוזה: הכרומוזומים ההומולוגיים מסתדרים בזוגות. התהליך נקרא סינפסיס (synapsis). ההתאמה מדויקת, נקודה מול נקודה, חוץ מצירוף XY.", c: [{ s: "EMB", p: 6, q: "a process called synapsis" }] },
+        { t: "במיוזה I נפרדים בני הזוג ההומולוגיים לשני תאי בת. במיוזה II נפרדות הכרומטידות האחיות.", c: [{ s: "EMB", p: 6, q: "Shortly thereafter meiosis II separates sister chromatids" }] },
+        { t: "שחלוף (crossover) הוא החלפת קטעי כרומטידות בין כרומוזומים הומולוגיים בזוג. זה אירוע מרכזי במיוזה I.", c: [{ s: "EMB", p: 6, q: "Crossovers, critical events in meiosis I" }] },
+        { t: "בנקודת ההחלפה נוצר לזמן קצר מבנה דמוי X, הכיאזמה (chiasma). בכל חלוקת מיוזה I יש כ־30 עד 40 שחלופים, אחד או שניים בכל כרומוזום.", c: [{ s: "EMB", p: 6, q: "an X-like structure, a chiasma" }] },
+        { t: "תוצאות המיוזה: מגוון גנטי גדל, בזכות השחלוף ובזכות חלוקה אקראית של הכרומוזומים ההומולוגיים לתאי הבת. בכל תא מין יש מספר הפלואידי, וכך ההפריה מחזירה את המספר ל־46.", c: [{ s: "EMB", p: 6, q: "genetic variability is enhanced through crossover" }] },
+        { t: "אצל האישה: ביצית ראשונית (primary oocyte) אחת נותנת ארבעה תאי בת, בכל אחד 22 כרומוזומים ועוד X. רק אחד מהם מבשיל לביצית. שלושת האחרים הם גופיפי קוטב (polar bodies): הם מקבלים מעט ציטופלזמה ומתנוונים.", c: [{ s: "EMB", p: 6, q: "the other three, the polar bodies" }, { s: "EMB", p: 8, fig: "1.4" }] },
+        { t: "אצל הגבר: זרעון ראשוני (primary spermatocyte) אחד נותן ארבעה תאי בת, שניים עם 22 ועוד X ושניים עם 22 ועוד Y. כל הארבעה מבשילים לתאי מין.", c: [{ s: "EMB", p: 7, q: "all four develop into mature gametes" }] }
+      ] },
+      { h: "הבשלת הביצית (אווגנזה)", fig: "oolife", covers: ["Morphological Changes During Maturation of the Gametes", "OOGENESIS", "Maturation of Oocytes Begins Before Birth", "Maturation of Oocytes Continues at Puberty"], pts: [
+        { t: "אצל נקבה גנטית, תאי הנבט הראשוניים שהגיעו לשחלה מתמיינים לאווגוניה (oogonia).", c: [{ s: "EMB", p: 18, q: "they differentiate into oogonia" }] },
+        { t: "האווגוניה מתחלקים במיטוזה. בסוף החודש השלישי הם מסודרים באשכולות, מוקפים שכבת תאי אפיתל שטוחים. התאים השטוחים נקראים תאי זקיק (follicular cells), ומקורם באפיתל שמכסה את השחלה.", c: [{ s: "EMB", p: 20, q: "known as follicular cells, originate from surface epithelium" }] },
+        { t: "חלק מהאווגוניה עוצרים את החלוקה בפרופאזה של מיוזה I והופכים לביציות ראשוניות (primary oocytes).", c: [{ s: "EMB", p: 20, q: "arrest their cell division in prophase of meiosis I and form primary oocytes" }] },
+        { t: "בחודש החמישי של ההתפתחות לפני הלידה מגיע מספר תאי הנבט בשחלה לשיא, כ־7 מיליון לפי ההערכה. אז מתחיל מוות תאי, ותאים רבים מתנוונים (אטרזיה, atresia).", c: [{ s: "EMB", p: 20, q: "estimated at 7 million" }] },
+        { t: "עד החודש השביעי רוב האווגוניה מתנוונים. כל הביציות הראשוניות ששרדו נמצאות בפרופאזה של מיוזה I.", c: [{ s: "EMB", p: 20, q: "By the seventh month, the majority of oogonia have degenerated" }] },
+        { t: "ביצית ראשונית עם שכבת התאים השטוחים שסביבה נקראת זקיק קדמון (primordial follicle).", c: [{ s: "EMB", p: 20, q: "is known as a primordial follicle" }] },
+        { t: "סמוך ללידה הביציות הראשוניות נכנסות לשלב הדיפלוטן (diplotene stage), שלב מנוחה בתוך הפרופאזה. הן לא מסיימות את מיוזה I לפני גיל ההתבגרות.", c: [{ s: "EMB", p: 21, q: "they enter the diplotene stage" }] },
+        { t: "ככל הנראה העצירה נגרמת מחומר שמפרישים תאי הזקיק: מעכב הבשלת הביצית (OMI, oocyte maturation inhibitor).", c: [{ s: "EMB", p: 21, q: "oocyte maturation inhibitor (OMI)" }] },
+        { t: "מספר הביציות הראשוניות בלידה מוערך ב־700,000 עד 2 מיליון. בילדות רובן מתנוונות. בתחילת ההתבגרות נותרות כ־400,000, ופחות מ־500 ישתחררו בביוץ.", c: [{ s: "EMB", p: 21, q: "700,000 to 2 million" }, { s: "EMB", p: 21, q: "fewer than 500 will be ovulated" }] },
+        { t: "ביציות שמבשילות מאוחר בחיים חיכו בשלב הדיפלוטן 40 שנה ויותר. הסיכון ללדת ילד עם חריגות כרומוזומליות עולה עם גיל האם. לפי הספר, זה מראה שהביציות הראשוניות פגיעות לנזק עם הזמן.", c: [{ s: "EMB", p: 21, q: "primary oocytes are vulnerable to damage as they age" }] },
+        { t: "מגיל ההתבגרות נשמר מאגר של זקיקים גדלים. בכל חודש 15 עד 20 זקיקים מהמאגר מתחילים להבשיל. הם עוברים שלושה שלבים: ראשוני או טרום־חללי (primary, preantral); משני או חללי (secondary, antral; נקרא גם vesicular או Graafian); וטרום־ביוצי (preovulatory).", c: [{ s: "EMB", p: 21, q: "Each month, 15 to 20 follicles" }] },
+        { t: "סתירה בספר: בסיכום הפרק כתוב שזקיקים מתחילים לגדול \"בכל יום\", ולא \"בכל חודש\". האפליקציה מציגה את שני הנוסחים עד להבהרה.", c: [{ s: "EMB", p: 29, q: "everyday 15 to 20 follicles begin to grow" }, { s: "EMB", p: 21, q: "Each month, 15 to 20 follicles" }] },
+        { t: "השלב החללי הוא הארוך ביותר. השלב הטרום־ביוצי נמשך כ־37 שעות לפני הביוץ.", c: [{ s: "EMB", p: 21, q: "approximately 37 hours before ovulation" }] },
+        { t: "זקיק ראשוני (primary follicle): תאי הזקיק הופכים מקוביים ומתרבים לשכבה רב־שכבתית של תאי גרנולוזה (granulosa cells).", c: [{ s: "EMB", p: 21, q: "stratified epithelium of granulosa cells" }, { s: "EMB", p: 21, fig: "1.18" }] },
+        { t: "תאי הגרנולוזה והביצית מפרישים שכבת גליקופרוטאינים סביב הביצית: הזונה פלוצידה (zona pellucida).", c: [{ s: "EMB", p: 23, q: "forming the zona pellucida" }] },
+        { t: "תאי הסטרומה שמסביב יוצרים את התקה (theca folliculi). היא מתארגנת לשכבה פנימית מפרישה, התקה הפנימית (theca interna), ולקופסית סיבית חיצונית, התקה החיצונית (theca externa).", c: [{ s: "EMB", p: 23, q: "the theca interna, and an outer" }] },
+        { t: "שלוחות של תאי הזקיק חוצות את הזונה פלוצידה ונשזרות בבליטות קרום הביצית. הן חשובות להעברת חומרים מתאי הזקיק לביצית.", c: [{ s: "EMB", p: 23, q: "important for transport of materials from" }] },
+        { t: "חללים מלאי נוזל בין תאי הגרנולוזה מתאחדים לחלל אחד, האנטרום (antrum). מעכשיו זה זקיק משני (secondary follicle). תאי הגרנולוזה שסביב הביצית יוצרים את הקומולוס אופורוס (cumulus oophorus).", c: [{ s: "EMB", p: 23, q: "Coalescence of these spaces forms the antrum" }, { s: "EMB", p: 22, fig: "1.19" }] },
+        { t: "בהבשלה מלאה הזקיק המשני יכול להגיע לקוטר של 25 מ\"מ ויותר.", c: [{ s: "EMB", p: 23, q: "may be 25 mm or more in diameter" }] },
+        { t: "בכל מחזור שחלתי מתחילים להתפתח כמה זקיקים, אבל בדרך כלל רק אחד מגיע להבשלה מלאה. האחרים מתנוונים.", c: [{ s: "EMB", p: 23, q: "usually only one reaches full maturity" }] },
+        { t: "כשהזקיק המשני בשל, עלייה חדה בהורמון המחלמן (LH, luteinizing hormone) מתחילה את שלב הגדילה הטרום־ביוצי. מיוזה I מסתיימת.", c: [{ s: "EMB", p: 23, q: "a surge in luteinizing hormone (LH) induces the preovulatory growth phase" }] },
+        { t: "נוצרים שני תאים לא שווים. הביצית המשנית (secondary oocyte) מקבלת את רוב הציטופלזמה. גופיף הקוטב הראשון (first polar body) כמעט לא מקבל. הוא שוכן בין הזונה פלוצידה לקרום הביצית, במרווח הפריוויטליני (perivitelline space).", c: [{ s: "EMB", p: 23, q: "One cell, the secondary oocyte, receives most of the cytoplasm" }, { s: "EMB", p: 24, q: "in the perivitelline space" }, { s: "EMB", p: 23, fig: "1.20" }] },
+        { t: "הביצית נכנסת למיוזה II ונעצרת במטפאזה, כ־3 שעות לפני הביוץ. מיוזה II מסתיימת רק אם הביצית מופרית. אחרת התא מתנוון כ־24 שעות אחרי הביוץ.", c: [{ s: "EMB", p: 24, q: "arrests in metaphase approximately 3 hours before ovulation" }, { s: "EMB", p: 24, q: "degenerates approximately 24 hours after ovulation" }] }
+      ] },
+      { h: "הבשלת הזרע (ספרמטוגנזה)", covers: ["SPERMATOGENESIS", "Maturation of Sperm Begins at Puberty", "Spermiogenesis"], pts: [
+        { t: "ספרמטוגנזה (spermatogenesis) מתחילה בגיל ההתבגרות. היא כוללת את כל השלבים שבהם ספרמטוגוניה (spermatogonia) הופכים לתאי זרע בשלים (spermatozoa).", c: [{ s: "EMB", p: 24, q: "Spermatogenesis, which begins at puberty" }] },
+        { t: "בלידה נמצאים תאי הנבט בחבלי המין (sex cords) של האשך, מוקפים תאים תומכים. התאים התומכים הופכים לתאי סרטולי (Sertoli cells).", c: [{ s: "EMB", p: 24, q: "become sustentacular cells, or Sertoli cells" }] },
+        { t: "מעט לפני ההתבגרות נפתח חלל בחבלי המין, והם הופכים לצינוריות מייצרות הזרע (seminiferous tubules). באותו זמן נוצרים תאי גזע של ספרמטוגוניה.", c: [{ s: "EMB", p: 24, q: "become the seminiferous tubules" }] },
+        { t: "מתאי הגזע יוצאים במרווחים קבועים ספרמטוגוניה מסוג A. ייצורם הוא תחילת הספרמטוגנזה. החלוקה האחרונה שלהם יוצרת ספרמטוגוניה מסוג B, ואלה מתחלקים לזרעונים ראשוניים (primary spermatocytes).", c: [{ s: "EMB", p: 24, q: "form type A spermatogonia" }, { s: "EMB", p: 25, fig: "1.22" }] },
+        { t: "לזרעונים הראשוניים פרופאזה ארוכה, 22 יום. אחריה מיוזה I מסתיימת מהר ונוצרים זרעונים משניים (secondary spermatocytes). במיוזה II הם יוצרים ספרמטידות (spermatids) הפלואידיות.", c: [{ s: "EMB", p: 26, q: "prolonged prophase (22 days)" }, { s: "EMB", p: 26, fig: "1.23" }] },
+        { t: "חלוקת הציטופלזמה אינה מושלמת לאורך כל הדרך. לכן הצאצאים של ספרמטוגוניום אחד מסוג A מחוברים בגשרים ציטופלזמיים, ויוצרים שבט (clone) של תאים.", c: [{ s: "EMB", p: 26, q: "joined by cytoplasmic bridges" }] },
+        { t: "תאי הנבט שקועים בשקעים של תאי סרטולי. תאי סרטולי תומכים בהם ומגינים עליהם, משתתפים בהזנתם ועוזרים לשחרר את תאי הזרע הבשלים.", c: [{ s: "EMB", p: 26, q: "Sertoli cells support and protect the germ cells" }, { s: "EMB", p: 27, fig: "1.24" }] },
+        { t: "ויסות: LH מבלוטת יותרת המוח נקשר לתאי ליידיג (Leydig cells) ומגרה ייצור טסטוסטרון (testosterone). הטסטוסטרון נקשר לתאי סרטולי ומקדם ספרמטוגנזה.", c: [{ s: "EMB", p: 26, q: "LH binds to receptors on Leydig cells" }] },
+        { t: "גם ההורמון מגרה הזקיק (FSH, follicle stimulating hormone) חיוני. הוא נקשר לתאי סרטולי ומגרה ייצור נוזל אשכי וחלבוני קולטן לאנדרוגן.", c: [{ s: "EMB", p: 26, q: "Follicle stimulating hormone (FSH) is also essential" }] },
+        { t: "ספרמיוגנזה (spermiogenesis) היא הפיכת הספרמטידות לתאי זרע. היא כוללת ארבעה שינויים: יצירת האקרוזום (acrosome), דחיסת הגרעין, יצירת צוואר, חלק אמצעי וזנב, והשלת רוב הציטופלזמה.", c: [{ s: "EMB", p: 26, q: "transformation of spermatids into spermatozoa is spermiogenesis" }, { s: "EMB", p: 28, fig: "1.25" }] },
+        { t: "האקרוזום מכסה חצי משטח הגרעין. יש בו אנזימים שעוזרים לחדור לביצית ולשכבות שסביבה בזמן ההפריה.", c: [{ s: "EMB", p: 26, q: "covers half of the nuclear surface and contains enzymes" }] },
+        { t: "באדם, ההתפתחות מספרמטוגוניום לתא זרע בשל נמשכת כ־64 יום.", c: [{ s: "EMB", p: 26, q: "approximately 64 days" }] },
+        { t: "תאי הזרע הבשלים נדחפים מהצינוריות אל יותרת האשך (epididymis). בהתחלה הם כמעט לא נעים. את התנועתיות המלאה הם רוכשים ביותרת האשך.", c: [{ s: "EMB", p: 26, q: "spermatozoa obtain full motility in the epididymis" }] }
+      ] },
+      { h: "תאי מין חריגים", covers: ["Abnormal Gametes"], pts: [
+        { t: "לפעמים בזקיק אחד יש שתיים או שלוש ביציות ראשוניות. הן עשויות לתת תאומים או שלישיות, אבל בדרך כלל הן מתנוונות לפני ההבשלה.", c: [{ s: "EMB", p: 27, q: "two or three clearly distinguishable primary oocytes" }, { s: "EMB", p: 28, fig: "1.26" }] },
+        { t: "לעתים נדירות יש בביצית ראשונית אחת שניים או שלושה גרעינים. ביציות כאלה מתות לפני ההבשלה.", c: [{ s: "EMB", p: 27, q: "binucleated or trinucleated oocytes die before" }] },
+        { t: "תאי זרע חריגים שכיחים: עד 10% מתאי הזרע עם פגם נראה לעין. הראש או הזנב חריגים, התאים ענקיים או גמדיים, ולפעמים מחוברים זה לזה.", c: [{ s: "EMB", p: 27, q: "up to 10% of all spermatozoa have observable defects" }] },
+        { t: "לתאי זרע עם מבנה חריג אין תנועתיות תקינה, וכנראה הם לא מפרים ביציות.", c: [{ s: "EMB", p: 27, q: "lack normal motility and probably do not fertilize oocytes" }] }
+      ] },
+      { h: "סיכום ושאלות לתרגול", covers: ["Summary", "Problems to Solve"], pts: [
+        { t: "תאי הנבט הראשוניים מגיעים לבלוטת המין בסוף השבוע החמישי. לקראת ההפריה הם עוברים מיוזה והתמיינות.", c: [{ s: "EMB", p: 28, q: "undergo gametogenesis, which includes meiosis and cytodifferentiation" }] },
+        { t: "במיוזה I הכרומוזומים ההומולוגיים מתזווגים ומחליפים חומר גנטי. במיוזה II אין שכפול DNA. לכן בכל תא מין 23 כרומוזומים וחצי מכמות ה־DNA של תא גוף.", c: [{ s: "EMB", p: 28, q: "during meiosis II, cells fail to replicate DNA" }] },
+        { t: "אצל האישה ההבשלה (אווגנזה, oogenesis) מתחילה לפני הלידה. אצל הגבר (ספרמטוגנזה) היא מתחילה בגיל ההתבגרות.", c: [{ s: "EMB", p: 29, q: "in the male, it is called spermatogenesis, and it begins at puberty" }] },
+        { t: "הביצית נשארת בפרופאזה של מיוזה I עד שהזקיק המשני בשל. עליית LH מסיימת את מיוזה I. הביצית המשנית נעצרת במטפאזה של מיוזה II ומסיימת אותה רק בהפריה.", c: [{ s: "EMB", p: 29, q: "will not complete this cell division until fertilization" }] },
+        { t: "בסוף הפרק בספר יש שאלות לתרגול. התשובות להן מופיעות בנספח, שאינו נמצא בעותק שלנו. שאלות דומות נמצאות בבוחן של הפרק הזה ושל הפרק הבא.", c: [{ s: "EMB", p: 30, q: "What is the most common cause of abnormal chromosome number" }] }
+      ] }
+    ],
+    quiz: [
+      { sec: "תאי נבט ראשוניים", q: "היכן נוצרים תאי הנבט הראשוניים (PGCs)?", o: ["באפיבלסט, בשבוע השני", "בבלוטות המין, בשבוע החמישי", "בשק החלמון, בשבוע הרביעי", "באפיתל שמכסה את השחלה"], a: 0,
+        e: "הם נוצרים באפיבלסט בשבוע השני, עוברים לדופן שק החלמון, נודדים מהשבוע הרביעי ומגיעים לבלוטות המין בסוף השבוע החמישי.", c: [{ s: "EMB", p: 3, q: "formed in the epiblast during the second week" }] },
+      { sec: "כרומוזומים וחלוקה מיטוטית", q: "כמה כרומוזומים יש בתא מין תקין?", o: ["23", "46", "22", "92"], a: 0,
+        e: "בתא מין יש 23 כרומוזומים, המספר ההפלואידי. ההפריה מחזירה את המספר הדיפלואידי, 46.", c: [{ s: "EMB", p: 5, q: "each gamete contains a haploid number of 23 chromosomes" }] },
+      { sec: "מיוזה: חצי ממספר הכרומוזומים", q: "מה קורה במיוזה I ולא קורה במיטוזה?", o: ["הכרומוזומים ההומולוגיים מסתדרים בזוגות (סינפסיס)", "ה־DNA משוכפל", "הכרומטידות האחיות נפרדות", "הציטופלזמה מתחלקת"], a: 0,
+        e: "במיוזה I הכרומוזומים ההומולוגיים מתזווגים (סינפסיס) ומחליפים קטעים (שחלוף). שכפול DNA וחלוקת ציטופלזמה קורים בשתי החלוקות.", c: [{ s: "EMB", p: 6, q: "a process called synapsis" }] },
+      { sec: "מיוזה: חצי ממספר הכרומוזומים", q: "ביצית ראשונית אחת מסיימת מיוזה. כמה ביציות בשלות נוצרות ממנה?", o: ["אחת", "שתיים", "ארבע", "שלוש"], a: 0,
+        e: "נוצרים ארבעה תאי בת, אבל רק אחד מבשיל לביצית. שלושת האחרים הם גופיפי קוטב שמתנוונים. מזרעון ראשוני נוצרים ארבעה תאי זרע.", c: [{ s: "EMB", p: 6, q: "the other three, the polar bodies" }] },
+      { sec: "הבשלת הביצית (אווגנזה)", q: "באיזה שלב נמצאות הביציות הראשוניות מסביב ללידה ועד גיל ההתבגרות?", o: ["שלב הדיפלוטן, בפרופאזה של מיוזה I", "מטפאזה של מיוזה II", "מיטוזה", "אנאפאזה של מיוזה I"], a: 0,
+        e: "סמוך ללידה הן נכנסות לשלב הדיפלוטן בפרופאזה של מיוזה I, ונשארות בו עד ההבשלה, לפעמים 40 שנה ויותר.", c: [{ s: "EMB", p: 21, q: "they enter the diplotene stage" }] },
+      { sec: "הבשלת הביצית (אווגנזה)", q: "מתי מספר תאי הנבט בשחלה מגיע לשיא?", o: ["בחודש החמישי להתפתחות, לפני הלידה", "בלידה", "בגיל ההתבגרות", "בחודש השביעי להתפתחות"], a: 0,
+        e: "בחודש החמישי של ההתפתחות לפני הלידה, כ־7 מיליון. בלידה 700,000 עד 2 מיליון, ובתחילת ההתבגרות כ־400,000.", c: [{ s: "EMB", p: 20, q: "estimated at 7 million" }] },
+      { sec: "הבשלת הביצית (אווגנזה)", q: "באיזה שלב נעצרת הביצית המשנית עד ההפריה?", o: ["מטפאזה של מיוזה II", "פרופאזה של מיוזה I", "טלופאזה של מיוזה II", "היא לא נעצרת"], a: 0,
+        e: "היא נעצרת במטפאזה של מיוזה II כ־3 שעות לפני הביוץ, ומסיימת את החלוקה רק אם היא מופרית.", c: [{ s: "EMB", p: 24, q: "arrests in metaphase approximately 3 hours before ovulation" }] },
+      { sec: "הבשלת הזרע (ספרמטוגנזה)", q: "כמה זמן נמשכת ההתפתחות מספרמטוגוניום לתא זרע בשל באדם?", o: ["כ־64 יום", "כ־22 יום", "כ־7 ימים", "כ־6 חודשים"], a: 0,
+        e: "כ־64 יום. 22 יום הם משך הפרופאזה של הזרעון הראשוני.", c: [{ s: "EMB", p: 26, q: "approximately 64 days" }] },
+      { sec: "הבשלת הזרע (ספרמטוגנזה)", q: "היכן רוכשים תאי הזרע תנועתיות מלאה?", o: ["ביותרת האשך (epididymis)", "בצינוריות מייצרות הזרע", "בצוואר הרחם", "בחצוצרה"], a: 0,
+        e: "בתחילה הם כמעט לא נעים. את התנועתיות המלאה הם רוכשים ביותרת האשך.", c: [{ s: "EMB", p: 26, q: "spermatozoa obtain full motility in the epididymis" }] },
+      { sec: "תאי מין חריגים", q: "לפי הספר, איזה חלק מתאי הזרע עשוי להיות עם פגם נראה לעין?", o: ["עד 10%", "עד 1%", "כ־50%", "אין תאי זרע חריגים"], a: 0,
+        e: "עד 10% מתאי הזרע עם פגם נראה לעין. ביציות חריגות, לעומת זאת, נדירות.", c: [{ s: "EMB", p: 27, q: "up to 10% of all spermatozoa have observable defects" }] }
+    ]
+  },
+  {
+    id: "chromo", unit: 1, src: "EMB", draft: 1, title: "פגמים מולדים: גורמים כרומוזומליים וגנטיים", pages: "EMB 7–18",
+    concept: {
+      what: "חריגות במספר הכרומוזומים או במבנה שלהם, ומוטציות בגן יחיד, גורמות לפגמים מולדים ולהפלות טבעיות. הפרק מסביר איך הן נוצרות, מציג את התסמונות העיקריות ואת שיטות האבחון.",
+      why: "הסיכון לחריגות כרומוזומליות עולה עם גיל האם, וחלק גדול מההפלות הטבעיות נובע מהן. מיילדת צריכה להכיר את התסמונות ואת המספרים שמאחורי הסיכון.",
+      c: [{ s: "EMB", p: 7, q: "important causes of birth defects and spontaneous abortions" }, { s: "EMB", p: 9, q: "increases with age, especially at 35 years and older" }]
+    },
+    lesson: [
+      { h: "היקף הבעיה", covers: ["Birth Defects and Spontaneous Abortions: Chromosomal and Genetic Factors"], pts: [
+        { t: "חריגות כרומוזומליות (chromosomal abnormalities) הן מספריות או מבניות. הן גורם חשוב לפגמים מולדים (birth defects) ולהפלות טבעיות (spontaneous abortions).", c: [{ s: "EMB", p: 7, q: "important causes of birth defects and spontaneous abortions" }] },
+        { t: "לפי ההערכה, 50% מההתעברויות מסתיימות בהפלה טבעית, ול־50% מהעוברים שהופלו יש חריגה כרומוזומלית משמעותית. לכן לכ־25% מההתעברויות יש חריגה כרומוזומלית משמעותית.", c: [{ s: "EMB", p: 7, q: "50% of conceptions end in spontaneous abortion" }, { s: "EMB", p: 8, q: "approximately 25% of conceptuses have a major chromosomal defect" }] },
+        { t: "החריגות השכיחות ביותר בעוברים שהופלו: 45,X (תסמונת טרנר, Turner syndrome), טריפלואידיה (triploidy) וטריזומיה 16 (trisomy 16).", c: [{ s: "EMB", p: 8, q: "45,X (Turner syndrome), triploidy, and trisomy 16" }] },
+        { t: "חריגות כרומוזומליות אחראיות ל־7% מהפגמים המולדים המשמעותיים. מוטציות בגנים (gene mutations) אחראיות ל־8% נוספים.", c: [{ s: "EMB", p: 8, q: "account for 7% of major birth defects" }] }
+      ] },
+      { h: "מספר כרומוזומים חריג", fig: "nondis", covers: ["Numerical Abnormalities"], pts: [
+        { t: "תא גוף תקין הוא דיפלואידי (2n): 46 כרומוזומים. תא מין תקין הוא הפלואידי (n): 23.", c: [{ s: "EMB", p: 8, q: "Normal somatic cells are diploid, or 2n" }] },
+        { t: "אאופלואידי (euploid): כל כפולה מדויקת של n, למשל דיפלואידי או טריפלואידי. אנאופלואידי (aneuploid): כל מספר אחר. בדרך כלל זה כרומוזום עודף, טריזומיה (trisomy), או כרומוזום חסר, מונוזומיה (monosomy).", c: [{ s: "EMB", p: 8, q: "Aneuploid refers to any chromosome number that is not euploid" }] },
+        { t: "אי־היפרדות (nondisjunction): שני בני זוג הומולוגיים לא נפרדים ועוברים יחד לאותו תא. תא אחד מקבל 24 כרומוזומים, והאחר 22.", c: [{ s: "EMB", p: 8, q: "one cell receives 24 chromosomes" }, { s: "EMB", p: 9, fig: "1.5" }] },
+        { t: "אם תא מין כזה מתאחד בהפריה עם תא מין תקין (23), נוצר עובר עם 47 כרומוזומים (טריזומיה) או 45 (מונוזומיה).", c: [{ s: "EMB", p: 9, q: "either 47 chromosomes (trisomy) or 45 chromosomes (monosomy)" }] },
+        { t: "אי־היפרדות יכולה לקרות בחלוקת המיוזה הראשונה או השנייה, ולערב אוטוזומים או כרומוזומי מין.", c: [{ s: "EMB", p: 9, q: "may involve the autosomes or sex chromosomes" }] },
+        { t: "אצל נשים, שכיחות החריגות הכרומוזומליות, כולל אי־היפרדות, עולה עם הגיל, במיוחד מגיל 35 ומעלה.", c: [{ s: "EMB", p: 9, q: "increases with age, especially at 35 years and older" }] },
+        { t: "אי־היפרדות מיטוטית (mitotic nondisjunction) בחלוקות הראשונות של העובר יוצרת פסיפס (mosaicism): בחלק מהתאים מספר כרומוזומים חריג, ובאחרים תקין.", c: [{ s: "EMB", p: 9, q: "Such conditions produce mosaicism" }] },
+        { t: "אצל אדם עם פסיפס יכולים להופיע מעט או הרבה מסימני התסמונת. זה תלוי במספר התאים המעורבים ובפיזור שלהם.", c: [{ s: "EMB", p: 9, q: "depending on the number of cells involved and their distribution" }] },
+        { t: "טרנסלוקציה (translocation): קטע של כרומוזום נשבר ונצמד לכרומוזום אחר. בטרנסלוקציה מאוזנת (balanced) לא אובד חומר גנטי חיוני, והאדם תקין. בטרנסלוקציה לא מאוזנת (unbalanced) אובד חלק מכרומוזום, והמראה והתפקוד משתנים.", c: [{ s: "EMB", p: 9, q: "Such translocations may be balanced" }] },
+        { t: "דוגמה: טרנסלוקציה לא מאוזנת בין הזרועות הארוכות של כרומוזומים 14 ו־21 יוצרת תאי מין עם עותק נוסף של כרומוזום 21. זו אחת הסיבות לתסמונת דאון (Down syndrome).", c: [{ s: "EMB", p: 9, q: "one of the causes of Down syndrome" }, { s: "EMB", p: 10, fig: "1.6" }] },
+        { t: "נשא של טרנסלוקציה מאוזנת בין 14 ל־21 תקין מבחינה קלינית, אבל בסיכון ללדת צאצאים עם טרנסלוקציה לא מאוזנת.", c: [{ s: "EMB", p: 10, fig: "1.6" }] },
+        { t: "טרנסלוקציות שכיחות במיוחד בין כרומוזומים 13, 14, 15, 21 ו־22, כי הם מתקבצים יחד במיוזה.", c: [{ s: "EMB", p: 11, q: "they cluster during meiosis" }] }
+      ] },
+      { h: "תסמונות טריזומיה", covers: [], pts: [
+        { t: "תסמונת דאון (Down syndrome) נגרמת בדרך כלל מעותק נוסף של כרומוזום 21: טריזומיה 21 (trisomy 21).", c: [{ s: "EMB", p: 11, q: "usually caused by an extra copy of chromosome 21" }, { s: "EMB", p: 11, fig: "1.7" }] },
+        { t: "מאפיינים: פיגור בגדילה; מוגבלות שכלית (mental retardation) בדרגות שונות; חריגות בגולגולת ובפנים, כמו עיניים מלוכסנות כלפי מעלה, קפלי עור בזווית הפנימית של העין (epicanthal folds), פנים שטוחות ואוזניים קטנות; מומי לב; וטונוס שרירים נמוך (hypotonia).", c: [{ s: "EMB", p: 11, q: "Features of children with Down syndrome include growth" }, { s: "EMB", p: 12, fig: "1.8" }] },
+        { t: "שכיחים יותר: לוקמיה (leukemia), זיהומים, הפרעות בתפקוד בלוטת התריס והזדקנות מוקדמת. כמעט כולם מפתחים סימני מחלת אלצהיימר (Alzheimer's disease) אחרי גיל 35.", c: [{ s: "EMB", p: 11, q: "relatively high incidences of leukemia" }] },
+        { t: "ב־95% מהמקרים הסיבה היא טריזומיה 21 מאי־היפרדות מיוטית. ב־75% מהם האי־היפרדות קורית ביצירת הביצית.", c: [{ s: "EMB", p: 11, q: "In 95% of cases, the syndrome is caused by trisomy 21" }] },
+        { t: "השכיחות לפי גיל האם: כ־1 ל־2000 התעברויות מתחת לגיל 25, 1 ל־300 בגיל 35, ו־1 ל־100 בגיל 40.", c: [{ s: "EMB", p: 11, q: "approximately 1 in 2000 conceptuses for women under age 25" }] },
+        { t: "בכ־4% מהמקרים הסיבה היא טרנסלוקציה לא מאוזנת בין כרומוזום 21 לכרומוזום 13, 14 או 15. ב־1% הנותרים הסיבה היא פסיפס מאי־היפרדות מיטוטית.", c: [{ s: "EMB", p: 11, q: "In approximately 4% of cases of Down syndrome" }, { s: "EMB", p: 12, q: "nondisjunction. These individuals have some cells with a normal chromosome number" }] },
+        { t: "טריזומיה 18 (trisomy 18): מוגבלות שכלית, מומי לב מולדים, אוזניים נמוכות וכיפוף של האצבעות והידיים. לעתים קרובות גם לסת תחתונה קטנה (micrognathia), מומי כליות, אצבעות מחוברות (syndactyly) ומומי שלד.", c: [{ s: "EMB", p: 12, q: "Patients with trisomy 18 show the following features" }, { s: "EMB", p: 13, fig: "1.9" }] },
+        { t: "שכיחות טריזומיה 18: כ־1 ל־5000 ילודים. 85% אובדים בין שבוע 10 להיריון ללידה. מי שנולדים חיים מתים בדרך כלל עד גיל חודשיים. הספר אינו מציין לפי איזה שעון נספר שבוע 10.", c: [{ s: "EMB", p: 12, q: "approximately 1 in 5000 newborns" }] },
+        { t: "טריזומיה 13 (trisomy 13): מוגבלות שכלית, הולופרוזנצפליה (holoprosencephaly), מומי לב מולדים, חירשות, שסע שפה וחך, ומומי עיניים: עין קטנה (microphthalmia), היעדר עין (anophthalmia) וקולובומה (coloboma).", c: [{ s: "EMB", p: 12, q: "The main abnormalities of trisomy 13" }, { s: "EMB", p: 13, fig: "1.10" }] },
+        { t: "שכיחות טריזומיה 13: כ־1 ל־20,000 לידות חי. יותר מ־90% מהתינוקות מתים בחודש הראשון אחרי הלידה.", c: [{ s: "EMB", p: 12, q: "approximately 1 in 20,000 live births" }] }
+      ] },
+      { h: "חריגות בכרומוזומי המין", covers: [], pts: [
+        { t: "תסמונת קליינפלטר (Klinefelter syndrome) מופיעה רק בזכרים, ומתגלה בדרך כלל בגיל ההתבגרות. מאפיינים: עקרות, ניוון האשכים, היאלינזציה (hyalinization) של הצינוריות מייצרות הזרע, ולרוב הגדלת שדיים (gynecomastia).", c: [{ s: "EMB", p: 13, q: "found only in males and usually detected at puberty" }, { s: "EMB", p: 14, fig: "1.11" }] },
+        { t: "בתאים 47 כרומוזומים, XXY. ב־80% מהמקרים יש בתאים גופיף כרומטין מיני (גופיף בר, Barr body), שנוצר מדחיסת כרומוזום מין לא פעיל. גופיף בר קיים גם אצל נקבות תקינות.", c: [{ s: "EMB", p: 13, q: "a Barr body is also present in normal females" }] },
+        { t: "שכיחות: כ־1 ל־500 זכרים. הסיבה השכיחה ביותר: אי־היפרדות של זוג ה־XX.", c: [{ s: "EMB", p: 13, q: "The incidence is approximately 1 in 500 males" }] },
+        { t: "לפעמים יש 48 כרומוזומים: 44 אוטוזומים וארבעה כרומוזומי מין (XXXY). מוגבלות שכלית (mental retardation) אינה חלק רגיל מהתסמונת, אבל ככל שיש יותר כרומוזומי X, גדל הסיכוי לפגיעה שכלית.", c: [{ s: "EMB", p: 14, q: "the more X chromosomes there are" }] },
+        { t: "תסמונת טרנר (Turner syndrome), 45,X, היא המונוזומיה היחידה שמאפשרת חיים. גם כך, 98% מהעוברים עם התסמונת מופלים באופן טבעי.", c: [{ s: "EMB", p: 14, q: "the only monosomy compatible with life" }] },
+        { t: "השורדות נראות נשיות בבירור. מאפיינים: היעדר שחלות (gonadal dysgenesis) וקומה נמוכה. שכיחים גם צוואר עם קפלי עור (webbed neck), בצקת לימפתית בגפיים (lymphedema), עיוותי שלד וחזה רחב עם פטמות מרוחקות.", c: [{ s: "EMB", p: 14, q: "characterized by the absence of ovaries" }, { s: "EMB", p: 15, fig: "1.12" }] },
+        { t: "כ־55% מהנשים עם התסמונת הן מונוזומיות ל־X בגלל אי־היפרדות. ב־80% מהן האי־היפרדות קרתה בתא המין של האב. אצל השאר הסיבה היא חריגה מבנית בכרומוזום X או פסיפס.", c: [{ s: "EMB", p: 14, q: "nondisjunction in the male gamete is the cause" }] },
+        { t: "תסמונת XXX (triple X syndrome): מראה ילדותי (infantile), וסת דלה ומידה מסוימת של מוגבלות שכלית. בתאים שני גופיפי כרומטין מיני.", c: [{ s: "EMB", p: 15, q: "Patients with triple X syndrome" }] }
+      ] },
+      { h: "חריגות מבניות", covers: ["Structural Abnormalities"], pts: [
+        { t: "חריגות מבניות (structural abnormalities) נובעות בדרך כלל משבר בכרומוזום. גורמים סביבתיים, כמו נגיפים, קרינה ותרופות, גורמים לשברים.", c: [{ s: "EMB", p: 15, q: "Breaks are caused by" }] },
+        { t: "כשקטע שבור אובד, התינוק עם חסר חלקי בכרומוזום (deletion) חריג. דוגמה: תסמונת \"קריאת החתול\" (cri-du-chat), מחסר חלקי בזרוע הקצרה של כרומוזום 5. מאפיינים: בכי דמוי יללת חתול, ראש קטן (microcephaly), מוגבלות שכלית (mental retardation) ומום לב מולד.", c: [{ s: "EMB", p: 15, q: "the cri-du-chat syndrome" }] },
+        { t: "מיקרו־חסר (microdeletion) כולל רק מעט גנים סמוכים. הוא גורם לתסמונת מיקרו־חסר, שנקראת גם תסמונת גנים סמוכים (contiguous gene syndrome). אפשר לזהות את האתרים בצביעת פסים ברזולוציה גבוהה.", c: [{ s: "EMB", p: 15, q: "may result in microdeletion syndrome or contiguous gene syndrome" }] },
+        { t: "מיקרו־חסר בזרוע הארוכה של כרומוזום 15 (15q11–15q13): אם הוא עבר מהאם, נוצרת תסמונת אנג'למן (Angelman syndrome). הילדים עם מוגבלות שכלית, אינם מדברים, עם התפתחות מוטורית חלשה והתקפי צחוק ממושכים ללא סיבה.", c: [{ s: "EMB", p: 16, q: "Inheriting the deletion on the maternal chromosome results in Angelman syndrome" }, { s: "EMB", p: 16, fig: "1.13" }] },
+        { t: "אם אותו מיקרו־חסר עבר מהאב, נוצרת תסמונת פראדר־וילי (Prader-Willi syndrome): טונוס נמוך, השמנה, מוגבלות שכלית, תת־תפקוד של בלוטות המין (hypogonadism) ואשכים טמירים (cryptorchidism).", c: [{ s: "EMB", p: 16, q: "Prader-Willi syndrome is produced" }, { s: "EMB", p: 17, fig: "1.14" }] },
+        { t: "תכונות שמתבטאות אחרת לפי ההורה שממנו עבר החומר הגנטי הן דוגמה להחתמה גנומית (genomic imprinting).", c: [{ s: "EMB", p: 16, q: "examples of genomic imprinting" }] },
+        { t: "תסמונות גנים סמוכים אחרות עוברות מכל אחד מההורים. תסמונת מילר־דיקר (Miller-Dieker): מוח חלק (lissencephaly), עיכוב התפתחותי, פרכוסים, ומומי לב ופנים; חסר ב־17p13. רוב מקרי התסמונת הוולוקרדיופציאלית (velocardiofacial, Shprintzen): מומי חך, מומי לב, עיכוב בדיבור, לקויות למידה והפרעה דמוית סכיזופרניה; חסר ב־22q11.", c: [{ s: "EMB", p: 16, q: "including Miller-Dieker syndrome" }] },
+        { t: "אתרים שבירים (fragile sites) הם אזורים בכרומוזום שנוטים להיפרד או להישבר בטיפולים מסוימים בתאים, למשל בתרבית לימפוציטים בתווך דל חומצה פולית (folate).", c: [{ s: "EMB", p: 16, q: "Fragile sites are regions of chromosomes" }] },
+        { t: "רק האתר בזרוע הארוכה של כרומוזום X (Xq27) קשור לשינוי במראה ובתפקוד: תסמונת X שביר (fragile X syndrome). מאפיינים: מוגבלות שכלית, אוזניים גדולות, לסת בולטת וקשתיות כחולות בהירות.", c: [{ s: "EMB", p: 17, q: "is called the fragile X syndrome" }] },
+        { t: "זכרים נפגעים יותר מנקבות (1 ל־1000 לעומת 1 ל־2000). תסמונת X שביר היא הסיבה השנייה בשכיחותה למוגבלות שכלית מחריגה כרומוזומלית, אחרי תסמונת דאון.", c: [{ s: "EMB", p: 17, q: "Males are affected more often than females" }] }
+      ] },
+      { h: "מוטציות בגן יחיד", covers: ["Gene Mutations"], pts: [
+        { t: "מומים מולדים רבים עוברים בתורשה, וחלקם בדפוס מנדלי (mendelian) ברור. מומים רבים נובעים משינוי במבנה או בתפקוד של גן אחד: מוטציה בגן יחיד (single gene mutation).", c: [{ s: "EMB", p: 17, q: "hence the name single gene mutation" }] },
+        { t: "לפי ההערכה, מוטציות בגן יחיד אחראיות לכ־8% מכלל המומים באדם.", c: [{ s: "EMB", p: 17, q: "approximately 8% of all human malformations" }] },
+        { t: "הגנים קיימים בזוגות, אללים (alleles): עותק אחד מהאם ואחד מהאב. היוצא מן הכלל: כרומוזומי X ו־Y אצל הזכר.", c: [{ s: "EMB", p: 18, q: "genes exist as pairs, or alleles" }] },
+        { t: "מוטציה שולטת (dominant): עותק אחד פגום גורם לחריגה, למרות שהאלל השני תקין. מוטציה רצסיבית (recessive): שני העותקים חייבים להיות פגומים, או שהמוטציה על כרומוזום X אצל זכר.", c: [{ s: "EMB", p: 18, q: "it is a dominant mutation" }] },
+        { t: "גורמים משנים (modifying factors) יכולים ליצור דרגות שונות בהשפעת גן פגום.", c: [{ s: "EMB", p: 18, q: "Gradations in the effects of mutant genes" }] },
+        { t: "מוטציות בגנים שמכוונים התפתחות תקינה אחראיות גם לחלק מהמומים המולדים וממחלות הילדות.", c: [{ s: "EMB", p: 18, q: "the link between key genes in development and their role in clinical syndromes" }] },
+        { t: "מוטציות גורמות גם למחלות מטבוליות מולדות (inborn errors of metabolism). המוכרות ביותר: פנילקטונוריה (phenylketonuria), הומוציסטינוריה (homocystinuria) וגלקטוזמיה (galactosemia). לעתים קרובות הן מלוות במוגבלות שכלית (mental retardation) בדרגות שונות.", c: [{ s: "EMB", p: 18, q: "inborn errors of metabolism" }] }
+      ] },
+      { h: "שיטות אבחון", covers: ["Diagnostic Techniques for Identifying Genetic Abnormalities"], pts: [
+        { t: "אנליזה ציטוגנטית (cytogenetic analysis) בודקת את מספר הכרומוזומים ואת שלמותם. היא דורשת תאים מתחלקים, ובדרך כלל תרבית תאים שנעצרה במטפאזה בטיפול כימי.", c: [{ s: "EMB", p: 18, q: "Cytogenetic analysis is used to assess chromosome number and integrity" }] },
+        { t: "צביעת גימזה (Giemsa) מראה דפוס פסים בהירים וכהים (G-bands) ייחודי לכל כרומוזום. כל פס מכיל 5 עד 10 מיליון זוגות בסיסים של DNA, ממעט גנים ועד כמה מאות.", c: [{ s: "EMB", p: 18, q: "Chromosomes are stained with Giemsa stain" }] },
+        { t: "צביעת פסים ברזולוציה גבוהה במטפאזה מראה יותר פסים, קטעי DNA קטנים יותר, ומקלה על אבחון חסרים קטנים.", c: [{ s: "EMB", p: 18, q: "thereby facilitating diagnosis of small deletions" }] },
+        { t: "הכלאה פלואורסצנטית באתר (FISH, fluorescence in situ hybridization) משתמשת בגלאי DNA ספציפיים כדי לקבוע את מספר העותקים של כמה כרומוזומים נבחרים. רואים את התוצאה במיקרוסקופ פלואורסצנטי.", c: [{ s: "EMB", p: 18, q: "fluorescence in situ hybridization" }, { s: "EMB", p: 19, fig: "1.15" }] },
+        { t: "דוגמה: גלאי לכרומוזום 21 מראה שלושה אותות בכל תא. זה מאפיין טריזומיה 21.", c: [{ s: "EMB", p: 19, fig: "1.15" }] },
+        { t: "קריוטיפ ספקטרלי (spectral karyotype): כל כרומוזום מסומן בגלאי פלואורסצנטי בצבע אחר, ומחשב מנתח את התוצאה.", c: [{ s: "EMB", p: 18, q: "Spectral karyotype analysis is a technique" }] }
+      ] }
+    ],
+    quiz: [
+      { sec: "היקף הבעיה", q: "לפי ההערכה בספר, לאיזה חלק מכלל ההתעברויות יש חריגה כרומוזומלית משמעותית?", o: ["כ־25%", "כ־50%", "כ־7%", "כ־2%"], a: 0,
+        e: "50% מההתעברויות מסתיימות בהפלה, ול־50% מהן יש חריגה משמעותית. יחד: כ־25%. 7% הם החלק של החריגות הכרומוזומליות מתוך הפגמים המולדים המשמעותיים.", c: [{ s: "EMB", p: 8, q: "approximately 25% of conceptuses have a major chromosomal defect" }] },
+      { sec: "מספר כרומוזומים חריג", q: "מה הסיבה השכיחה למספר כרומוזומים חריג?", o: ["אי־היפרדות (nondisjunction) בחלוקה", "שחלוף (crossover)", "שבר בכרומוזום מקרינה", "מוטציה בגן יחיד"], a: 0,
+        e: "באי־היפרדות שני בני הזוג ההומולוגיים עוברים לאותו תא. אחרי הפריה נוצרת טריזומיה (47) או מונוזומיה (45).", c: [{ s: "EMB", p: 9, q: "either 47 chromosomes (trisomy) or 45 chromosomes (monosomy)" }] },
+      { sec: "מספר כרומוזומים חריג", q: "מהו פסיפס (mosaicism)?", o: ["חלק מתאי הגוף עם מספר כרומוזומים חריג וחלקם תקינים", "כל התאים עם כרומוזום נוסף", "חסר של קטע מכרומוזום", "החלפת קטעים בין כרומוזומים הומולוגיים"], a: 0,
+        e: "פסיפס נוצר מאי־היפרדות מיטוטית בחלוקות הראשונות של העובר. חומרת הסימנים תלויה במספר התאים המעורבים ובפיזורם.", c: [{ s: "EMB", p: 9, q: "Such conditions produce mosaicism" }] },
+      { sec: "תסמונות טריזומיה", q: "מה שכיחות תסמונת דאון בהתעברויות של נשים בנות 40, לפי הספר?", o: ["כ־1 ל־100", "כ־1 ל־300", "כ־1 ל־2000", "כ־1 ל־20,000"], a: 0,
+        e: "1 ל־2000 מתחת לגיל 25, 1 ל־300 בגיל 35, ו־1 ל־100 בגיל 40.", c: [{ s: "EMB", p: 11, q: "approximately 1 in 2000 conceptuses for women under age 25" }] },
+      { sec: "תסמונות טריזומיה", q: "ברוב מקרי תסמונת דאון שנובעים מאי־היפרדות מיוטית, היכן קרתה אי־ההיפרדות?", o: ["ביצירת הביצית", "ביצירת הזרע", "בחלוקות הראשונות של העובר", "בהשרשה"], a: 0,
+        e: "ב־95% מהמקרים הסיבה היא אי־היפרדות מיוטית, וב־75% מהם היא קרתה ביצירת הביצית.", c: [{ s: "EMB", p: 11, q: "In 95% of cases, the syndrome is caused by trisomy 21" }] },
+      { sec: "חריגות בכרומוזומי המין", q: "מהי המונוזומיה היחידה שמאפשרת חיים?", o: ["45,X (תסמונת טרנר)", "47,XXY (תסמונת קליינפלטר)", "טריזומיה 13", "45,Y"], a: 0,
+        e: "תסמונת טרנר, 45,X. גם בה 98% מהעוברים מופלים באופן טבעי.", c: [{ s: "EMB", p: 14, q: "the only monosomy compatible with life" }] },
+      { sec: "חריגות בכרומוזומי המין", q: "מה הקריוטיפ האופייני בתסמונת קליינפלטר?", o: ["47,XXY", "45,X", "47,XXX", "47,XYY"], a: 0,
+        e: "47 כרומוזומים, XXY. השכיחות כ־1 ל־500 זכרים. לפעמים 48,XXXY.", c: [{ s: "EMB", p: 13, q: "sex chromosomal complement of the XXY type" }] },
+      { sec: "חריגות מבניות", q: "מיקרו־חסר ב־15q11–15q13 עבר מהאב. איזו תסמונת נוצרת?", o: ["פראדר־וילי", "אנג'למן", "קריאת החתול", "X שביר"], a: 0,
+        e: "מהאב: פראדר־וילי. מהאם: אנג'למן. זו דוגמה להחתמה גנומית.", c: [{ s: "EMB", p: 16, q: "Prader-Willi syndrome is produced" }] },
+      { sec: "מוטציות בגן יחיד", q: "מוטציה גורמת לחריגה גם כשהאלל השני תקין. איזו מוטציה זו?", o: ["שולטת (dominant)", "רצסיבית (recessive)", "מיקרו־חסר", "טרנסלוקציה מאוזנת"], a: 0,
+        e: "במוטציה שולטת מספיק עותק פגום אחד. במוטציה רצסיבית שני העותקים פגומים, או שהמוטציה על X אצל זכר.", c: [{ s: "EMB", p: 18, q: "it is a dominant mutation" }] },
+      { sec: "שיטות אבחון", q: "איזו שיטה משתמשת בגלאי DNA פלואורסצנטיים כדי לספור עותקים של כרומוזומים נבחרים?", o: ["FISH", "צביעת גימזה (G-bands)", "PCR", "אולטרסאונד"], a: 0,
+        e: "FISH (הכלאה פלואורסצנטית באתר). בטריזומיה 21 הגלאי לכרומוזום 21 מראה שלושה אותות.", c: [{ s: "EMB", p: 18, q: "fluorescence in situ hybridization" }] }
+    ]
+  },
+  {
+    id: "week1", unit: 1, src: "EMB", draft: 1, title: "השבוע הראשון: מביוץ להשרשה", pages: "EMB 31–48",
+    concept: {
+      what: "הפרק עוקב אחרי הביצית מהזקיק ועד הרחם: המחזור השחלתי, הביוץ, ההפריה בחצוצרה, חלוקות הביקוע, יצירת הבלסטוציסט ותחילת ההשרשה ביום השישי. הוא עוסק גם באמצעי מניעה, באי־פוריות ובשינויים ברירית הרחם.",
+      why: "אלה הבסיס להבנת המחזור, הפוריות, אמצעי המניעה וההיריון המוקדם, נושאים שמיילדת מסבירה ומלווה.",
+      c: [{ s: "EMB", p: 43, q: "by the end of the first week of development" }, { s: "EMB", p: 31, q: "These sexual cycles are controlled by the hypothalamus" }]
+    },
+    lesson: [
+      { h: "המחזור השחלתי", covers: ["First Week of Development: Ovulation to Implantation", "Ovarian Cycle"], pts: [
+        { t: "מגיל ההתבגרות האישה עוברת מחזורים חודשיים סדירים. ההיפותלמוס (hypothalamus) שולט במחזורים.", c: [{ s: "EMB", p: 31, q: "These sexual cycles are controlled by the hypothalamus" }] },
+        { t: "ההיפותלמוס מפריש הורמון משחרר גונדוטרופינים (GnRH, gonadotropin-releasing hormone). הוא פועל על האונה הקדמית של בלוטת יותרת המוח (anterior pituitary), שמפרישה גונדוטרופינים (gonadotropins): FSH ו־LH. הם מגרים ומווסתים את השינויים המחזוריים בשחלה.", c: [{ s: "EMB", p: 31, q: "Gonadotropin-releasing hormone (GnRH) produced by the hypothalamus" }] },
+        { t: "בתחילת כל מחזור שחלתי, FSH מגרה 15 עד 20 זקיקים בשלב הראשוני (טרום־חללי) לגדול.", c: [{ s: "EMB", p: 31, q: "15 to 20 primary (preantral) stage follicles are stimulated to grow" }] },
+        { t: "FSH אינו נחוץ כדי שזקיק קדמון יגיע לשלב הזקיק הראשוני. אבל בלעדיו הזקיקים הראשוניים מתים. כך FSH \"מציל\" 15 עד 20 זקיקים מתוך מאגר שנוצר כל הזמן.", c: [{ s: "EMB", p: 31, q: "The hormone is not necessary to promote" }, { s: "EMB", p: 32, fig: "2.1" }] },
+        { t: "בדרך כלל רק זקיק אחד מגיע להבשלה מלאה, ורק ביצית אחת משתחררת. השאר מתנוונים. זקיק שמתנוון מוחלף ברקמת חיבור ויוצר גופיף אטרטי (corpus atreticum).", c: [{ s: "EMB", p: 31, q: "forming a corpus atreticum" }] },
+        { t: "FSH מגרה גם את הבשלת תאי הגרנולוזה. ההתרבות שלהם מתווכת בגורם GDF-9 (growth differentiation factor-9), ממשפחת TGF-β (transforming growth factor-β).", c: [{ s: "EMB", p: 31, q: "FSH also stimulates" }, { s: "EMB", p: 32, q: "a member of the transforming growth factor" }] },
+        { t: "תאי הגרנולוזה ותאי התקה מייצרים יחד אסטרוגנים (estrogens). האסטרוגנים: מכניסים את רירית הרחם (endometrium) לשלב הזקיקי או השגשוגי (proliferative); מדללים את ריר צוואר הרחם כדי שתאי זרע יעברו; ומגרים את בלוטת יותרת המוח להפריש LH.", c: [{ s: "EMB", p: 32, q: "In cooperation, granulosa and thecal cells produce estrogens" }] },
+        { t: "באמצע המחזור יש עלייה חדה ב־LH (LH surge). היא: מעלה את ריכוז הגורם מקדם ההבשלה (maturation-promoting factor), והביצית מסיימת את מיוזה I ומתחילה את מיוזה II; מגרה ייצור פרוגסטרון (progesterone) בתאי הסטרומה של הזקיק, תהליך שנקרא לוטאיניזציה (luteinization); וגורמת לקרע הזקיק ולביוץ.", c: [{ s: "EMB", p: 32, q: "At mid-cycle, there is an LH surge" }] }
+      ] },
+      { h: "ביוץ", covers: ["OVULATION", "Ovulation"], pts: [
+        { t: "בימים שלפני הביוץ (ovulation), בהשפעת FSH ו־LH, הזקיק המשני גדל מהר לקוטר של 25 מ\"מ.", c: [{ s: "EMB", p: 32, q: "the secondary follicle grows rapidly to a diameter of 25 mm" }] },
+        { t: "העלייה החדה ב־LH מסיימת את מיוזה I, והזקיק נכנס לשלב הטרום־ביוצי. מיוזה II מתחילה, והביצית נעצרת במטפאזה כ־3 שעות לפני הביוץ.", c: [{ s: "EMB", p: 32, q: "the oocyte is arrested in metaphase approximately 3 hours before ovulation" }] },
+        { t: "פני השחלה בולטים במקום אחד, ובקודקוד הבליטה מופיע כתם חסר כלי דם, הסטיגמה (stigma).", c: [{ s: "EMB", p: 32, q: "an avascular spot, the stigma, appears" }, { s: "EMB", p: 33, fig: "2.2" }] },
+        { t: "ריכוז LH גבוה מגביר את פעילות האנזים קולגנאז (collagenase), שמפרק את סיבי הקולגן סביב הזקיק. רמות הפרוסטגלנדינים (prostaglandins) עולות וגורמות להתכווצויות שריר בדופן השחלה.", c: [{ s: "EMB", p: 32, q: "The high concentration of LH increases collagenase activity" }] },
+        { t: "ההתכווצויות דוחפות החוצה את הביצית עם תאי הגרנולוזה שסביבה, מאזור הקומולוס אופורוס. זה הביוץ: הביצית יוצאת מהשחלה.", c: [{ s: "EMB", p: 32, q: "Those contractions extrude the oocyte" }, { s: "EMB", p: 33, q: "breaks free (ovulation)" }] },
+        { t: "חלק מתאי הקומולוס מסתדרים מחדש סביב הזונה פלוצידה ויוצרים את הקורונה רדיאטה (corona radiata).", c: [{ s: "EMB", p: 33, q: "to form the corona radiata" }] },
+        { t: "בזמן הביוץ חלק מהנשים חשות כאב קל, \"כאב אמצע\" (middle pain), כי הוא מופיע בדרך כלל באמצע המחזור.", c: [{ s: "EMB", p: 33, q: "known as middle pain" }] },
+        { t: "הביוץ מלווה בדרך כלל בעלייה בטמפרטורת הגוף הבסיסית (basal temperature). אפשר לעקוב אחריה כדי לזהות את מועד הביוץ.", c: [{ s: "EMB", p: 33, q: "accompanied by a rise in basal temperature" }] },
+        { t: "חלק מהנשים אינן מבייצות בגלל ריכוז נמוך של גונדוטרופינים. אפשר לתת להן תכשיר שמגרה הפרשת גונדוטרופינים, וכך ביוץ.", c: [{ s: "EMB", p: 33, q: "Some women fail to ovulate because of a low concentration of gonadotropins" }] },
+        { t: "התכשירים יעילים, אבל גורמים לעתים קרובות לביוץ מרובה. הסיכון להיריון מרובה עוברים אצל הנשים האלה גבוה פי 10 מבאוכלוסייה הכללית.", c: [{ s: "EMB", p: 33, q: "10 times higher in these women than in the general population" }] }
+      ] },
+      { h: "הגופיף הצהוב", covers: ["CORPUS LUTEUM", "CORPUS ALBICANS"], pts: [
+        { t: "אחרי הביוץ, תאי הגרנולוזה שנשארו בדופן הזקיק, יחד עם תאי התקה הפנימית, מקבלים אספקת דם מכלי הדם שמסביב.", c: [{ s: "EMB", p: 33, q: "are vascularized by surrounding vessels" }] },
+        { t: "בהשפעת LH התאים מקבלים פיגמנט צהבהב והופכים לתאים לוטאליים (lutean cells). הם יוצרים את הגופיף הצהוב (corpus luteum) ומפרישים פרוגסטרון.", c: [{ s: "EMB", p: 33, q: "which form the corpus luteum and secrete the hormone progesterone" }] },
+        { t: "פרוגסטרון, יחד עם אסטרוגנים, מכניס את רירית הרחם לשלב ההפרשה (secretory, progestational), כהכנה להשרשת העובר.", c: [{ s: "EMB", p: 33, q: "progestational or secretory stage in preparation for implantation" }] },
+        { t: "אם אין הפריה, הגופיף הצהוב מגיע לשיא ההתפתחות כ־9 ימים אחרי הביוץ. אפשר לזהות אותו כבליטה צהבהבה על פני השחלה.", c: [{ s: "EMB", p: 35, q: "approximately 9 days after ovulation" }] },
+        { t: "אחר כך התאים הלוטאליים מתנוונים, והגופיף הצהוב מצטמק לרקמת צלקת סיבית: הגופיף הלבן (corpus albicans). ייצור הפרוגסטרון יורד, וזה מתחיל את הדימום הווסתי.", c: [{ s: "EMB", p: 37, q: "the corpus albicans" }, { s: "EMB", p: 37, q: "precipitating menstrual bleeding" }] },
+        { t: "אם יש הפריה, ההורמון hCG (human chorionic gonadotropin, גונדוטרופין כוריוני אנושי) מונע את ניוון הגופיף הצהוב. את ה־hCG מפריש הסינציוטרופובלסט (syncytiotrophoblast) של העובר המתפתח.", c: [{ s: "EMB", p: 37, q: "human chorionic gonadotropin (hCG)" }] },
+        { t: "הגופיף הצהוב ממשיך לגדול והופך לגופיף הצהוב של ההיריון (corpus luteum graviditatis). בסוף החודש השלישי הוא יכול להגיע לשליש עד חצי מגודל השחלה.", c: [{ s: "EMB", p: 37, q: "one-third to one-half of the total size of the ovary" }] },
+        { t: "התאים הלוטאליים מפרישים פרוגסטרון עד סוף החודש הרביעי. אחר כך הם נסוגים בהדרגה, כשהשליה (placenta) מפרישה מספיק פרוגסטרון לשמירת ההיריון.", c: [{ s: "EMB", p: 37, q: "continue to secrete progesterone until the end of the fourth month" }] },
+        { t: "הסרת הגופיף הצהוב של ההיריון לפני החודש הרביעי מובילה בדרך כלל להפלה.", c: [{ s: "EMB", p: 37, q: "Removal of the corpus luteum of pregnancy before the fourth month" }] }
+      ] },
+      { h: "הובלת הביצית בחצוצרה", covers: ["OOCYTE TRANSPORT"], pts: [
+        { t: "מעט לפני הביוץ, הפרנדות (fimbriae) של החצוצרה (oviduct) מתחילות לגרוף את פני השחלה, והחצוצרה מתכווצת בקצב.", c: [{ s: "EMB", p: 35, q: "the tube itself begins to contract rhythmically" }, { s: "EMB", p: 35, fig: "2.4" }] },
+        { t: "לפי ההשערה, תנועות הגריפה של הפרנדות ותנועת הריסים (cilia) של רירית החצוצרה מכניסות את הביצית לחצוצרה.", c: [{ s: "EMB", p: 35, q: "motion of cilia on the epithelial lining" }] },
+        { t: "בתוך החצוצרה תאי הקומולוס מנתקים את המגע עם הביצית. הריסים מקדמים את הביצית, וקצב ההובלה תלוי במצב ההורמונלי.", c: [{ s: "EMB", p: 35, q: "it is propelled by cilia" }] },
+        { t: "באדם, הביצית המופרית מגיעה לחלל הרחם כ־3 עד 4 ימים אחרי ההפריה.", c: [{ s: "EMB", p: 35, q: "reaches the uterine lumen in approximately 3 to" }] }
+      ] },
+      { h: "הדרך להפריה", covers: ["Fertilization"], pts: [
+        { t: "ההפריה (fertilization) היא איחוי תא המין של הגבר ושל האישה. היא קורית באמפולה (ampulla) של החצוצרה, החלק הרחב ביותר, הקרוב לשחלה.", c: [{ s: "EMB", p: 37, q: "occurs in the ampullary region of the uterine tube" }] },
+        { t: "תאי זרע יכולים להישאר חיים בדרכי המין של האישה כמה ימים.", c: [{ s: "EMB", p: 38, q: "remain viable in the female reproductive tract for several days" }] },
+        { t: "רק 1% מתאי הזרע שבנרתיק נכנסים לצוואר הרחם (cervix), ושם הם יכולים לשרוד שעות רבות.", c: [{ s: "EMB", p: 38, q: "Only 1% of sperm deposited in the vagina enter the cervix" }] },
+        { t: "מצוואר הרחם לחצוצרה תאי הזרע נעים בעיקר בכוחות עצמם. הדרך נמשכת לפחות 2 עד 7 שעות. באיסתמוס (isthmus) הם מאטים ועוצרים.", c: [{ s: "EMB", p: 38, q: "requires a minimum of 2 to 7 hours" }] },
+        { t: "בזמן הביוץ הם חוזרים לנוע, אולי בגלל חומרים מושכים מתאי הקומולוס, ושוחים לאמפולה.", c: [{ s: "EMB", p: 38, q: "perhaps because of chemoattractants produced by cumulus cells" }] },
+        { t: "תאי זרע אינם יכולים להפרות מיד. קודם הם עוברים קפציטציה (capacitation) ותגובה אקרוזומלית (acrosome reaction).", c: [{ s: "EMB", p: 38, q: "must undergo (a) capacitation and" }] },
+        { t: "קפציטציה היא תקופת הכשרה בדרכי המין של האישה, כ־7 שעות באדם, ובעיקר בחצוצרה. בזמן הזה מוסרים מעל האקרוזום ציפוי גליקופרוטאין וחלבוני נוזל הזרע. רק תאי זרע שעברו קפציטציה עוברים את תאי הקורונה.", c: [{ s: "EMB", p: 38, q: "Capacitation is a period of conditioning" }, { s: "EMB", p: 38, q: "Only capacitated sperm can" }] },
+        { t: "התגובה האקרוזומלית קורית אחרי ההיקשרות לזונה פלוצידה, ובגלל חלבוני הזונה. היא משחררת אנזימים לחדירה דרך הזונה, ביניהם אקרוזין (acrosin) וחומרים דמויי טריפסין (trypsin).", c: [{ s: "EMB", p: 38, q: "The acrosome reaction, which occurs after binding to the zona pellucida" }] }
+      ] },
+      { h: "שלושת שלבי ההפריה", covers: ["PHASE 1: PENETRATION OF THE CORONA RADIATA", "PHASE 2: PENETRATION OF THE ZONA PELLUCIDA", "PHASE 3: FUSION OF THE OOCYTE AND SPERM CELL MEMBRANES"], pts: [
+        { t: "שלב 1: חדירה דרך הקורונה רדיאטה. מ־200 עד 300 מיליון תאי זרע, רק 300 עד 500 מגיעים לאתר ההפריה, ורק אחד מפרה. לפי ההשערה, האחרים עוזרים לו לעבור את המחסומים.", c: [{ s: "EMB", p: 38, q: "only 300 to 500 reach the site of fertilization" }, { s: "EMB", p: 36, fig: "2.5" }] },
+        { t: "שלב 2: חדירה דרך הזונה פלוצידה. הזונה היא מעטפת גליקופרוטאין סביב הביצית. ההיקשרות אליה והתגובה האקרוזומלית מתווכות בחלבון הזונה ZP3.", c: [{ s: "EMB", p: 38, q: "mediated by the ligand ZP3, a zona protein" }] },
+        { t: "כשראש תא הזרע נוגע בקרום הביצית, הגרגירים הקורטיקליים (cortical granules) משחררים אנזימים ליזוזומליים. הם משנים את הזונה (zona reaction) כך שתאי זרע נוספים לא יחדרו.", c: [{ s: "EMB", p: 39, q: "alter properties of the zona pellucida (zona reaction)" }] },
+        { t: "שלב 3: איחוי הקרומים. ההיצמדות מתווכת בחלקה באינטגרינים (integrins) של הביצית ובדיסאינטגרינים (disintegrins) של תא הזרע. האיחוי הוא עם הקרום שמכסה את החלק האחורי של ראש תא הזרע.", c: [{ s: "EMB", p: 39, q: "interaction of integrins on the oocyte and their ligands, disintegrins, on sperm" }] },
+        { t: "באדם, גם הראש וגם הזנב של תא הזרע נכנסים לציטופלזמה של הביצית. הקרום שלו נשאר על פני הביצית.", c: [{ s: "EMB", p: 39, q: "both the head and tail of the spermatozoon enter the" }] },
+        { t: "תגובה 1 של הביצית: תגובה קורטיקלית ותגובת הזונה. קרום הביצית נעשה אטום לתאי זרע אחרים, והזונה משנה את המבנה שלה. כך נמנעת פוליספרמיה (polyspermy), חדירה של יותר מתא זרע אחד.", c: [{ s: "EMB", p: 39, q: "These reactions prevent polyspermy" }] },
+        { t: "תגובה 2: הביצית מסיימת את מיוזה II. תא בת אחד, כמעט בלי ציטופלזמה, הוא גופיף הקוטב השני (second polar body). בתא השני הכרומוזומים (22 ועוד X) יוצרים את הפרונוקלאוס הנקבי (female pronucleus).", c: [{ s: "EMB", p: 39, q: "known as the female pronucleus" }, { s: "EMB", p: 37, fig: "2.6" }] },
+        { t: "תגובה 3: הפעלה מטבולית של הביצית. כנראה תא הזרע נושא את הגורם המפעיל.", c: [{ s: "EMB", p: 39, q: "Metabolic activation of the egg" }] },
+        { t: "גרעין תא הזרע מתנפח ויוצר את הפרונוקלאוס הזכרי (male pronucleus). הזנב מתנתק ומתנוון. שני הפרונוקלאוסים זהים במראה.", c: [{ s: "EMB", p: 39, q: "forms the male pronucleus" }] },
+        { t: "כל פרונוקלאוס משכפל את ה־DNA שלו. אחר כך 23 הכרומוזומים מהאם ו־23 מהאב מסתדרים על הכישור, והחלוקה המיטוטית הראשונה יוצרת את שלב שני התאים.", c: [{ s: "EMB", p: 39, q: "each pronucleus must replicate its DNA" }, { s: "EMB", p: 40, fig: "2.7" }] },
+        { t: "תוצאות ההפריה: חזרה למספר הדיפלואידי, חצי מהאב וחצי מהאם, בצירוף חדש; קביעת המין הכרומוזומלי (תא זרע עם X: עובר XX, נקבה; תא זרע עם Y: עובר XY, זכר); ותחילת חלוקות הביקוע.", c: [{ s: "EMB", p: 40, q: "the chromosomal sex of the embryo is determined" }] },
+        { t: "בלי הפריה, הביצית מתנוונת בדרך כלל 24 שעות אחרי הביוץ.", c: [{ s: "EMB", p: 40, q: "the oocyte usually degenerates 24 hours after ovulation" }] }
+      ] },
+      { h: "אמצעי מניעה", covers: ["Contraceptive Methods"], pts: [
+        { t: "אמצעי מחסום (barrier): קונדום לגבר, מלטקס ולעתים עם קוטל זרע (spermicide); קונדום לאישה, מפוליאורתן, שמצפה את הנרתיק; וגם דיאפרגמה (diaphragm), כיפה צווארית (cervical cap) וספוג למניעת היריון.", c: [{ s: "EMB", p: 40, q: "Barrier techniques of contraception include the male condom" }] },
+        { t: "הגלולה למניעת היריון משלבת אסטרוגן ופרוגסטין (progestin, אנלוג של פרוגסטרון). יחד הם מונעים ביוץ אבל מאפשרים וסת.", c: [{ s: "EMB", p: 40, q: "which together inhibit ovulation but permit menstruation" }] },
+        { t: "שני ההורמונים מונעים את הפרשת FSH ו־LH מבלוטת יותרת המוח. לפי הספר, לוקחים את הגלולות 21 יום ומפסיקים כדי לאפשר וסת.", c: [{ s: "EMB", p: 41, q: "The pills are taken for 21 days" }] },
+        { t: "דפו־פרוורה (Depo-Provera) היא תרכובת פרוגסטין. לפי הספר, שתל תת־עורי מונע ביוץ עד 5 שנים, וזריקה לשריר עד 23 חודשים.", c: [{ s: "EMB", p: 41, q: "prevent ovulation for up to 5 years or 23" }] },
+        { t: "התקן תוך־רחמי (IUD, intrauterine device): לפי הספר, מנגנון הפעולה אינו ברור. אולי הוא פועל ישירות על תאי הזרע והביציות, או מעכב את השלבים שלפני ההשרשה.", c: [{ s: "EMB", p: 41, q: "The intrauterine device (IUD) is placed in the uterine cavity" }] },
+        { t: "RU-486 (מיפפריסטון, mifepristone) גורם להפלה אם ניתן בתוך 8 שבועות מהווסת הקודמת. הוא כנראה פועל כנוגד פרוגסטרון.", c: [{ s: "EMB", p: 41, q: "within 8 weeks of the previous menses" }] },
+        { t: "גלולה לגבר נבדקה בניסויים קליניים: אנדרוגן סינתטי שמונע הפרשת LH ו־FSH. הוא עוצר את ייצור הזרע (אצל 70% עד 90% מהגברים) או מוריד אותו לרמה של אי־פוריות.", c: [{ s: "EMB", p: 41, q: "A male “pill” has been developed" }] },
+        { t: "כריתת צינור הזרע (vasectomy) וקשירת חצוצרות (tubal ligation) יעילות. לפי הספר, שתיהן הפיכות, אבל לא בכל מקרה.", c: [{ s: "EMB", p: 41, q: "Vasectomy and tubal ligation are effective means of contraception" }] }
+      ] },
+      { h: "אי־פוריות והפריה חוץ־גופית", covers: ["Infertility"], pts: [
+        { t: "אי־פוריות (infertility) היא בעיה של 15% עד 30% מהזוגות.", c: [{ s: "EMB", p: 41, q: "Infertility is a problem for 15% to 30% of couples" }] },
+        { t: "אצל הגבר: מעט מדי תאי זרע, תנועתיות חלשה, או שניהם. שפיכה תקינה: 3 עד 4 מ\"ל, כ־100 מיליון תאי זרע למ\"ל. גברים עם 20 מיליון למ\"ל, או 50 מיליון בכל השפיכה, בדרך כלל פוריים.", c: [{ s: "EMB", p: 41, q: "with approximately 100 million sperm per ml" }] },
+        { t: "אצל האישה: חצוצרות חסומות (לרוב בגלל מחלה דלקתית של האגן, PID, pelvic inflammatory disease), ריר צוואר רחם עוין, חיסון (immunity) נגד תאי זרע, היעדר ביוץ וסיבות נוספות.", c: [{ s: "EMB", p: 41, q: "occluded oviducts (most commonly caused by pelvic" }] },
+        { t: "הפריה חוץ־גופית (IVF, in vitro fertilization): מגרים גדילת זקיקים בגונדוטרופינים. שואבים ביציות בלפרוסקופיה (laparoscopy) מעט לפני הביוץ, כשהביצית בשלבים המאוחרים של מיוזה I.", c: [{ s: "EMB", p: 41, q: "Oocytes are recovered by laparoscopy" }] },
+        { t: "מוסיפים תאי זרע לביצית בתווך גידול. עוקבים אחרי הביציות המופרות עד שלב שמונה התאים, ואז מחזירים אותן לרחם.", c: [{ s: "EMB", p: 41, q: "Fertilized eggs are monitored to the eight-cell stage" }] },
+        { t: "עוברים בשלב שלפני ההשרשה עמידים לפגיעה טרטוגנית (teratogenic), ולכן לפי הספר הסיכון למומים בהפריה חוץ־גופית נמוך.", c: [{ s: "EMB", p: 41, q: "preimplantation-stage embryos are resistant to teratogenic insult" }] },
+        { t: "חיסרון: שיעור הצלחה נמוך. לפי הספר, רק 20% מהביציות המופרות מושרשות ומתפתחות עד הלידה. לכן מפרים ומחזירים ארבע או חמש ביציות, ולפעמים זה מוביל ללידה מרובת עוברים.", c: [{ s: "EMB", p: 41, q: "only 20% of fertilized ova implant and develop to term" }] },
+        { t: "GIFT (gamete intrafallopian transfer): ביציות ותאי זרע מוכנסים לאמפולה של החצוצרה, וההפריה קורית שם. ZIFT (zygote intrafallopian transfer): ביציות מופרות מוכנסות לאמפולה. שתי השיטות דורשות חצוצרות פתוחות.", c: [{ s: "EMB", p: 41, q: "gamete intrafallopian transfer (GIFT)" }, { s: "EMB", p: 42, q: "Both of these methods require patent uterine" }] },
+        { t: "אי־פוריות קשה של הגבר: מעט מאוד תאי זרע חיים (oligozoospermia) או אף אחד (azoospermia). הפתרון: הזרקת תא זרע לציטופלזמה של הביצית (ICSI, intracytoplasmic sperm injection). אפשר לקחת את תא הזרע מכל נקודה בדרכי המין של הגבר.", c: [{ s: "EMB", p: 42, q: "intracytoplasmic sperm injection (ICSI)" }] },
+        { t: "לפי הספר, ב־ICSI יש סיכון מוגבר לחסרים בכרומוזום Y בעובר, אבל לא לחריגות כרומוזומליות אחרות.", c: [{ s: "EMB", p: 42, q: "increased risk for fetuses to have Y chromosome deletions" }] }
+      ] },
+      { h: "חלוקות הביקוע", fig: "week1", covers: ["Cleavage"], pts: [
+        { t: "משלב שני התאים, הזיגוטה עוברת סדרת חלוקות מיטוטיות: הביקוע (cleavage). התאים, הבלסטומרים (blastomeres), קטנים יותר בכל חלוקה.", c: [{ s: "EMB", p: 42, q: "are known as blastomeres" }, { s: "EMB", p: 42, fig: "2.8" }] },
+        { t: "עד שלב שמונה התאים הם גוש רופף. אחרי החלוקה השלישית הם נצמדים זה לזה בחיבורים הדוקים (tight junctions) ויוצרים כדור צפוף. התהליך נקרא דחיסה (compaction).", c: [{ s: "EMB", p: 42, q: "This process, compaction" }, { s: "EMB", p: 43, fig: "2.9" }] },
+        { t: "הדחיסה מפרידה בין תאים פנימיים, שמתקשרים זה עם זה בחיבורי פער (gap junctions), לבין תאים חיצוניים.", c: [{ s: "EMB", p: 42, q: "segregates inner cells" }] },
+        { t: "כ־3 ימים אחרי ההפריה התאים מתחלקים שוב ויוצרים מורולה (morula) של 16 תאים.", c: [{ s: "EMB", p: 42, q: "divide again to form a 16-cell morula" }] },
+        { t: "התאים הפנימיים של המורולה הם מסת התאים הפנימית (inner cell mass), וממנה נוצרות רקמות העובר עצמו. התאים החיצוניים הם מסת התאים החיצונית (outer cell mass), וממנה נוצר הטרופובלסט (trophoblast), שתורם בהמשך לשליה.", c: [{ s: "EMB", p: 43, q: "the outer cell mass forms the trophoblast" }] },
+        { t: "לוח זמנים, מההפריה: שני תאים כ־30 שעות; ארבעה תאים כ־40 שעות; 12 עד 16 תאים כ־3 ימים; מורולה מאוחרת כ־4 ימים. כל הזמן הזה הבלסטומרים מוקפים בזונה פלוצידה, שנעלמת בסוף היום הרביעי.", c: [{ s: "EMB", p: 42, fig: "2.8" }] }
+      ] },
+      { h: "הבלסטוציסט ותחילת ההשרשה", covers: ["Blastocyst Formation"], pts: [
+        { t: "בערך כשהמורולה נכנסת לחלל הרחם, נוזל חודר דרך הזונה פלוצידה לרווחים בין התאים. הרווחים מתאחדים לחלל אחד, הבלסטוצל (blastocele). מעכשיו העובר (embryo) הוא בלסטוציסט (blastocyst).", c: [{ s: "EMB", p: 43, q: "the blastocele, forms" }, { s: "EMB", p: 44, fig: "2.10" }] },
+        { t: "תאי מסת התאים הפנימית נקראים עכשיו אמבריובלסט (embryoblast) ונמצאים בקוטב אחד. תאי הטרופובלסט משתטחים ויוצרים את הדופן האפיתליאלית של הבלסטוציסט.", c: [{ s: "EMB", p: 43, q: "now called the embryoblast" }] },
+        { t: "הזונה פלוצידה נעלמה, וההשרשה (implantation) יכולה להתחיל.", c: [{ s: "EMB", p: 43, q: "has disappeared, allowing implantation to begin" }] },
+        { t: "בערך ביום השישי, תאי הטרופובלסט שמעל האמבריובלסט מתחילים לחדור בין תאי האפיתל של רירית הרחם. הימים נספרים מההפריה.", c: [{ s: "EMB", p: 43, q: "about the sixth day" }] },
+        { t: "ההיצמדות והחדירה מתווכות באינטגרינים של הטרופובלסט ובמולקולות התווך החוץ־תאי למינין (laminin) ופיברונקטין (fibronectin). קולטנים ללמינין מקדמים היצמדות, וקולטנים לפיברונקטין מגרים נדידה.", c: [{ s: "EMB", p: 43, q: "Integrin receptors for laminin promote attachment" }] },
+        { t: "ההשרשה היא תוצאה של פעולה הדדית של הטרופובלסט ושל רירית הרחם.", c: [{ s: "EMB", p: 43, q: "implantation is the result of mutual trophoblastic and endometrial action" }] },
+        { t: "בסוף השבוע הראשון הזיגוטה עברה את שלבי המורולה והבלסטוציסט, והתחילה להשתרש ברירית הרחם.", c: [{ s: "EMB", p: 43, q: "by the end of the first week of development" }] }
+      ] },
+      { h: "זיגוטות חריגות", covers: ["Abnormal Zygotes"], pts: [
+        { t: "המספר המדויק של זיגוטות חריגות אינו ידוע. בדרך כלל הן אובדות 2 עד 3 שבועות אחרי ההפריה, לפני שהאישה יודעת שהיא בהיריון.", c: [{ s: "EMB", p: 44, q: "usually lost within 2 to 3 weeks of fertilization" }] },
+        { t: "לפי ההערכה, עד 50% מההריונות מסתיימים בהפלה טבעית, וחצי מההפלות נובעות מחריגות כרומוזומליות.", c: [{ s: "EMB", p: 44, q: "as many as 50% of pregnancies end in spontaneous abortion" }] },
+        { t: "ההפלות האלה הן סינון טבעי של עוברים עם פגמים. לפי הספר, בלעדיהן לכ־12% מהתינוקות היו פגמים מולדים, במקום 2% עד 3%.", c: [{ s: "EMB", p: 45, q: "approximately 12% instead of 2% to 3%" }] },
+        { t: "בשילוב הפריה חוץ־גופית ותגובת שרשרת של פולימראז (PCR, polymerase chain reaction) בודקים עוברים לפגמים גנטיים: מוציאים בלסטומר אחד מעובר מוקדם ומגבירים את ה־DNA שלו לבדיקה.", c: [{ s: "EMB", p: 45, q: "Single blastomeres from early-stage embryos can be removed" }] }
+      ] },
+      { h: "הרחם בזמן ההשרשה", fig: "cycle", covers: ["Uterus at Time of Implantation"], pts: [
+        { t: "לדופן הרחם שלוש שכבות: רירית הרחם (endometrium) מבפנים; שכבת השריר (myometrium), שכבה עבה של שריר חלק; והצפק שמכסה מבחוץ (perimetrium).", c: [{ s: "EMB", p: 45, q: "The wall of the uterus consists of three layers" }] },
+        { t: "מגיל ההתבגרות (11 עד 13) ועד הבלות (menopause, 45 עד 50), רירית הרחם משתנה במחזור של כ־28 יום, בשליטה הורמונלית של השחלה.", c: [{ s: "EMB", p: 45, q: "From puberty (11–13 years) until menopause (45–50 years)" }] },
+        { t: "במחזור הווסתי שלושה שלבים: השלב הזקיקי או השגשוגי (proliferative), שלב ההפרשה (secretory, progestational) והשלב הווסתי (menstrual).", c: [{ s: "EMB", p: 45, q: "the follicular or proliferative phase" }, { s: "EMB", p: 46, fig: "2.12" }] },
+        { t: "השלב השגשוגי מתחיל בסוף הווסת, בהשפעת אסטרוגן, ובמקביל לגדילת הזקיקים בשחלה.", c: [{ s: "EMB", p: 46, q: "is under the influence of estrogen" }] },
+        { t: "שלב ההפרשה מתחיל כ־2 עד 3 ימים אחרי הביוץ, בתגובה לפרוגסטרון מהגופיף הצהוב.", c: [{ s: "EMB", p: 46, q: "The secretory phase begins approximately 2 to 3 days after ovulation" }] },
+        { t: "בזמן ההשרשה הרירית בשלב ההפרשה: הבלוטות והעורקים מתפתלים, והרקמה עסיסית. אפשר להבחין בשלוש שכבות: שכבה דחוסה (compact) בשטח, שכבה ספוגית (spongy) באמצע, ושכבה בסיסית (basal) דקה.", c: [{ s: "EMB", p: 46, q: "a superficial compact layer, an" }] },
+        { t: "בדרך כלל הבלסטוציסט מושרש בדופן הקדמית או האחורית של גוף הרחם, בין פתחי הבלוטות.", c: [{ s: "EMB", p: 46, q: "along the anterior or posterior" }] },
+        { t: "אם אין הפריה, הוורידונים והסינוסים מתמלאים בתאי דם, ודם דולף לרקמה. בתחילת הווסת דם יוצא מהעורקים השטחיים, וחלקי סטרומה ובלוטות מתנתקים.", c: [{ s: "EMB", p: 46, q: "When the menstrual phase begins, blood escapes from superficial arteries" }] },
+        { t: "במשך 3 או 4 הימים הבאים השכבה הדחוסה והשכבה הספוגית נפלטות מהרחם. רק השכבה הבסיסית נשארת.", c: [{ s: "EMB", p: 46, q: "During the following 3 or 4 days" }, { s: "EMB", p: 47, q: "the basal layer is the only part of the endometrium that is retained" }] },
+        { t: "לשכבה הבסיסית עורקים משלה, העורקים הבסיסיים (basal arteries). היא משמשת שכבת התחדשות, שממנה נבנים מחדש הבלוטות והעורקים בשלב השגשוגי.", c: [{ s: "EMB", p: 47, q: "functions as the regenerative layer" }, { s: "EMB", p: 47, fig: "2.13" }] }
+      ] },
+      { h: "סיכום השבוע הראשון ושאלות לתרגול", covers: ["Summary", "Problems to Solve"], pts: [
+        { t: "בכל מחזור כמה זקיקים מתחילים לגדול, ובדרך כלל רק ביצית אחת משתחררת. בביוץ הביצית נמצאת במטפאזה של מיוזה II, מוקפת זונה פלוצידה ותאי גרנולוזה.", c: [{ s: "EMB", p: 47, q: "At ovulation, the oocyte is in metaphase of the second" }] },
+        { t: "לפני ההפריה תאי הזרע עוברים קפציטציה ותגובה אקרוזומלית. בהפריה הם חודרים את הקורונה רדיאטה, את הזונה פלוצידה ואת קרום הביצית.", c: [{ s: "EMB", p: 48, q: "During fertilization, the spermatozoon must penetrate" }] },
+        { t: "תוצאות ההפריה: מספר דיפלואידי, קביעת המין הכרומוזומלי ותחילת הביקוע.", c: [{ s: "EMB", p: 48, q: "The results of fertilization are" }] },
+        { t: "המורולה נכנסת לרחם ביום השלישי או הרביעי אחרי ההפריה, ונוצר בלסטוציסט. המסה הפנימית תהיה העובר; המסה החיצונית תהיה הטרופובלסט.", c: [{ s: "EMB", p: 48, q: "As the morula enters the uterus on the third or fourth day after fertilization" }] },
+        { t: "בזמן ההשרשה הרחם בשלב ההפרשה. בלי הפריה השכבות הדחוסה והספוגית נושרות, והשכבה הבסיסית בונה אותן מחדש במחזור הבא.", c: [{ s: "EMB", p: 48, q: "The basal layer remains to regenerate" }] },
+        { t: "שאלות התרגול בספר עוסקות בסיבות לאי־פוריות. התשובות בנספח, שאינו נמצא בעותק שלנו. שאלות דומות נמצאות בבוחן של הפרק.", c: [{ s: "EMB", p: 48, q: "What are the primary causes of infertility in men and women" }] }
+      ] }
+    ],
+    quiz: [
+      { sec: "המחזור השחלתי", q: "איזה הורמון מגרה 15 עד 20 זקיקים ראשוניים לגדול בתחילת כל מחזור?", o: ["FSH", "LH", "פרוגסטרון", "hCG"], a: 0,
+        e: "FSH מגרה 15 עד 20 זקיקים ראשוניים לגדול. בלעדיו הם מתנוונים. עליית LH באמצע המחזור גורמת לביוץ.", c: [{ s: "EMB", p: 31, q: "15 to 20 primary (preantral) stage follicles are stimulated to grow" }] },
+      { sec: "המחזור השחלתי", q: "מה מהבאים אינו תוצאה של העלייה החדה ב־LH באמצע המחזור?", o: ["דילול ריר צוואר הרחם", "סיום מיוזה I בביצית", "ייצור פרוגסטרון (לוטאיניזציה)", "קרע הזקיק וביוץ"], a: 0,
+        e: "דילול ריר צוואר הרחם הוא פעולה של האסטרוגנים. עליית LH מסיימת את מיוזה I, מגרה ייצור פרוגסטרון וגורמת לביוץ.", c: [{ s: "EMB", p: 32, q: "At mid-cycle, there is an LH surge" }] },
+      { sec: "ביוץ", q: "פי כמה גבוה הסיכון להיריון מרובה עוברים אצל נשים שמקבלות תכשיר לגירוי ביוץ, לפי הספר?", o: ["פי 10", "פי 2", "פי 100", "אין הבדל"], a: 0,
+        e: "התכשירים גורמים לעתים קרובות לביוץ מרובה, והסיכון להיריון מרובה עוברים גבוה פי 10.", c: [{ s: "EMB", p: 33, q: "10 times higher in these women than in the general population" }] },
+      { sec: "הגופיף הצהוב", q: "מה מונע את ניוון הגופיף הצהוב כשיש הפריה?", o: ["hCG מהסינציוטרופובלסט", "FSH מבלוטת יותרת המוח", "אסטרוגן מהזקיק", "LH מההיפותלמוס"], a: 0,
+        e: "hCG, שמפריש הסינציוטרופובלסט של העובר, מונע את הניוון. הגופיף הופך לגופיף הצהוב של ההיריון.", c: [{ s: "EMB", p: 37, q: "human chorionic gonadotropin (hCG)" }] },
+      { sec: "הגופיף הצהוב", q: "עד מתי מפרישים תאי הגופיף הצהוב של ההיריון פרוגסטרון?", o: ["עד סוף החודש הרביעי", "עד סוף השבוע השני", "עד הלידה", "עד סוף החודש השמיני"], a: 0,
+        e: "עד סוף החודש הרביעי. אחר כך השליה מפרישה מספיק פרוגסטרון. הסרת הגופיף לפני החודש הרביעי מובילה בדרך כלל להפלה.", c: [{ s: "EMB", p: 37, q: "continue to secrete progesterone until the end of the fourth month" }] },
+      { sec: "הדרך להפריה", q: "היכן קורית ההפריה בדרך כלל?", o: ["באמפולה של החצוצרה", "באיסתמוס של החצוצרה", "בחלל הרחם", "בצוואר הרחם"], a: 0,
+        e: "באמפולה, החלק הרחב ביותר של החצוצרה, הקרוב לשחלה. באיסתמוס תאי הזרע מאטים עד הביוץ.", c: [{ s: "EMB", p: 37, q: "occurs in the ampullary region of the uterine tube" }] },
+      { sec: "הדרך להפריה", q: "כמה זמן נמשכת הקפציטציה באדם?", o: ["כ־7 שעות", "כ־30 דקות", "כ־3 ימים", "כ־24 שעות"], a: 0,
+        e: "כ־7 שעות, בעיקר בחצוצרה. רק תאי זרע שעברו קפציטציה עוברים את הקורונה ועוברים תגובה אקרוזומלית.", c: [{ s: "EMB", p: 38, q: "Capacitation is a period of conditioning" }] },
+      { sec: "שלושת שלבי ההפריה", q: "מה מונע פוליספרמיה?", o: ["התגובה הקורטיקלית ותגובת הזונה", "התגובה האקרוזומלית", "הקפציטציה", "הקורונה רדיאטה"], a: 0,
+        e: "אנזימים מהגרגירים הקורטיקליים הופכים את קרום הביצית לאטום ומשנים את הזונה, כך שתאי זרע נוספים לא נקשרים ולא חודרים.", c: [{ s: "EMB", p: 39, q: "These reactions prevent polyspermy" }] },
+      { sec: "שלושת שלבי ההפריה", q: "מתי נקבע המין הכרומוזומלי של העובר?", o: ["בהפריה", "בהשרשה", "בשלב המורולה", "בשבוע השמיני"], a: 0,
+        e: "בהפריה: תא זרע עם X נותן עובר XX, ותא זרע עם Y נותן עובר XY.", c: [{ s: "EMB", p: 40, q: "the chromosomal sex of the embryo is determined" }] },
+      { sec: "אי־פוריות והפריה חוץ־גופית", q: "מה הסיבה השכיחה ביותר לחצוצרות חסומות, לפי הספר?", o: ["מחלה דלקתית של האגן (PID)", "אנדומטריוזיס", "ניתוח קיסרי", "התקן תוך־רחמי"], a: 0,
+        e: "הספר מציין מחלה דלקתית של האגן כסיבה השכיחה. ל־GIFT ול־ZIFT צריך חצוצרות פתוחות, ולכן במצב כזה הם לא מתאימים.", c: [{ s: "EMB", p: 41, q: "occluded oviducts (most commonly caused by pelvic" }] },
+      { sec: "חלוקות הביקוע", q: "כמה זמן אחרי ההפריה נוצרת מורולה של 16 תאים?", o: ["כ־3 ימים", "כ־30 שעות", "כ־6 ימים", "כ־12 שעות"], a: 0,
+        e: "כ־3 ימים. שני תאים כ־30 שעות, ארבעה כ־40 שעות, מורולה מאוחרת כ־4 ימים.", c: [{ s: "EMB", p: 42, q: "divide again to form a 16-cell morula" }] },
+      { sec: "הבלסטוציסט ותחילת ההשרשה", q: "מתי מתחילה ההשרשה, לפי הספר?", o: ["בערך ביום השישי אחרי ההפריה", "ביום הראשון", "בסוף השבוע השלישי", "ביום ה־14 למחזור"], a: 0,
+        e: "בערך ביום השישי הטרופובלסט מתחיל לחדור לרירית הרחם, אחרי שהזונה פלוצידה נעלמה.", c: [{ s: "EMB", p: 43, q: "about the sixth day" }] },
+      { sec: "הבלסטוציסט ותחילת ההשרשה", q: "מה מתפתח מהאמבריובלסט (מסת התאים הפנימית)?", o: ["העובר עצמו", "השליה בלבד", "הזונה פלוצידה", "הגופיף הצהוב"], a: 0,
+        e: "מסת התאים הפנימית יוצרת את רקמות העובר. המסה החיצונית יוצרת את הטרופובלסט, שתורם לשליה.", c: [{ s: "EMB", p: 42, q: "The inner cell mass gives rise to tissues of the" }] },
+      { sec: "הרחם בזמן ההשרשה", q: "איזו שכבה של רירית הרחם נשארת אחרי הווסת?", o: ["השכבה הבסיסית", "השכבה הדחוסה", "השכבה הספוגית", "אף שכבה"], a: 0,
+        e: "השכבות הדחוסה והספוגית נפלטות. השכבה הבסיסית, עם העורקים הבסיסיים, בונה אותן מחדש בשלב השגשוגי.", c: [{ s: "EMB", p: 47, q: "the basal layer is the only part of the endometrium that is retained" }] }
+    ]
+  },
+  {
     id: "fetus", unit: 1, src: "EMB", draft: 1, title: "מהחודש השלישי עד הלידה: גיל העובר ומועד הלידה", pages: "EMB 117–123",
     concept: {
       what: "בפרק זה סופרים את זמן ההיריון בשני שעונים: מתחילת הווסת התקינה האחרונה, ומההפריה. הספר מסביר למה מועד ההפריה קשה לקביעה, ואיך מעריכים את גיל העובר.",
@@ -125,6 +517,38 @@ const MODULES = [
    guess  – shown before the rule as an unscored warm-up: { k: "guess", sit, o, a, why, c }
    worked – shown after the rule: { k: "worked", sit, steps, c } */
 const EX = {
+  "gameto|הבשלת הביצית (אווגנזה)": {
+    k: "guess",
+    sit: "אישה בת 40 מבייצת החודש. כמה זמן חיכתה הביצית הזאת באמצע המיוזה?",
+    o: ["כ־40 שנה, מאז לפני לידתה", "כחודש, מאז המחזור הקודם", "כמה ימים, מאז עליית LH"], a: 0,
+    why: "הביציות הראשוניות נוצרות לפני הלידה ונעצרות בפרופאזה של מיוזה I. ביציות שמבשילות מאוחר חיכו 40 שנה ויותר. לפי הספר, זה מסביר את עליית הסיכון לחריגות כרומוזומליות עם גיל האם.",
+    c: [{ s: "EMB", p: 21, q: "primary oocytes are vulnerable to damage as they age" }]
+  },
+  "chromo|תסמונות טריזומיה": {
+    k: "worked",
+    sit: "אישה בת 35 שואלת מה הסיכון לתסמונת דאון, ומה גורם לה. מה אומר הספר?",
+    steps: [
+      "השכיחות עולה עם גיל האם: כ־1 ל־2000 מתחת לגיל 25, כ־1 ל־300 בגיל 35, כ־1 ל־100 בגיל 40.",
+      "לכן בגיל 35, לפי הספר, הסיכון הוא כ־1 ל־300 התעברויות.",
+      "ב־95% מהמקרים הסיבה היא אי־היפרדות במיוזה, וב־75% מהם היא קרתה ביצירת הביצית.",
+      "כ־4% נובעים מטרנסלוקציה לא מאוזנת, וכ־1% מפסיפס."
+    ],
+    c: [{ s: "EMB", p: 11, q: "approximately 1 in 2000 conceptuses for women under age 25" }, { s: "EMB", p: 11, q: "In 95% of cases, the syndrome is caused by trisomy 21" }]
+  },
+  "week1|הדרך להפריה": {
+    k: "guess",
+    sit: "תאי זרע הגיעו לחצוצרה יומיים לפני הביוץ. מה הם עושים עד הביוץ?",
+    o: ["מאטים ונעצרים באיסתמוס, וחוזרים לנוע בביוץ", "מתים בתוך שעה", "ממשיכים לשחות לשחלה ומפרים שם"], a: 0,
+    why: "באיסתמוס תאי הזרע מאטים ועוצרים. בביוץ הם חוזרים לנוע, אולי בגלל חומרים מושכים מתאי הקומולוס, ושוחים לאמפולה. הם יכולים לחיות בדרכי המין כמה ימים.",
+    c: [{ s: "EMB", p: 38, q: "perhaps because of chemoattractants produced by cumulus cells" }]
+  },
+  "week1|הגופיף הצהוב": {
+    k: "guess",
+    sit: "בחודש השני להיריון הוסר הגופיף הצהוב של ההיריון. מה צפוי, לפי הספר?",
+    o: ["בדרך כלל הפלה", "ההיריון ממשיך, כי השליה כבר מפרישה מספיק פרוגסטרון", "אין השפעה על ההיריון"], a: 0,
+    why: "הגופיף הצהוב מפריש פרוגסטרון עד סוף החודש הרביעי. הסרתו לפני החודש הרביעי מובילה בדרך כלל להפלה.",
+    c: [{ s: "EMB", p: 37, q: "Removal of the corpus luteum of pregnancy before the fourth month" }]
+  },
   "fetus|שני שעוני ההיריון": {
     k: "guess",
     sit: "אישה בשבוע 40 להיריון, לפי תחילת הווסת התקינה האחרונה שלה. כמה שבועות עברו מההפריה, לפי הספר?",
