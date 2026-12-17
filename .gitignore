@@ -1,0 +1,9 @@
+# Course materials are copyrighted: never commit them.
+/materials/
+*.pdf
+
+# Generated
+dist/
+build/
+__pycache__/
+node_modules/
