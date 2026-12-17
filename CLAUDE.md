@@ -10,7 +10,7 @@ A phone-first, installable Hebrew (RTL) study app for the Israeli accredited pos
 - After each step, tell the user in a few lines what you did and what you suggest next. Ideas they haven't approved go in `docs/backlog.md`.
 
 ## Layout
-- `src/template.html` – markup, CSS and app code (routing, home, units, lesson flow, quiz, review, flip cards, glossary, search, about, sources, PDF viewer). Data is inlined at `/*DATA*/`.
+- `src/template.html` – markup, CSS and app code (routing, first-open welcome, home, units, lesson flow, quiz, review, flip cards, glossary, search, about, sources, PDF viewer). Data is inlined at `/*DATA*/`.
 - `src/sources.js` – `SOURCES`: approved sources by id (`SYL`, `EMB`, `ATL`…) with title, authors, edition, page count, printed→PDF page map, and `scope` (book chapters whose every heading must be covered).
 - `src/units.js` – `UNITS`: the 12 syllabus units (hours, study units, page, topics, planned chapters).
 - `src/content.js` – `MODULES` (chapters: `concept`, `lesson` sections `{h, fig?, covers?, pts:[{t, c}]}`, `quiz` `{q, o, a, e, c, sec}`) and `EX` (per section: a `guess` warm-up before the rule or a `worked` example after it).
@@ -40,7 +40,7 @@ A phone-first, installable Hebrew (RTL) study app for the Israeli accredited pos
 - Complete: each section covers every point on its source pages; every heading in `TOC` maps to a section (`covers`).
 - Our own words. Never paste or closely translate whole passages; short quotes only where the wording matters.
 - After each chapter: audit pass. Re-read the source pages, check every sentence and quiz answer, list what changed.
-- UI text avoids gendered forms where it can (infinitives, nouns).
+- Designed for women: UI text addresses the learner in the feminine where it needs a gendered form ("ברוכה הבאה"); infinitives and nouns are fine too.
 
 ## Hard rules: copyright
 - Never commit a source PDF, or any image, scan, crop or text dump of a book. `materials/` and `*.pdf` are git-ignored.
@@ -52,5 +52,7 @@ A phone-first, installable Hebrew (RTL) study app for the Israeli accredited pos
 - Render content text with `he()`, not `esc()`: it isolates parenthesised English runs as LTR.
 - Question ids are `"<module id>-<index>"`: they key saved progress (localStorage `mw-trainer-v1`). Append, never reorder or delete.
 - Section keys are `"<module id>|<heading>"` (EX). Renaming a heading means updating those keys.
-- Style: Frank Ruhl Libre headings, Assistant text, teal/coral/cream, light and dark via CSS `light-dark()`. RTL with logical CSS properties; English terms and citations isolated with `<bdi>`. 400px with no sideways scroll; tap targets ≥ 44px.
+- Style: Frank Ruhl Libre headings, Assistant text, plum/rose/blush with soft rounded shapes, light and dark via CSS `light-dark()`. RTL with logical CSS properties; English terms and citations isolated with `<bdi>`. 400px with no sideways scroll; tap targets ≥ 44px.
+- Never use green, orange or brown (the user's rule), not even for status: correct answers are indigo (`--ok`), wrong ones red (`--bad`). The tests fail on a green background.
+- First open: if any source PDF is missing, the welcome screen asks for the books right away; "דילוג" skips it and sets `st.pdfAsked`. Home then shows a small reminder card linking to `#sources`.
 - Prefer visuals and interaction over text; open each chapter with what it is and why it matters for a midwife.
