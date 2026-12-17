@@ -55,6 +55,27 @@ const FIG = {
       ["סיס שלישוני (סוף השבוע השלישי)", "כלי דם קטנים בליבת המזודרם. מתחברים למחזור הדם של העובר."]
     ], [{ s: "EMB", p: 81, fig: "4.15" }, { s: "EMB", p: 57, q: "are known as primary villi" }]);
   },
+  /* Table 5.2: somite count by age (days after fertilization) */
+  somites() {
+    return timeline("מספר הסומיטים לפי גיל (ימים מההפריה)", [
+      ["יום 20", "1 עד 4 סומיטים"], ["יום 22", "7 עד 10"], ["יום 24", "13 עד 17"], ["יום 26", "20 עד 23"],
+      ["יום 28", "26 עד 29"], ["יום 30", "34 עד 35"]
+    ], [{ s: "EMB", p: 97, tab: "5.2" }]);
+  },
+  /* Table 5.3: CRL by age (weeks of development) */
+  crl() {
+    return timeline("אורך קודקוד–עכוז (CRL) לפי גיל, בשבועות התפתחות", [
+      ["שבוע 5", "5 עד 8 מ\"מ"], ["שבוע 6", "10 עד 14 מ\"מ"], ["שבוע 7", "17 עד 22 מ\"מ"], ["שבוע 8", "28 עד 30 מ\"מ"]
+    ], [{ s: "EMB", p: 110, tab: "5.3" }]);
+  },
+  /* what each germ layer makes (chapter 5 summary) */
+  layers() {
+    return timeline("מה יוצרת כל שכבת נבט", [
+      ["אקטודרם", "מערכת העצבים המרכזית וההיקפית; אפיתל חושי של אוזן, אף ועין; עור, שיער וציפורניים; יותרת המוח, בלוטות החלב והזיעה; אמייל השיניים."],
+      ["מזודרם", "סומיטים (שלד, שרירים, דרמיס); לב, כלי דם ולימפה ותאי הדם; כליות, בלוטות מין וצינוריהן; טחול; קליפת האדרנל."],
+      ["אנדודרם", "אפיתל מערכת העיכול, דרכי הנשימה ושלפוחית השתן; פרנכימה של התריס, יותרת התריס, הכבד והלבלב; אפיתל חלל התוף."]
+    ], [{ s: "EMB", p: 112, q: "Mesoderm also gives rise to the vascular system" }, { s: "EMB", p: 112, q: "The endodermal germ layer provides the epithelial lining" }]);
+  },
   /* one primary germ cell through meiosis I and II: the woman keeps one oocyte (plus three polar bodies),
      the man gets four sperm. Numbers are chromosomes per cell. */
   meiosis() {
