@@ -28,12 +28,14 @@ A phone-first, installable Hebrew (RTL) study app for the Israeli accredited pos
 
 ## Hard rules: sources
 - Only use approved sources: so far the syllabus (`SYL`), the embryology book (`EMB`), the embryology atlas (`ATL`), and the Ministry of Health / Nursing Administration circulars the syllabus lists. Anything else, including general knowledge, other books and websites: ask the user first.
+- EMB is Langman's 9th edition, and the app will cover all of its chapters (the user's decision). Each chapter joins `scope` when it is written.
 - Every fact gets a citation. Don't add or "fix" content from outside the sources. If two sources disagree, show both, each cited, and flag the conflict to the user.
 - If something in a source is unclear or a value is missing, ask. Don't guess.
 - It's a study aid, not a clinical reference: Home and About say so.
 - No patient data anywhere.
 
 ## Hard rules: writing (Hebrew clinical standard)
+- When unsure of a translation, write Hebrew and add the original English in parentheses (the user's rule).
 - Formal, neutral Hebrew. Short sentences, one idea each, active voice where possible. No vague words ("בערך", "לפעמים") unless the source hedges.
 - Standard Hebrew medical term, with the English in parentheses the first time it appears in each section: "צינור עצבי (neural tube)". Same term everywhere; every term goes in the glossary. If no accepted Hebrew term exists, keep the English and set `noHe: 1`.
 - Spell out abbreviations on first use. SI units. Timings as the source states them, and say which clock: weeks after fertilization or gestational age.
@@ -52,7 +54,7 @@ A phone-first, installable Hebrew (RTL) study app for the Israeli accredited pos
 - Render content text with `he()`, not `esc()`: it isolates parenthesised English runs as LTR.
 - Question ids are `"<module id>-<index>"`: they key saved progress (localStorage `mw-trainer-v1`). Append, never reorder or delete.
 - Section keys are `"<module id>|<heading>"` (EX). Renaming a heading means updating those keys.
-- Style: Frank Ruhl Libre headings, Assistant text, plum/rose/blush with soft rounded shapes, light and dark via CSS `light-dark()`. RTL with logical CSS properties; English terms and citations isolated with `<bdi>`. 400px with no sideways scroll; tap targets ≥ 44px.
+- Style: Frank Ruhl Libre headings, Assistant text, pink and light purple (orchid) on blush, with soft rounded shapes, light and dark via CSS `light-dark()`. RTL with logical CSS properties; English terms and citations isolated with `<bdi>`. 400px with no sideways scroll; tap targets ≥ 44px.
 - Never use green, orange or brown (the user's rule), not even for status: correct answers are indigo (`--ok`), wrong ones red (`--bad`). The tests fail on a green background.
 - First open: if any source PDF is missing, the welcome screen asks for the books right away; "דילוג" skips it and sets `st.pdfAsked`. Home then shows a small reminder card linking to `#sources`.
 - Prefer visuals and interaction over text; open each chapter with what it is and why it matters for a midwife.

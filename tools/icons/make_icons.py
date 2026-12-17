@@ -1,15 +1,15 @@
 """Draw the app icons: an original mark, a blush curve (a curled early embryo, drawn freely)
-around a rose dot, on deep plum. Usage: python3 tools/icons/make_icons.py -> assets/*.png
+around a light-pink dot, on a pink-to-orchid gradient. Usage: python3 tools/icons/make_icons.py -> assets/*.png
 (needs Pillow). Outputs are committed."""
 import os
 from PIL import Image, ImageDraw
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 OUT = os.path.join(ROOT, "assets")
-TEAL = (122, 46, 110)
-DEEP = (78, 26, 72)
-CREAM = (253, 236, 245)
-CORAL = (240, 120, 172)
+TEAL = (207, 58, 134)
+DEEP = (154, 70, 170)
+CREAM = (255, 244, 250)
+CORAL = (255, 182, 220)
 
 
 def draw(size, pad=0.0, round_=True):
