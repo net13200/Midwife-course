@@ -76,6 +76,71 @@ const FIG = {
       ["אנדודרם", "אפיתל מערכת העיכול, דרכי הנשימה ושלפוחית השתן; פרנכימה של התריס, יותרת התריס, הכבד והלבלב; אפיתל חלל התוף."]
     ], [{ s: "EMB", p: 112, q: "Mesoderm also gives rise to the vascular system" }, { s: "EMB", p: 112, q: "The endodermal germ layer provides the epithelial lining" }]);
   },
+  /* Table 6.1: fetal growth (weeks after fertilization) */
+  fgrowth() {
+    return timeline("גדילת העובר: אורך קודקוד–עכוז ומשקל", [
+      ["שבועות 9–12", "CRL 5–8 ס\"מ · 10–45 גרם"], ["שבועות 17–20", "CRL 15–19 ס\"מ · 250–450 גרם"],
+      ["שבועות 25–28", "CRL 24–27 ס\"מ · 900–1300 גרם"], ["שבועות 33–36", "CRL 31–34 ס\"מ · 2200–2900 גרם"],
+      ["שבועות 37–38", "CRL 35–36 ס\"מ · 3000–3400 גרם"]
+    ], [{ s: "EMB", p: 118, tab: "6.1" }]);
+  },
+  /* Fig. 6.2: head size relative to body */
+  fhead() {
+    return timeline("גודל הראש ביחס לגוף", [
+      ["תחילת החודש השלישי", "כמחצית מאורך קודקוד–עכוז"], ["תחילת החודש החמישי", "כשליש מאורך קודקוד–עקב"], ["לידה", "כרבע מאורך קודקוד–עקב"]
+    ], [{ s: "EMB", p: 119, fig: "6.2" }]);
+  },
+  /* Table 6.2: developmental horizons (weeks) */
+  fhorizons() {
+    return timeline("אבני דרך בחיי העובר (שבועות)", [
+      ["7", "בלוטות טעם"], ["10", "בליעה"], ["14–16", "תנועות נשימה"], ["24", "תנועות מציצה"], ["24–26", "שמיעת קולות מסוימים"], ["28", "עיניים רגישות לאור"]
+    ], [{ s: "EMB", p: 122, tab: "6.2" }]);
+  },
+  /* Fig. 6.8: the placental membrane before and after the fourth month */
+  pbarrier() {
+    const rows = [["עד החודש הרביעי", "סינציום · ציטוטרופובלסט", "רקמת חיבור · אנדותל"], ["מהחודש הרביעי", "סינציום", "אנדותל"]];
+    return `<figure class="figbox"><figcaption class="figt">מה מפריד בין דם האם לדם העובר</figcaption><div class="pairs">${rows.map(([a, b, c]) =>
+      `<div class="pr"><b>${a}</b><span>${b}</span><span>${c}</span></div>`).join("")}</div>
+      <p class="cap">על פי ${cite([{ s: "EMB", p: 127, fig: "6.8" }])}</p></figure>`;
+  },
+  /* Fig. 6.13: maternal blood path through a cotyledon */
+  pflow() {
+    return timeline("דרכו של דם האם בשליה", [
+      ["עורק ספירלי", "80 עד 100 עורקים חודרים את הלוחית הדצידואלית. החלל צר, והלחץ גבוה."],
+      ["מרווח בין־סיסי", "הדם נדחף עמוק ושוטף את הסיסים. כ־150 מ\"ל, מתחלף 3 עד 4 פעמים בדקה."],
+      ["ורידי רירית הרחם", "כשהלחץ יורד, הדם חוזר אל הדצידואה ויוצא לוורידים."]
+    ], [{ s: "EMB", p: 132, fig: "6.13" }]);
+  },
+  /* Fig. 6.15: forming the umbilical cord */
+  cord() {
+    return timeline("כך נוצר חבל הטבור", [
+      ["שבוע 5", "בטבעת הטבור: הגבעול המחבר (אלנטואיס, 2 עורקים, וריד), גבעול החלמון, ותעלה בין החללים."],
+      ["אחר כך", "השפיר גדל ועוטף את הגבעולים: חבל הטבור הראשוני. בתוכו גם לולאות מעי."],
+      ["סוף החודש השלישי", "הלולאות חוזרות לבטן. נשארים כלי הטבור בתוך ג'לי וורטון."]
+    ], [{ s: "EMB", p: 136, fig: "6.15" }]);
+  },
+  /* amniotic fluid volume */
+  fluid() {
+    return timeline("כמות מי השפיר", [
+      ["שבוע 10", "כ־30 מ\"ל"], ["שבוע 20", "450 מ\"ל"], ["שבוע 37", "800 עד 1000 מ\"ל"],
+      ["מיעוט", "פחות מ־400 מ\"ל"], ["ריבוי", "1500 עד 2000 מ\"ל"]
+    ], [{ s: "EMB", p: 138, q: "approximately 30 ml at 10 weeks of gestation" }, { s: "EMB", p: 138, q: "oligohydramnios refers to a decreased" }]);
+  },
+  /* Figs. 6.17-6.18: membranes by twin type */
+  twins() {
+    return timeline("קרומים בתאומים", [
+      ["דו־ביציים", "לכל אחד שליה, כוריון ושפיר. השליות לפעמים מתאחות."],
+      ["חד־ביציים, שלב שני התאים", "לכל אחד שליה וכוריון משלו."],
+      ["חד־ביציים, בלסטוציסט מוקדם (השכיח)", "שליה וכוריון משותפים, שני שקי שפיר."],
+      ["חד־ביציים, דיסקה דו־שכבתית (נדיר)", "שליה, כוריון ושפיר משותפים."]
+    ], [{ s: "EMB", p: 140, fig: "6.17" }, { s: "EMB", p: 141, fig: "6.18" }]);
+  },
+  /* the three stages of labor */
+  labor() {
+    return timeline("שלושת שלבי הלידה", [
+      ["שלב 1", "מחיקה ופתיחה של צוואר הרחם, עד פתיחה מלאה."], ["שלב 2", "לידת העובר."], ["שלב 3", "לידת השליה והקרומים."]
+    ], [{ s: "EMB", p: 144, q: "Labor itself is divided into three stages" }]);
+  },
   /* one primary germ cell through meiosis I and II: the woman keeps one oocyte (plus three polar bodies),
      the man gets four sperm. Numbers are chromosomes per cell. */
   meiosis() {

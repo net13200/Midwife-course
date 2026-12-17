@@ -21,3 +21,10 @@ Questions that came up while writing. Until each is answered, the app uses the c
 
 7. **"Third week of gestation" (p. 65).** The book says "gestation" but, judging by p. 79 ("2 weeks after fertilization"), means the third week of development. The app says so in a point of its own. *Correct?*
 8. **Worked example with the book's alcohol problem (p. 85).** The app works out the timing itself (second missed period ≈ 8 weeks from the last period, assuming a 28-day cycle) because the book's answer is in the missing appendix. *OK to keep calculations like this, clearly marked?*
+
+## Chapter 6 (fetus, placenta, twins, birth)
+
+9. **Preterm birth = "before 34 weeks" (p. 145).** The book defines preterm delivery this way. The app shows the book's definition, labelled as the book's. *Keep, or add the current MoH definition (needs your approval as a source)?*
+10. **When can a fetus born early survive?** p. 120: a fetus born at 6.5–7 months has a 90% chance of surviving. The summary (p. 146) says a fetus born "during the sixth or the beginning of the seventh month has difficulty surviving". *For now: both shown, each cited.*
+11. **Left out: a sentence on IUGR incidence by race (p. 123).** I omitted it as not useful for the course. *Include it?*
+12. **Which clock? Fetal period and amniotic fluid.** p. 117 says the fetal period starts at the ninth week, counted from fertilization; the summary (p. 146) says "ninth week of gestation". Amniotic fluid volumes (p. 138) are given in "weeks of gestation" without saying from when. *The app uses weeks after fertilization for the fetal period and quotes the fluid weeks as written. Correct?*
