@@ -141,6 +141,41 @@ const FIG = {
       ["שלב 1", "מחיקה ופתיחה של צוואר הרחם, עד פתיחה מלאה."], ["שלב 2", "לידת העובר."], ["שלב 3", "לידת השליה והקרומים."]
     ], [{ s: "EMB", p: 144, q: "Labor itself is divided into three stages" }]);
   },
+  /* causes of birth defects */
+  dcauses() {
+    return timeline("מה גורם למומים מולדים", [
+      ["לא ידוע", "40% עד 60%"], ["שילוב גנטי וסביבתי", "20% עד 25%"], ["גנטי", "כ־15%"], ["סביבתי", "כ־10%"], ["תאומות", "0.5% עד 1%"]
+    ], [{ s: "EMB", p: 149, q: "In 40 to 60% of persons with birth defects, the cause is unknown" }]);
+  },
+  /* types of abnormalities */
+  dtypes() {
+    return timeline("סוגי מומים", [
+      ["מום התפתחותי", "בזמן יצירת המבנה. רובם בשבועות 3 עד 8."], ["שיבוש", "הרס של מבנה שכבר נוצר (פסי שפיר, אירוע בכלי דם)."],
+      ["עיוות", "כוח מכני ממושך (כף רגל קלובה). לעתים חולף."], ["תסמונת", "כמה מומים, סיבה משותפת ידועה."], ["אסוציאציה", "מומים שמופיעים יחד, סיבה לא ידועה."]
+    ], [{ s: "EMB", p: 150, q: "Malformations occur during formation of structures" }, { s: "EMB", p: 150, q: "association is the nonrandom" }]);
+  },
+  /* one defect, several sensitive windows: cleft palate */
+  dwindow() {
+    return timeline("חך שסוע: כמה חלונות רגישות", [
+      ["יום 6", "שלב הבלסטוציסט"], ["יום 14", "גסטרולציה"], ["שבוע 5", "ניצן הגפה המוקדם"], ["שבוע 7", "יצירת מדפי החך"]
+    ], [{ s: "EMB", p: 151, q: "cleft palate can be induced at the blastocyst stage" }, { s: "EMB", p: 153, q: "when the palatal shelves are forming" }]);
+  },
+  /* AFP high vs low */
+  afp() {
+    const rows = [["AFP גבוה", "מומי צינור עצבי · אומפלוצלה · גסטרוסכיזיס", "אקסטרופיה של השלפוחית · פסי שפיר · טרטומה עצה־זנבית · אטרזיה של המעי"],
+      ["AFP נמוך", "תסמונת דאון · טריזומיה 18", "חריגות בכרומוזומי המין · טריפלואידיה (גם hCG ואסטריול נמוכים)"]];
+    return `<figure class="figbox"><figcaption class="figt">חלבון עוברי אלפא (AFP) בדם האם</figcaption><div class="pairs">${rows.map(([a, b, c]) =>
+      `<div class="pr"><b>${a}</b><span>${b}</span><span>${c}</span></div>`).join("")}</div>
+      <p class="cap">על פי ${cite([{ s: "EMB", p: 163, q: "AFP levels increase in amniotic fluid" }, { s: "EMB", p: 163, q: "AFP concentrations decrease" }])}</p></figure>`;
+  },
+  /* amniocentesis vs CVS */
+  tests() {
+    const rows = [["דיקור מי שפיר", "20 עד 30 מ\"ל נוזל · בדרך כלל משבוע 14", "תרבית 8 עד 14 יום · אובדן עובר 1%"],
+      ["דגימת סיסי שליה", "5 עד 30 מ\"ג רקמה · דרך הבטן או הנרתיק", "תרבית 2 עד 3 ימים · סיכון אובדן פי 2 בערך"]];
+    return `<figure class="figbox"><figcaption class="figt">דיקור מי שפיר מול דגימת סיסי שליה</figcaption><div class="pairs">${rows.map(([a, b, c]) =>
+      `<div class="pr"><b>${a}</b><span>${b}</span><span>${c}</span></div>`).join("")}</div>
+      <p class="cap">על פי ${cite([{ s: "EMB", p: 163, q: "not usually performed before 14 weeks gestation" }, { s: "EMB", p: 164, q: "twofold greater than with amniocentesis" }])}</p></figure>`;
+  },
   /* one primary germ cell through meiosis I and II: the woman keeps one oocyte (plus three polar bodies),
      the man gets four sperm. Numbers are chromosomes per cell. */
   meiosis() {

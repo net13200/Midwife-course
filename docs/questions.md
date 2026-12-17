@@ -28,3 +28,10 @@ Questions that came up while writing. Until each is answered, the app uses the c
 10. **When can a fetus born early survive?** p. 120: a fetus born at 6.5–7 months has a 90% chance of surviving. The summary (p. 146) says a fetus born "during the sixth or the beginning of the seventh month has difficulty surviving". *For now: both shown, each cited.*
 11. **Left out: a sentence on IUGR incidence by race (p. 123).** I omitted it as not useful for the course. *Include it?*
 12. **Which clock? Fetal period and amniotic fluid.** p. 117 says the fetal period starts at the ninth week, counted from fertilization; the summary (p. 146) says "ninth week of gestation". Amniotic fluid volumes (p. 138) are given in "weeks of gestation" without saying from when. *The app uses weeks after fertilization for the fetal period and quotes the fluid weeks as written. Correct?*
+
+## Chapter 7 (birth defects, prenatal diagnosis)
+
+13. **Outdated term "mental retardation".** The book uses it throughout. The app writes "מוגבלות שכלית (mental retardation)". *OK?*
+14. **CRL window differs between chapters.** p. 123: CRL is accurate in weeks 7–14; p. 161: CRL is used in weeks 5–10 "of gestation". *Both shown, each cited.*
+15. **Fever in °F.** Problem 5 (p. 166) gives 104°F. Following the SI rule, the app writes 40°C and notes the book's 104°F. *OK?*
+16. **"Third to eighth weeks of gestation" (p. 151).** Read as weeks of development, as in question 7. *Correct?*
