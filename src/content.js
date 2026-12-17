@@ -548,6 +548,100 @@ const MODULES = [
     ]
   },
   {
+    id: "week3", unit: 1, src: "EMB", draft: 1, title: "השבוע השלישי: הדיסקה התלת־שכבתית", pages: "EMB 65–85",
+    concept: {
+      what: "בשבוע השלישי מתרחשת הגסטרולציה: מהאפיבלסט נוצרות שלוש שכבות הנבט, אקטודרם, מזודרם ואנדודרם. נוצרים המיתר (notochord) וצירי הגוף, ובטרופובלסט מתפתחים סיסים עם כלי דם.",
+      why: "זה השלב הרגיש ביותר לפגיעה מחומרים מזיקים, והוא חל כ־4 שבועות מהווסת האחרונה, כשהאישה עוד לא יודעת שהיא בהיריון. מכאן חשיבות ההדרכה לפני ההיריון ובתחילתו.",
+      c: [{ s: "EMB", p: 65, q: "establishes all three germ layers" }, { s: "EMB", p: 79, q: "is a highly sensitive stage for teratogenic insult" }]
+    },
+    lesson: [
+      { h: "גסטרולציה: שלוש שכבות הנבט", covers: ["Third Week of Development: Trilaminar Germ Disc", "Gastrulation: Formation of Embryonic Mesoderm and Endoderm"], pts: [
+        { t: "האירוע המרכזי של השבוע השלישי הוא הגסטרולציה (gastrulation): התהליך שיוצר בעובר את שלוש שכבות הנבט, אקטודרם (ectoderm), מזודרם (mesoderm) ואנדודרם (endoderm).", c: [{ s: "EMB", p: 65, q: "establishes all three germ layers" }] },
+        { t: "הספר כותב כאן \"השבוע השלישי להיריון\" (third week of gestation), אבל מתכוון לשבוע השלישי להתפתחות, כלומר מההפריה. ראו את דוגמת \"השבוע הרגיש\" בהמשך.", c: [{ s: "EMB", p: 65, q: "the third week of gestation" }, { s: "EMB", p: 79, q: "this stage is reached 2 weeks after fertilization" }] },
+        { t: "הגסטרולציה מתחילה ביצירת הפס הראשוני (primitive streak) על פני האפיבלסט. בעובר בן 15 עד 16 יום הוא נראה כחריץ צר עם בליטות קלות משני צדיו.", c: [{ s: "EMB", p: 65, q: "it is clearly visible as a narrow groove" }, { s: "EMB", p: 66, fig: "4.1" }, { s: "EMB", p: 67, fig: "4.2" }] },
+        { t: "בקצה הראשי של הפס נמצא הקשר הראשוני (primitive node): אזור מורם מעט סביב הגומה הראשונית (primitive pit).", c: [{ s: "EMB", p: 65, q: "the primitive node, consists of a slightly elevated area" }] },
+        { t: "תאי האפיבלסט נודדים אל הפס, מקבלים צורת בקבוק, מתנתקים מהאפיבלסט ומחליקים מתחתיו. התנועה פנימה נקראת אינווגינציה (invagination).", c: [{ s: "EMB", p: 65, q: "This inward movement is known as invagination" }, { s: "EMB", p: 68, fig: "4.3" }] },
+        { t: "חלק מהתאים דוחקים את ההיפובלסט ויוצרים את האנדודרם העוברי. אחרים מתמקמים בין האפיבלסט לאנדודרם ויוצרים מזודרם. התאים שנשארים באפיבלסט יוצרים אקטודרם.", c: [{ s: "EMB", p: 65, q: "creating the embryonic endoderm" }] },
+        { t: "לכן האפיבלסט הוא המקור של כל שכבות הנבט, וממנן נוצרים כל הרקמות והאיברים של העובר.", c: [{ s: "EMB", p: 65, q: "is the source of all of the germ layers" }] },
+        { t: "תאי המזודרם מתפשטים הצידה וקדימה, עד שהם פוגשים את המזודרם שמחוץ לעובר שמכסה את שק החלמון ואת השפיר. קדימה הם עוברים משני צדי הלוחית הקדם־מיתרית (prechordal plate).", c: [{ s: "EMB", p: 66, q: "they pass on each side of the prechordal plate" }] },
+        { t: "הלוחית הקדם־מיתרית נוצרת בין קצה המיתר לקרום הלוע־פה (buccopharyngeal membrane). בהמשך היא חשובה להשראת המוח הקדמי (forebrain).", c: [{ s: "EMB", p: 66, q: "the prechordal plate will be important for" }] },
+        { t: "קרום הלוע־פה, בקצה הראשי של הדיסקה, בנוי מאקטודרם ואנדודרם צמודים. הוא מסמן את פתח חלל הפה העתידי.", c: [{ s: "EMB", p: 67, q: "represents the future opening of the oral cavity" }] }
+      ] },
+      { h: "המיתר, קרום הביב והאלנטואיס", covers: ["Formation of the Notochord"], pts: [
+        { t: "תאים קדם־מיתריים (prenotochordal cells) נכנסים בגומה הראשונית ונעים קדימה עד הלוחית הקדם־מיתרית. הם משתלבים בהיפובלסט, ולזמן קצר יוצרים את לוחית המיתר (notochordal plate).", c: [{ s: "EMB", p: 67, q: "form the notochordal plate" }, { s: "EMB", p: 70, fig: "4.4" }] },
+        { t: "כשהאנדודרם מחליף את ההיפובלסט, תאי הלוחית מתנתקים ממנו ויוצרים חבל תאים מלא: המיתר הסופי (definitive notochord). הוא שוכן מתחת לצינור העצבי ומשמש בסיס לשלד הצירי (axial skeleton).", c: [{ s: "EMB", p: 67, q: "serves as the basis for the axial skeleton" }] },
+        { t: "המיתר מתארך מהראש לזנב: הקצה הראשי נוצר ראשון, וחלקים זנביים נוספים ככל שהפס הראשוני נסוג לאחור.", c: [{ s: "EMB", p: 67, q: "the cranial end forms first" }] },
+        { t: "במקום הגומה הראשונית, התעלה הנוירואנטרית (neurenteric canal) מחברת זמנית בין חלל השפיר לשק החלמון.", c: [{ s: "EMB", p: 68, q: "the neurenteric canal temporarily connects the amniotic and" }] },
+        { t: "בקצה הזנבי של הדיסקה נוצר קרום הביב (cloacal membrane): אקטודרם ואנדודרם צמודים בלי מזודרם ביניהם, כמו קרום הלוע־פה.", c: [{ s: "EMB", p: 68, q: "The cloacal membrane is formed at the caudal end" }] },
+        { t: "בערך ביום ה־16 הדופן האחורית של שק החלמון יוצרת שקע קטן לתוך הגבעול המחבר: האלנטואיס (allantois). באדם הוא נשאר רודימנטרי, אבל ייתכן שהוא מעורב במומי שלפוחית השתן.", c: [{ s: "EMB", p: 72, q: "appears around the 16th day of development" }] }
+      ] },
+      { h: "צירי הגוף", covers: ["Establishment of the Body Axes"], pts: [
+        { t: "צירי הגוף, ראש–זנב (anteroposterior), גב–בטן (dorsoventral) וימין–שמאל (left-right), נקבעים לפני הגסטרולציה ובמהלכה.", c: [{ s: "EMB", p: 72, q: "takes place before and during the period of gastrulation" }] },
+        { t: "ציר הראש–זנב: תאי האנדודרם הקרביים הקדמיים (AVE, anterior visceral endoderm) בקצה הקדמי של הדיסקה מבטאים גנים חיוניים ליצירת הראש: OTX2, LIM1, HESX1 והגורם המופרש cerberus.", c: [{ s: "EMB", p: 72, q: "This area, the anterior visceral endoderm (AVE)" }, { s: "EMB", p: 72, fig: "4.5" }] },
+        { t: "הגן Nodal, ממשפחת TGF-β, מתחיל את הפס הראשוני ושומר עליו.", c: [{ s: "EMB", p: 72, q: "initiated and maintained by expression of Nodal" }, { s: "EMB", p: 73, fig: "4.6" }] },
+        { t: "ציר הגב–בטן: BMP-4 (bone morphogenetic protein-4) מופרש בכל הדיסקה. יחד עם FGF (fibroblast growth factor) הוא מכוון מזודרם \"בטני\": כליות (מזודרם ביניים), דם ודופן הגוף (מזודרם צדדי).", c: [{ s: "EMB", p: 72, q: "In the presence of this protein and fibroblast growth factor" }] },
+        { t: "גנים בקשר הראשוני חוסמים את BMP-4, ולכן הקשר נקרא \"המארגן\" (organizer). chordin (שמופעל על ידי Goosecoid), noggin ו־follistatin הופכים את המזודרם הראשי ל\"גבי\": מיתר, סומיטים וסומיטומרים.", c: [{ s: "EMB", p: 72, q: "the node is the organizer" }, { s: "EMB", p: 73, q: "antagonize the activity of BMP-4" }] },
+        { t: "HNF-3β שומר על הקשר ובהמשך מכוון את המוח הקדמי והמוח התיכון. Goosecoid מווסת את התפתחות הראש: עודף או חוסר שלו גורמים למומי ראש קשים, כולל הכפלה.", c: [{ s: "EMB", p: 73, q: "HNF-3β maintains the node" }, { s: "EMB", p: 74, fig: "4.7" }] },
+        { t: "באזורים האמצעיים והזנביים, הגן Brachyury (T) מכוון יצירת מזודרם גבי. בהיעדרו הציר מתקצר (caudal dysgenesis), ומידת הקיצור תלויה בעיתוי החוסר.", c: [{ s: "EMB", p: 73, q: "controlled by the Brachyury (T) gene" }, { s: "EMB", p: 74, fig: "4.8" }] },
+        { t: "ציר ימין–שמאל: FGF-8 מהקשר ומהפס משרה ביטוי של Nodal רק בצד שמאל. בהמשך Nodal ו־Lefty-2 מגבירים את PITX2, גורם שעתוק שקובע את הצד השמאלי.", c: [{ s: "EMB", p: 75, q: "induces expression of Nodal but only on the left side" }, { s: "EMB", p: 75, fig: "4.9" }] },
+        { t: "Lefty-1 בצד שמאל של רצפת הצינור העצבי, ואולי גם SHH (sonic hedgehog), משמשים מחסום שמונע מאותות שמאליים לעבור לימין. NKX3.2 כנראה מכוון את הצד הימני.", c: [{ s: "EMB", p: 75, q: "may act as a barrier to prevent left-sided signals" }, { s: "EMB", p: 76, q: "restricted to the right lateral plate mesoderm" }] },
+        { t: "למה המפל מתחיל בשמאל לא ידוע. ייתכן שריסים (cilia) על תאי הקשר מכים ויוצרים מפל ריכוז של FGF-8 לשמאל. פגמים בחלבוני ריסים גורמים לפגמי צדדיות.", c: [{ s: "EMB", p: 76, q: "may involve cilia on cells in the node" }, { s: "EMB", p: 76, fig: "4.10" }] }
+      ] },
+      { h: "מפת הגורל וגדילת הדיסקה", fig: "fatemap", covers: ["Fate Map Established During Gastrulation", "Growth of the Embryonic Disc"], pts: [
+        { t: "אפשר למפות לאן הולך כל אזור באפיבלסט לפי המקום שבו הוא נכנס דרך הפס. זו מפת הגורל (fate map).", c: [{ s: "EMB", p: 76, q: "have been mapped and their ultimate fates determined" }, { s: "EMB", p: 77, fig: "4.11" }] },
+        { t: "מהקצה הראשי של הקשר: מיתר. משולי הקשר ומהקצה הראשי של הפס: מזודרם צירי (paraxial). מאמצע הפס: מזודרם ביניים (intermediate). מהחלק הזנבי יותר: מזודרם צדדי (lateral plate). מהקצה הזנבי ביותר: מזודרם שמחוץ לעובר.", c: [{ s: "EMB", p: 76, q: "cells that ingress through the cranial region of the node become notochord" }] },
+        { t: "הדיסקה, שטוחה ועגולה בהתחלה, מתארכת: רחבה בקצה הראשי וצרה בקצה הזנבי. היא גדלה בעיקר בחלק הראשי, בזכות נדידה מתמשכת של תאים מהפס.", c: [{ s: "EMB", p: 77, q: "Expansion of the embryonic disc occurs mainly in the cephalic region" }] },
+        { t: "הפס ממשיך לספק תאים עד סוף השבוע הרביעי, ואז מצטמק ונעלם.", c: [{ s: "EMB", p: 77, q: "rapidly shrinks, and soon disappears" }] },
+        { t: "בחלק הראשי שכבות הנבט מתחילות להתמיין באמצע השבוע השלישי, ובחלק הזנבי רק בסוף השבוע הרביעי. לכן העובר מתפתח מהראש לזנב (cephalocaudal).", c: [{ s: "EMB", p: 79, q: "causing the embryo to develop cephalocaudally" }, { s: "EMB", p: 78, fig: "4.12" }] }
+      ] },
+      { h: "פגיעה בעובר בזמן הגסטרולציה", covers: ["Teratogenesis Associated With Gastrulation", "Tumors Associated With Gastrulation"], pts: [
+        { t: "תחילת השבוע השלישי, תחילת הגסטרולציה, היא שלב רגיש מאוד לחומרים טרטוגניים (teratogens), כי אוכלוסיות התאים של איברים כמו העיניים והמוח כבר ממופות.", c: [{ s: "EMB", p: 79, q: "is a highly sensitive stage for teratogenic insult" }] },
+        { t: "דוגמה: מנות גבוהות של אלכוהול בשלב הזה הורגות תאים בקו האמצע הקדמי של הדיסקה. התוצאה: הולופרוזנצפליה (holoprosencephaly). המוח הקדמי קטן, שני החדרים הצדדיים מתאחדים לעתים לחדר אחד, והעיניים קרובות זו לזו (hypotelorism).", c: [{ s: "EMB", p: 79, q: "high doses of alcohol at this stage kill cells" }] },
+        { t: "השלב הזה מגיע שבועיים אחרי ההפריה, כלומר כ־4 שבועות מהווסת האחרונה. האישה עלולה לא לדעת שהיא בהיריון, ולכן לא לנקוט זהירות.", c: [{ s: "EMB", p: 79, q: "it is approximately 4 weeks from the last menses" }] },
+        { t: "דיסגנזיס זנבי (caudal dysgenesis, sirenomelia): נוצר מעט מדי מזודרם בקצה הזנבי. מכאן מומים בגפיים התחתונות, במערכת השתן והמין ובחוליות המותניות־עצתיות: גפיים מאוחות, היעדר כליות (renal agenesis), פי טבעת אטום ומומי איברי המין.", c: [{ s: "EMB", p: 79, q: "In caudal dysgenesis (sirenomelia)" }, { s: "EMB", p: 80, fig: "4.13" }] },
+        { t: "באדם המצב קשור לסוכרת של האם ולסיבות נוספות.", c: [{ s: "EMB", p: 79, q: "the condition is associated with maternal diabetes" }] },
+        { t: "היפוך איברים (situs inversus): האיברים בחזה ובבטן במיקום הפוך. מומים אחרים שכיחים רק מעט יותר. כ־20% מהחולים עם היפוך מלא סובלים גם מהרחבת סימפונות (bronchiectasis) ודלקת סינוסים כרונית בגלל ריסים פגומים (Kartagener syndrome).", c: [{ s: "EMB", p: 79, q: "Situs inversus is a condition" }] },
+        { t: "רצפי צדדיות (laterality sequences): אין היפוך מלא, אבל הגוף \"שמאלי\" או \"ימני\" משני הצדדים. בשמאליות כפולה יש טחולים רבים (polysplenia); בימניות כפולה אין טחול או שהוא קטן (asplenia). לעתים קרובות יש גם מומים אחרים, בעיקר מומי לב.", c: [{ s: "EMB", p: 79, q: "those with left-sided bilaterality have polysplenia" }] },
+        { t: "שרידי הפס הראשוני באזור העצה והעוקץ יכולים ליצור טרטומה עצתית־עוקצית (sacrococcygeal teratoma), עם רקמות משלוש שכבות הנבט. זה הגידול השכיח ביותר בילודים: 1 ל־37,000. היא יכולה לנבוע גם מתאי נבט ראשוניים שלא נדדו.", c: [{ s: "EMB", p: 80, q: "This is the most common tumor in newborns" }] },
+        { t: "הגידולים האלה עלולים להפוך לממאירים, ושכיחים יותר בנקבות.", c: [{ s: "EMB", p: 81, fig: "4.14" }] }
+      ] },
+      { h: "הסיסים: ראשוני, משני, שלישוני", fig: "villi", covers: ["Further Development of the Trophoblast"], pts: [
+        { t: "בתחילת השבוע השלישי יש בטרופובלסט סיסים ראשוניים: ליבה של ציטוטרופובלסט מכוסה סינציום.", c: [{ s: "EMB", p: 80, q: "that consist of a cytotrophoblastic core covered by a syncytial layer" }, { s: "EMB", p: 81, fig: "4.15" }] },
+        { t: "תאי מזודרם חודרים לליבה וגדלים לכיוון הדצידואה. זה סיס משני (secondary villus).", c: [{ s: "EMB", p: 80, q: "is known as a secondary villus" }] },
+        { t: "בסוף השבוע השלישי המזודרם בליבה מתמיין לתאי דם ולכלי דם קטנים: מערכת הנימים של הסיס. זה הסיס השלישוני (tertiary villus), או סיס השליה הסופי.", c: [{ s: "EMB", p: 80, q: "The villus is now known as a tertiary villus" }, { s: "EMB", p: 82, fig: "4.16" }] },
+        { t: "הנימים בסיסים מתחברים לנימים בלוחית הכוריון ובגבעול המחבר, ודרכם למחזור הדם של העובר. לכן, כשהלב מתחיל לפעום בשבוע הרביעי, הסיסים מוכנים לספק לעובר מזון וחמצן.", c: [{ s: "EMB", p: 82, q: "when the heart begins to beat in the fourth week of development" }] },
+        { t: "תאי הציטוטרופובלסט חודרים דרך הסינציום עד רירית הרחם ויוצרים מעטפת ציטוטרופובלסט חיצונית (cytotrophoblast shell). היא מקיפה את כל הטרופובלסט ומצמידה היטב את שק הכוריון לרקמת האם.", c: [{ s: "EMB", p: 82, q: "forming a thin outer cytotrophoblast shell" }, { s: "EMB", p: 83, fig: "4.17" }] },
+        { t: "סיסים שנמתחים מלוחית הכוריון אל הדצידואה הבסיסית (decidua basalis, החלק שבו תיווצר השליה) נקראים סיסי גזע או סיסי עיגון (stem, anchoring villi). הענפים שיוצאים מהם הם סיסים חופשיים (terminal villi), ודרכם יתבצע חילוף החומרים.", c: [{ s: "EMB", p: 82, q: "are called stem or anchoring" }, { s: "EMB", p: 84, fig: "4.18" }] },
+        { t: "חלל הכוריון גדל, וביום 19 או 20 העובר מחובר למעטפת הטרופובלסט רק בגבעול המחבר הצר, שיהפוך לחבל הטבור.", c: [{ s: "EMB", p: 82, q: "by the 19th or 20th" }] }
+      ] },
+      { h: "סיכום השבוע השלישי ושאלות לתרגול", covers: ["Summary", "Problems to Solve"], pts: [
+        { t: "הגסטרולציה מתחילה בהופעת הפס הראשוני והקשר. תאי אפיבלסט נכנסים פנימה ויוצרים אנדודרם ומזודרם, ולכן האפיבלסט נותן את כל שלוש שכבות הנבט.", c: [{ s: "EMB", p: 83, q: "epiblast gives rise to all three germ" }] },
+        { t: "בסוף השבוע השלישי שלוש שכבות הנבט קיימות באזור הראש. התהליך ממשיך לכיוון הזנב עד סוף השבוע הרביעי, וההתמיינות מתקדמת מהראש לזנב.", c: [{ s: "EMB", p: 85, q: "until the end of the 4th week" }] },
+        { t: "שאלות התרגול בספר עוסקות בשתייה מרובה בתחילת ההיריון, בגוש ליד העצה בעובר, בדיסגנזיס זנבי ובטחולים מרובים עם מיקום לב חריג. התשובות בנספח, שאינו בעותק שלנו.", c: [{ s: "EMB", p: 85, q: "consumes large quantities of alcohol at a party" }] }
+      ] }
+    ],
+    quiz: [
+      { sec: "גסטרולציה: שלוש שכבות הנבט", q: "מאיזו שכבה נוצרות כל שלוש שכבות הנבט של העובר?", o: ["האפיבלסט", "ההיפובלסט", "הטרופובלסט", "המזודרם שמחוץ לעובר"], a: 0,
+        e: "בגסטרולציה תאי אפיבלסט נכנסים דרך הפס ויוצרים אנדודרם ומזודרם. התאים שנשארים יוצרים אקטודרם.", c: [{ s: "EMB", p: 65, q: "is the source of all of the germ layers" }] },
+      { sec: "גסטרולציה: שלוש שכבות הנבט", q: "מה מסמן קרום הלוע־פה?", o: ["את פתח חלל הפה העתידי", "את פי הטבעת העתידי", "את מקום הלב", "את חבל הטבור"], a: 0,
+        e: "קרום הלוע־פה, אקטודרם ואנדודרם צמודים בקצה הראשי, מסמן את פתח הפה העתידי. קרום הביב נמצא בקצה הזנבי.", c: [{ s: "EMB", p: 67, q: "represents the future opening of the oral cavity" }] },
+      { sec: "המיתר, קרום הביב והאלנטואיס", q: "למה משמש המיתר (notochord)?", o: ["בסיס לשלד הצירי", "מקור תאי הדם", "דופן שק החלמון", "חלק מהשליה"], a: 0,
+        e: "המיתר שוכן מתחת לצינור העצבי ומשמש בסיס לשלד הצירי.", c: [{ s: "EMB", p: 67, q: "serves as the basis for the axial skeleton" }] },
+      { sec: "צירי הגוף", q: "איזה גן קובע את הצד השמאלי של הגוף, לפי הספר?", o: ["PITX2", "BMP-4", "OTX2", "HNF-3β"], a: 0,
+        e: "FGF-8 משרה Nodal בצד שמאל. Nodal ו־Lefty-2 מגבירים את PITX2, שקובע את הצד השמאלי.", c: [{ s: "EMB", p: 75, q: "induces expression of Nodal but only on the left side" }] },
+      { sec: "פגיעה בעובר בזמן הגסטרולציה", q: "השלב הרגיש של תחילת הגסטרולציה חל כמה זמן מהווסת האחרונה?", o: ["כ־4 שבועות", "כ־2 שבועות", "כ־8 שבועות", "כ־12 שבועות"], a: 0,
+        e: "שבועיים אחרי ההפריה, כלומר כ־4 שבועות מהווסת האחרונה. האישה עלולה לא לדעת שהיא בהיריון.", c: [{ s: "EMB", p: 79, q: "it is approximately 4 weeks from the last menses" }] },
+      { sec: "פגיעה בעובר בזמן הגסטרולציה", q: "איזה מום עלול להיגרם ממנות גבוהות של אלכוהול בתחילת הגסטרולציה?", o: ["הולופרוזנצפליה", "היפוך איברים", "שליית פתח", "תסמונת טרנר"], a: 0,
+        e: "האלכוהול הורג תאים בקו האמצע הקדמי. המוח הקדמי קטן, החדרים מתאחדים והעיניים קרובות זו לזו.", c: [{ s: "EMB", p: 79, q: "high doses of alcohol at this stage kill cells" }] },
+      { sec: "פגיעה בעובר בזמן הגסטרולציה", q: "באיזה מצב של האם קשור דיסגנזיס זנבי (sirenomelia)?", o: ["סוכרת", "יתר לחץ דם", "אנמיה", "עישון"], a: 0,
+        e: "באדם המצב קשור לסוכרת של האם ולסיבות נוספות.", c: [{ s: "EMB", p: 79, q: "the condition is associated with maternal diabetes" }] },
+      { sec: "פגיעה בעובר בזמן הגסטרולציה", q: "מהו הגידול השכיח ביותר בילודים, לפי הספר?", o: ["טרטומה עצתית־עוקצית", "רטינובלסטומה", "גידול וילמס", "לוקמיה"], a: 0,
+        e: "טרטומה עצתית־עוקצית משרידי הפס הראשוני, 1 ל־37,000.", c: [{ s: "EMB", p: 80, q: "This is the most common tumor in newborns" }] },
+      { sec: "הסיסים: ראשוני, משני, שלישוני", q: "מה מאפיין סיס שלישוני?", o: ["כלי דם בליבת המזודרם", "ליבה של ציטוטרופובלסט בלבד", "ליבה של מזודרם בלי כלי דם", "אין לו כיסוי סינציום"], a: 0,
+        e: "ראשוני: ליבת ציטוטרופובלסט. משני: ליבת מזודרם. שלישוני: כלי דם בליבה, מסוף השבוע השלישי.", c: [{ s: "EMB", p: 80, q: "The villus is now known as a tertiary villus" }] }
+    ]
+  },
+  {
     id: "fetus", unit: 1, src: "EMB", draft: 1, title: "מהחודש השלישי עד הלידה: גיל העובר ומועד הלידה", pages: "EMB 117–123",
     concept: {
       what: "בפרק זה סופרים את זמן ההיריון בשני שעונים: מתחילת הווסת התקינה האחרונה, ומההפריה. הספר מסביר למה מועד ההפריה קשה לקביעה, ואיך מעריכים את גיל העובר.",
@@ -605,6 +699,17 @@ const MODULES = [
    guess  – shown before the rule as an unscored warm-up: { k: "guess", sit, o, a, why, c }
    worked – shown after the rule: { k: "worked", sit, steps, c } */
 const EX = {
+  "week3|פגיעה בעובר בזמן הגסטרולציה": {
+    k: "worked",
+    sit: "אישה שתתה כמות גדולה של אלכוהול במסיבה. שלושה שבועות אחר כך היא מחמיצה וסת שנייה ברציפות. האם השתייה הייתה בשבוע הרגיש?",
+    steps: [
+      "וסת שנייה שהוחמצה: כ־8 שבועות מתחילת הווסת האחרונה. השתייה הייתה 3 שבועות קודם, כלומר כ־5 שבועות מהווסת האחרונה.",
+      "תחילת הגסטרולציה חלה שבועיים אחרי ההפריה, כ־4 שבועות מהווסת האחרונה. זה השלב הרגיש מאוד לחומרים טרטוגניים.",
+      "לכן השתייה הייתה סמוך לשלב הרגיש. לפי הספר, מנות גבוהות של אלכוהול בשלב הזה עלולות לגרום להולופרוזנצפליה.",
+      "החישוב מניח מחזור של 28 יום. זו שאלת תרגול מהספר, והתשובה המלאה בנספח שאינו בעותק שלנו."
+    ],
+    c: [{ s: "EMB", p: 79, q: "it is approximately 4 weeks from the last menses" }, { s: "EMB", p: 85, q: "consumes large quantities of alcohol at a party" }]
+  },
   "week2|השרשה חריגה": {
     k: "guess",
     sit: "אישה צעירה החמיצה שתי וסתות ומתלוננת על כאב בטן עז. לפי הספר, היכן סביר ביותר שהבלסטוציסט הושרש?",

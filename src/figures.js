@@ -37,6 +37,24 @@ const FIG = {
       `<div class="pr"><b>${a}</b><span>${b}</span><span>${c}</span></div>`).join("")}</div>
       <p class="cap">על פי ${cite([{ s: "EMB", p: 62, q: "known as the week of twos" }])}</p></figure>`;
   },
+  /* where epiblast cells go, by where they pass through the node and streak (cranial to caudal) */
+  fatemap() {
+    return timeline("מפת הגורל: מהראש לזנב לאורך הקשר והפס", [
+      ["הקצה הראשי של הקשר", "מיתר (notochord)."],
+      ["שולי הקשר וראש הפס", "מזודרם צירי: סומיטומרים וסומיטים."],
+      ["אמצע הפס", "מזודרם ביניים: מערכת השתן והמין."],
+      ["החלק הזנבי של הפס", "מזודרם צדדי: דופן הגוף."],
+      ["הקצה הזנבי ביותר", "מזודרם שמחוץ לעובר: הכוריון."]
+    ], [{ s: "EMB", p: 77, fig: "4.11" }]);
+  },
+  /* villus stages in weeks 2-3 */
+  villi() {
+    return timeline("שלושה שלבים של הסיס", [
+      ["סיס ראשוני (יום 13)", "ליבה של ציטוטרופובלסט, מכוסה סינציום."],
+      ["סיס משני (השבוע השלישי)", "ליבה של מזודרם, מכוסה ציטוטרופובלסט וסינציום."],
+      ["סיס שלישוני (סוף השבוע השלישי)", "כלי דם קטנים בליבת המזודרם. מתחברים למחזור הדם של העובר."]
+    ], [{ s: "EMB", p: 81, fig: "4.15" }, { s: "EMB", p: 57, q: "are known as primary villi" }]);
+  },
   /* one primary germ cell through meiosis I and II: the woman keeps one oocyte (plus three polar bodies),
      the man gets four sperm. Numbers are chromosomes per cell. */
   meiosis() {
