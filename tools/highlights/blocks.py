@@ -23,7 +23,7 @@ for pi, pg in enumerate(pdf.pages):
     cx0, ctop, cx1, cbot = pg.cropbox  # pdfplumber: top-left origin, same as MediaBox top
     W, H = cx1 - cx0, cbot - ctop
     lines = []
-    for ln in pg.extract_text_lines(layout=False, strip=True, return_chars=False):
+    for ln in pg.extract_text_lines(layout=False, strip=True, return_chars=False, x_tolerance=1.2):
         t = logical(ln["text"]).strip()
         if not t:
             continue

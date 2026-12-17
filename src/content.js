@@ -66,6 +66,58 @@ const MODULES = [
         o: ["בקהילה, במעקב אחרי נשים הרות", "במחלקת יולדות", "בפגייה", "במרכז סימולציה"], a: 0,
         e: "20 שעות ההתנסות בקהילה מוקדשות למעקב אחרי נשים הרות.", c: [{ s: "SYL", p: 1, q: "התנסות בקהילה מעקב אחרי נשים הרות" }] }
     ]
+  },
+  {
+    id: "fetus", unit: 1, src: "EMB", draft: 1, title: "מהחודש השלישי עד הלידה: גיל העובר ומועד הלידה", pages: "EMB 117–123",
+    concept: {
+      what: "בפרק זה סופרים את זמן ההיריון בשני שעונים: מתחילת הווסת התקינה האחרונה, ומההפריה. הספר מסביר למה מועד ההפריה קשה לקביעה, ואיך מעריכים את גיל העובר.",
+      why: "מיילדת מתעדת ומחשבת את גיל ההיריון ואת מועד הלידה. היא צריכה לדעת לפי איזה שעון נספר כל מספר, ומה מגביל את דיוק החישוב.",
+      c: [{ s: "EMB", p: 117, q: "length of pregnancy is considered to be 280 days" }, { s: "EMB", p: 123, q: "accurate determination of fetal size and age is important for managing pregnancy" }]
+    },
+    lesson: [
+      { h: "שני שעוני ההיריון", fig: "clocks", pts: [
+        { t: "בדרך כלל מחשבים את משך ההיריון כ־280 יום, שהם 40 שבועות, מתחילת הווסת התקינה האחרונה (LNMP, last normal menstrual period).", c: [{ s: "EMB", p: 117, q: "length of pregnancy is considered to be 280 days or 40 weeks after the onset of the last normal menstrual period" }] },
+        { t: "חישוב מדויק יותר: 266 יום, שהם 38 שבועות, מההפריה (fertilization).", c: [{ s: "EMB", p: 117, q: "more accurately 266 days or 38 weeks after fertilization" }, { s: "EMB", p: 122, q: "date of birth is most accurately indicated as 266 days" }] },
+        { t: "ההפרש בין שני החישובים הוא 14 יום (280 פחות 266).", c: [{ s: "EMB", p: 117, q: "280 days 266 days" }] },
+        { t: "בפרקי ההתפתחות בספר, הגיל נספר מההפריה, בשבועות או בחודשים קלנדריים.", c: [{ s: "EMB", p: 117, q: "age is calculated from the time of fertilization" }] },
+        { t: "הביצית (oocyte) מופרית בדרך כלל בתוך 12 שעות מהביוץ (ovulation).", c: [{ s: "EMB", p: 122, q: "oocyte is usually fertilized within 12 hours of ovulation" }] },
+        { t: "תאי זרע (sperm) שהגיעו לדרכי המין עד 6 ימים לפני הביוץ יכולים לשרוד ולהפרות את הביצית.", c: [{ s: "EMB", p: 122, q: "sperm deposited in the reproductive tract up to 6 days prior to ovulation" }] },
+        { t: "לכן רוב ההריונות נוצרים מקיום יחסי מין בחלון של 6 ימים, שמסתיים ביום הביוץ.", c: [{ s: "EMB", p: 122, q: "6-day period that ends on the day of ovulation" }] }
+      ] },
+      { h: "חישוב מועד הלידה וקביעת גיל העובר", covers: ["TIME OF BIRTH"], pts: [
+        { t: "את יום ההפריה קשה לקבוע. אישה הרה פונה לרופא בדרך כלל אחרי שתי וסתות שלא הגיעו, ואז זיכרונה לגבי מועד קיום יחסי המין לרוב אינו ברור.", c: [{ s: "EMB", p: 123, q: "missed two successive menstrual bleeds recollection about coitus is usually vague" }] },
+        { t: "הרופא המיילד מחשב את מועד הלידה כ־280 יום (40 שבועות) מהיום הראשון של הווסת התקינה האחרונה (LNMP, last normal menstrual period).", c: [{ s: "EMB", p: 123, q: "obstetrician calculates the date of birth as 280 days or 40 weeks from the first day of the LNMP" }] },
+        { t: "אצל נשים עם מחזור סדיר של 28 יום, השיטה מדויקת למדי.", c: [{ s: "EMB", p: 123, q: "regular 28-day menstrual periods the method is fairly accurate" }] },
+        { t: "כשהמחזור אינו סדיר, החישוב עלול לטעות במידה ניכרת.", c: [{ s: "EMB", p: 123, q: "when cycles are irregular, substantial miscalculations may be made" }] },
+        { t: "גורם נוסף שמסבך את החישוב: דימום כ־14 יום אחרי ההפריה. הדימום נגרם מפעילות כרסום (erosive activity) של הבלסטוציסט (blastocyst) בזמן ההשרשה (implantation).", c: [{ s: "EMB", p: 123, q: "bleeding about 14 days after fertilization as a result of erosive activity by the implanting blastocyst" }] },
+        { t: "רוב העוברים (fetuses) נולדים בטווח של 10 עד 14 יום מהמועד המחושב.", c: [{ s: "EMB", p: 123, q: "born within 10 to 14 days of the calculated delivery date" }] },
+        { t: "עובר שנולד מוקדם בהרבה מהמועד מוגדר פג (premature). עובר שנולד מאוחר בהרבה מוגדר לאחר המועד (postmature). הספר אינו מגדיר כאן גבול במספר ימים.", c: [{ s: "EMB", p: 123, q: "much earlier they are categorized as premature if born later they are considered postmature" }] },
+        { t: "להערכת גיל העובר משלבים את מועד תחילת הווסת האחרונה עם אורך העובר, משקלו ומאפיינים מורפולוגיים האופייניים לכל חודש התפתחות.", c: [{ s: "EMB", p: 123, q: "combining data on the onset of the last menstrual period with fetal length weight" }] },
+        { t: "אולטרסאונד (ultrasound) מודד את אורך קודקוד–עכוז (CRL, crown-rump length) בדיוק של 1 עד 2 ימים, בשבועות 7 עד 14.", c: [{ s: "EMB", p: 123, q: "ultrasound accurate (1 to 2 days) measurement of CRL during the 7th to 14th weeks" }] },
+        { t: "בשבועות 16 עד 30 מודדים בדרך כלל קוטר דו־קודקודי (BPD, biparietal diameter), היקף ראש, היקף בטן ואורך עצם הירך.", c: [{ s: "EMB", p: 123, q: "16th to 30th weeks are biparietal diameter (BPD), head and abdominal circumference, and femur length" }] },
+        { t: "בשני טווחי השבועות האלה הספר אינו מציין אם השבועות נספרים מההפריה או מתחילת הווסת האחרונה.", c: [{ s: "EMB", p: 123, q: "7th to 14th weeks 16th to 30th weeks" }] },
+        { t: "קביעה מדויקת של גודל העובר וגילו חשובה לניהול ההיריון. היא חשובה במיוחד כשלאם אגן קטן, או כשלעובר יש מום מולד.", c: [{ s: "EMB", p: 123, q: "important for managing pregnancy, especially if the mother has a small pelvis or the baby has a birth defect" }] }
+      ] }
+    ],
+    quiz: [
+      { sec: "חישוב מועד הלידה וקביעת גיל העובר", q: "ממתי סופרים את 280 הימים בחישוב מועד הלידה של הרופא המיילד?",
+        o: ["מהיום הראשון של הווסת התקינה האחרונה", "מיום ההפריה", "מיום הביוץ", "מיום ההשרשה"], a: 0,
+        e: "הרופא המיילד מחשב 280 יום (40 שבועות) מהיום הראשון של הווסת התקינה האחרונה (LNMP).", c: [{ s: "EMB", p: 123, q: "obstetrician calculates the date of birth as 280 days or 40 weeks from the first day of the LNMP" }] },
+      { sec: "שני שעוני ההיריון", q: "לפי הספר, כמה ימים עוברים מההפריה עד הלידה?", o: ["266", "280", "252", "294"], a: 0,
+        e: "266 יום, שהם 38 שבועות, מההפריה. 280 יום נספרים מתחילת הווסת התקינה האחרונה.", c: [{ s: "EMB", p: 122, q: "date of birth is most accurately indicated as 266 days" }] },
+      { sec: "שני שעוני ההיריון", q: "בתוך כמה זמן מהביוץ מופרית הביצית בדרך כלל?", o: ["12 שעות", "3 ימים", "6 ימים", "24 עד 48 שעות"], a: 0,
+        e: "הביצית מופרית בדרך כלל בתוך 12 שעות מהביוץ.", c: [{ s: "EMB", p: 122, q: "oocyte is usually fertilized within 12 hours of ovulation" }] },
+      { sec: "שני שעוני ההיריון", q: "לפי הספר, עד כמה ימים לפני הביוץ יכולים תאי זרע לשרוד ולהפרות?", o: ["6", "2", "10", "14"], a: 0,
+        e: "תאי זרע שהגיעו לדרכי המין עד 6 ימים לפני הביוץ יכולים לשרוד ולהפרות. לכן חלון ההפריה הוא 6 ימים שמסתיימים ביום הביוץ.", c: [{ s: "EMB", p: 122, q: "sperm deposited in the reproductive tract up to 6 days prior to ovulation" }] },
+      { sec: "חישוב מועד הלידה וקביעת גיל העובר", q: "איזה מדד אולטרסאונד מדויק ב־1 עד 2 ימים בשבועות 7 עד 14?",
+        o: ["אורך קודקוד–עכוז (CRL)", "קוטר דו־קודקודי (BPD)", "אורך עצם הירך", "היקף בטן"], a: 0,
+        e: "מדידת CRL באולטרסאונד מדויקת ב־1 עד 2 ימים בשבועות 7 עד 14. BPD, היקפי ראש ובטן ואורך עצם הירך משמשים בשבועות 16 עד 30.", c: [{ s: "EMB", p: 123, q: "ultrasound accurate (1 to 2 days) measurement of CRL during the 7th to 14th weeks" }] },
+      { sec: "חישוב מועד הלידה וקביעת גיל העובר", q: "מה מהבאים מוזכר בספר כגורם שמסבך את חישוב מועד הלידה?",
+        o: ["דימום כ־14 יום אחרי ההפריה, בזמן ההשרשה", "גיל האם", "מספר ההריונות הקודמים", "משקל האם לפני ההיריון"], a: 0,
+        e: "הספר מזכיר מחזור לא סדיר, וגם דימום כ־14 יום אחרי ההפריה שנגרם מפעילות הכרסום של הבלסטוציסט בזמן ההשרשה.", c: [{ s: "EMB", p: 123, q: "bleeding about 14 days after fertilization as a result of erosive activity by the implanting blastocyst" }] },
+      { sec: "חישוב מועד הלידה וקביעת גיל העובר", q: "רוב העוברים נולדים בטווח של כמה ימים מהמועד המחושב?", o: ["10 עד 14 יום", "3 עד 5 ימים", "21 עד 28 יום", "30 יום"], a: 0,
+        e: "רוב העוברים נולדים בטווח של 10 עד 14 יום מהמועד המחושב.", c: [{ s: "EMB", p: 123, q: "born within 10 to 14 days of the calculated delivery date" }] }
+    ]
   }
 ];
 
@@ -73,6 +125,24 @@ const MODULES = [
    guess  – shown before the rule as an unscored warm-up: { k: "guess", sit, o, a, why, c }
    worked – shown after the rule: { k: "worked", sit, steps, c } */
 const EX = {
+  "fetus|שני שעוני ההיריון": {
+    k: "guess",
+    sit: "אישה בשבוע 40 להיריון, לפי תחילת הווסת התקינה האחרונה שלה. כמה שבועות עברו מההפריה, לפי הספר?",
+    o: ["38 שבועות", "40 שבועות", "42 שבועות"], a: 0,
+    why: "הספר מחשב 280 יום (40 שבועות) מתחילת הווסת התקינה האחרונה, ו־266 יום (38 שבועות) מההפריה. ההפרש הוא 14 יום.",
+    c: [{ s: "EMB", p: 117, q: "length of pregnancy is considered to be 280 days" }]
+  },
+  "fetus|חישוב מועד הלידה וקביעת גיל העובר": {
+    k: "worked",
+    sit: "הווסת התקינה האחרונה התחילה ב־1 במרץ 2026. המחזור סדיר, 28 יום. מה מועד הלידה המחושב?",
+    steps: [
+      "השיטה: 280 יום (40 שבועות) מהיום הראשון של הווסת התקינה האחרונה.",
+      "1 במרץ 2026 ועוד 280 יום: 6 בדצמבר 2026. זה מועד הלידה המחושב.",
+      "המחזור סדיר ובן 28 יום, ולכן השיטה מדויקת למדי. במחזור לא סדיר החישוב עלול לטעות במידה ניכרת.",
+      "רוב העוברים נולדים בטווח של 10 עד 14 יום מהמועד המחושב."
+    ],
+    c: [{ s: "EMB", p: 123, q: "obstetrician calculates the date of birth as 280 days or 40 weeks from the first day of the LNMP" }, { s: "EMB", p: 123, q: "born within 10 to 14 days of the calculated delivery date" }]
+  },
   "course|חוזרים ונהלים כחומר לבחינה": {
     k: "guess",
     sit: "חוזר של מינהל הסיעוד עודכן חודש לפני מועד בחינת הגמר הממשלתית. האם הגרסה המעודכנת היא חומר לבחינה?",

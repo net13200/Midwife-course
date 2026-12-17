@@ -77,6 +77,7 @@ a.tile{color:inherit;text-decoration:none}
 .tick.full{background:var(--ok);border-color:var(--ok);color:#fff}
 .chip{display:inline-block;font-size:13px;font-weight:700;color:var(--pri);border:1px solid currentColor;border-radius:999px;padding:1px 9px;white-space:nowrap}
 .chip.soon{color:var(--soft)}
+svg.fig{display:block;width:100%;height:auto;color:var(--ink);font-family:Assistant,system-ui,sans-serif}
 .flowtop{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
 .lnk{background:none;border:0;color:var(--pri);font-weight:700;padding:8px 0;min-height:44px}
 .dots{display:flex;gap:3px;margin:8px 0 16px}
@@ -215,11 +216,18 @@ mark{background:color-mix(in srgb,var(--acc) 30%,transparent);color:inherit;bord
 const $=s=>document.querySelector(s);
 const V=()=>$("#view");
 function esc(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+/* Hebrew text with English terms: escape, then isolate each parenthesised Latin run as LTR
+   so "(LNMP, last normal menstrual period)" keeps its order inside RTL text */
+function he(s){return esc(s).replace(/\(([^()\u0590-\u05FF]*[A-Za-z][^()\u0590-\u05FF]*)\)/g,'<bdi class="en" dir="ltr">($1)</bdi>')}
 /* ---------- citations ---------- */
+/* printed page <-> PDF page, from the source's map (see src/sources.js) */
+const pmap=id=>(SOURCES[id]&&SOURCES[id].pdf.map)||[[1,1]];
+function pdfPage(id,printed){const seg=pmap(id).filter(s=>s[1]<=printed).pop();return seg?seg[0]+printed-seg[1]:printed}
+function printedPage(id,pdf){const seg=pmap(id).filter(s=>s[0]<=pdf).pop();return seg?seg[1]+pdf-seg[0]:pdf}
 const citeKey=c=>[c.s,c.p,c.fig||"",c.tab||"",c.q||""].join("|");
 const citeLabel=c=>`${c.s} p. ${c.p}${c.fig?", Fig. "+c.fig:""}${c.tab?", Table "+c.tab:""}`;
 function cite(list){return (list||[]).map(c=>`<button type="button" class="cite${SOURCES[c.s]&&SOURCES[c.s].status==="ready"?"":" pending"}" data-ck="${esc(citeKey(c))}" aria-label="מקור: ${esc(citeLabel(c))}"><bdi dir="ltr">[${esc(citeLabel(c))}]</bdi></button>`).join("")}
-const ptHTML=p=>`<li>${esc(p.t)} <span class="cites">${cite(p.c)}</span></li>`;
+const ptHTML=p=>`<li>${he(p.t)} <span class="cites">${cite(p.c)}</span></li>`;
 const CITES={};
 function walkCites(fn){
  MODULES.forEach(m=>{(m.concept?m.concept.c:[]).forEach(fn);m.lesson.forEach(s=>s.pts.forEach(p=>p.c.forEach(fn)));m.quiz.forEach(q=>q.c.forEach(fn))});
@@ -246,10 +254,10 @@ const DISC=`<div class="disc" role="note"><span aria-hidden="true">ⓘ</span><sp
 const exFor=(m,s)=>EX[m.id+"|"+s.h]||null;
 const figFor=s=>s.fig&&FIG[s.fig]?FIG[s.fig]():"";
 const secBody=s=>figFor(s)+`<ul>${s.pts.map(ptHTML).join("")}</ul>`;
-const conceptHTML=m=>{const c=m.concept;if(!c)return"";return `<div class="concept"><div class="cblock"><b>מה זה</b><p>${esc(c.what)}</p></div><div class="cblock"><b>למה זה חשוב למיילדת</b><p>${esc(c.why)}</p></div><p class="cap">${cite(c.c)}</p></div>`};
+const conceptHTML=m=>{const c=m.concept;if(!c)return"";return `<div class="concept"><div class="cblock"><b>מה זה</b><p>${he(c.what)}</p></div><div class="cblock"><b>למה זה חשוב למיילדת</b><p>${he(c.why)}</p></div><p class="cap">${cite(c.c)}</p></div>`};
 function secSteps(m,s){const e=exFor(m,s),out=[];if(e&&e.k==="guess")out.push({t:"ex",e,s,m});out.push({t:"rule",s,m});if(e&&e.k==="worked")out.push({t:"worked",e,s,m});s.qs.forEach(q=>out.push({t:"q",q,m}));return out}
 function steps(m){const out=m.concept?[{t:"concept"}]:[];m.lesson.forEach(s=>out.push(...secSteps(m,s)));out.push({t:"end"});return out}
-function exStatic(m,s){const e=exFor(m,s);if(!e)return"";return e.k==="guess"?`<details class="exbox"><summary>מה יקרה? דוגמה</summary><p>${esc(e.sit)}</p><p><b>${esc(e.o[e.a])}</b><br>${esc(e.why)} ${cite(e.c)}</p></details>`:`<details class="exbox"><summary>דוגמה פתורה</summary><p>${esc(e.sit)}</p><ol class="wk">${e.steps.map(x=>`<li>${esc(x)}</li>`).join("")}</ol><p class="cap">${cite(e.c)}</p></details>`}
+function exStatic(m,s){const e=exFor(m,s);if(!e)return"";return e.k==="guess"?`<details class="exbox"><summary>מה יקרה? דוגמה</summary><p>${he(e.sit)}</p><p><b>${he(e.o[e.a])}</b><br>${he(e.why)} ${cite(e.c)}</p></details>`:`<details class="exbox"><summary>דוגמה פתורה</summary><p>${he(e.sit)}</p><ol class="wk">${e.steps.map(x=>`<li>${he(x)}</li>`).join("")}</ol><p class="cap">${cite(e.c)}</p></details>`}
 function nextUp(){
  if(st.last&&byId[st.last]){const m=byId[st.last];const[n,t]=modPct(m);const p=st.pos[m.id]||0;if(n<t||p>0)return m}
  return MODULES.find(m=>modPct(m)[0]<m.quiz.length)||null;
@@ -273,7 +281,7 @@ function home(){
  $("#rev").onclick=()=>quizRun(ALL.filter(q=>st.ans[q.id]===0),"חזרה על טעויות");
 }
 /* ---------- units ---------- */
-function modRow(m){const[n,t]=modPct(m);return `<button class="mod" data-flow="${m.id}"><span class="tick ${n===t?"full":""}">${n===t?"✓":n}</span><span><b>${esc(m.title)}</b><small>${n}/${t} נשלטו</small><div class="bar"><i style="inline-size:${100*n/t}%"></i></div></span><span class="chip">${steps(m).length-1} שלבים</span></button>`}
+function modRow(m){const[n,t]=modPct(m);return `<button class="mod" data-flow="${m.id}"><span class="tick ${n===t?"full":""}">${n===t?"✓":n}</span><span><b>${esc(m.title)}${m.draft?` <span class="chip soon">טיוטה לאישור</span>`:""}</b><small>${n}/${t} נשלטו</small><div class="bar"><i style="inline-size:${100*n/t}%"></i></div></span><span class="chip">${steps(m).length-1} שלבים</span></button>`}
 function units(){
  tabs("units");
  const intro=MODULES.filter(m=>m.unit===0);
@@ -305,10 +313,10 @@ function drawFlow(){
  st.pos[m.id]=s.t==="end"?0:i;save();
  const prog=`<div class="dots">${S.slice(0,-1).map((x,k)=>`<i class="${k<i?"d":k===i?"c":""}"></i>`).join("")}</div>`;
  let body="",canNext=true;
- if(s.t==="concept")body=`<div class="card rule"><div class="kind">הרעיון</div><h2>${esc(m.title)}</h2>${conceptHTML(m)}</div>`;
+ if(s.t==="concept")body=`<div class="card rule"><div class="kind">הרעיון${m.draft?` <span class="chip soon">טיוטה לאישור</span>`:""}</div><h2>${esc(m.title)}</h2>${conceptHTML(m)}</div>`;
  else if(s.t==="ex"){const e=s.e,done=s.pick!==undefined;if(!s.order)s.order=shuffle(e.o.map((_,k)=>k));
-  body=`<div class="card"><div class="kind">מה יקרה? · חימום</div><p class="exq">${esc(e.sit)}</p><div class="opts">${s.order.map((oi,k)=>`<button class="opt${done&&oi===e.a?" good":""}${done&&oi===s.pick&&s.pick!==e.a?" wrong":""}" data-x="${oi}" ${done?"disabled":""}><span class="k">${LET[k]}</span><span>${esc(e.o[oi])}</span></button>`).join("")}</div>${done?`<div class="fb${s.pick===e.a?"":" x"}"><b>${s.pick===e.a?"ניחוש טוב.":"לא בדיוק: "+esc(e.o[e.a])}</b>${esc(e.why)} ${cite(e.c)}</div>`:""}<p class="warm">חימום לפני הכלל: מנחשים, ואז רואים למה. זה לא נספר בציון.</p></div>`}
- else if(s.t==="worked")body=`<div class="card rule"><div class="kind">דוגמה פתורה</div><p class="exq" style="font-weight:600">${esc(s.e.sit)}</p><ol class="wk">${s.e.steps.map(x=>`<li>${esc(x)}</li>`).join("")}</ol><p class="cap">${cite(s.e.c)}</p></div>`;
+  body=`<div class="card"><div class="kind">מה יקרה? · חימום</div><p class="exq">${he(e.sit)}</p><div class="opts">${s.order.map((oi,k)=>`<button class="opt${done&&oi===e.a?" good":""}${done&&oi===s.pick&&s.pick!==e.a?" wrong":""}" data-x="${oi}" ${done?"disabled":""}><span class="k">${LET[k]}</span><span>${he(e.o[oi])}</span></button>`).join("")}</div>${done?`<div class="fb${s.pick===e.a?"":" x"}"><b>${s.pick===e.a?"ניחוש טוב.":"לא בדיוק: "+he(e.o[e.a])}</b>${he(e.why)} ${cite(e.c)}</div>`:""}<p class="warm">חימום לפני הכלל: מנחשים, ואז רואים למה. זה לא נספר בציון.</p></div>`}
+ else if(s.t==="worked")body=`<div class="card rule"><div class="kind">דוגמה פתורה</div><p class="exq" style="font-weight:600">${he(s.e.sit)}</p><ol class="wk">${s.e.steps.map(x=>`<li>${he(x)}</li>`).join("")}</ol><p class="cap">${cite(s.e.c)}</p></div>`;
  else if(s.t==="rule")body=`<div class="card rule"><div class="kind">שיעור</div><h2>${esc(s.s.h)}</h2>${secBody(s.s)}</div>`;
  else if(s.t==="q"){if(!s.order)s.order=shuffle(s.q.o.map((_,k)=>k));body=`<div class="card"><div class="kind">בדיקה מהירה</div>${qHTML(s.q,s.order,s.ans)}</div>`;canNext=s.ans!==undefined}
  else{const nx=MODULES[MODULES.indexOf(m)+1];const[n,t]=modPct(m);
@@ -321,9 +329,9 @@ function drawFlow(){
 }
 function qHTML(q,order,ans){
  const done=ans!==undefined;
- const opts=order.map((oi,k)=>`<button class="opt${done&&oi===q.a?" good":""}${done&&oi===ans&&ans!==q.a?" wrong":""}" data-o="${oi}" ${done?"disabled":""}><span class="k">${LET[k]}</span><span>${esc(q.o[oi])}</span></button>`).join("");
- const fb=done?`<div class="fb${ans===q.a?"":" x"}"><b>${ans===q.a?"נכון.":"לא בדיוק. התשובה: "+esc(q.o[q.a])}</b>${esc(q.e)} ${cite(q.c)}</div>`:"";
- return `<p class="q">${esc(q.q)}</p><div class="opts">${opts}</div>${fb}`;
+ const opts=order.map((oi,k)=>`<button class="opt${done&&oi===q.a?" good":""}${done&&oi===ans&&ans!==q.a?" wrong":""}" data-o="${oi}" ${done?"disabled":""}><span class="k">${LET[k]}</span><span>${he(q.o[oi])}</span></button>`).join("");
+ const fb=done?`<div class="fb${ans===q.a?"":" x"}"><b>${ans===q.a?"נכון.":"לא בדיוק. התשובה: "+he(q.o[q.a])}</b>${he(q.e)} ${cite(q.c)}</div>`:"";
+ return `<p class="q">${he(q.q)}</p><div class="opts">${opts}</div>${fb}`;
 }
 function record(q,oi){st.ans[q.id]=oi===q.a?1:0;save();header()}
 function quizRun(list,label){if(!list.length)return;F=null;R={list:shuffle(list).map(q=>({q,order:shuffle(q.o.map((_,k)=>k))})),i:0,score:0,label};drawRun()}
@@ -358,7 +366,7 @@ function review(){
 function flip(){
  tabs("review");F=null;
  const order=[0,undefined,1].flatMap(v=>ALL.filter(q=>st.ans[q.id]===v));
- V().innerHTML=`<div class="flowtop"><a class="lnk" href="#review">→ חזרה</a></div><h2 class="grp" style="margin-top:4px">כרטיסיות</h2><p class="soft" style="margin:0 0 10px">קודם אלה שטעית בהן, אחר כך אלה שלא נענו.</p>`+order.map(q=>`<details class="flip"><summary><span>${st.ans[q.id]===0?`<span class="miss">טעות · </span>`:""}${esc(q.q)}</span></summary><div class="ans"><b>${esc(q.o[q.a])}</b>${esc(q.e)} ${cite(q.c)} <span class="soft" style="font-size:13px">${esc(q.mod.title)}</span></div></details>`).join("");
+ V().innerHTML=`<div class="flowtop"><a class="lnk" href="#review">→ חזרה</a></div><h2 class="grp" style="margin-top:4px">כרטיסיות</h2><p class="soft" style="margin:0 0 10px">קודם אלה שטעית בהן, אחר כך אלה שלא נענו.</p>`+order.map(q=>`<details class="flip"><summary><span>${st.ans[q.id]===0?`<span class="miss">טעות · </span>`:""}${he(q.q)}</span></summary><div class="ans"><b>${he(q.o[q.a])}</b>${he(q.e)} ${cite(q.c)} <span class="soft" style="font-size:13px">${esc(q.mod.title)}</span></div></details>`).join("");
  window.scrollTo({top:0});
 }
 /* ---------- glossary ---------- */
@@ -368,7 +376,7 @@ function gloss(){
  V().innerHTML=`<h2 class="grp">מילון מונחים</h2><p class="soft" style="margin:0 0 10px">מונח עברי אחד לכל מושג בכל האפליקציה, עם המונח באנגלית ובהפניה למקור.</p>`+(list.length?`<input class="srch" id="gq" type="search" placeholder="חיפוש מונח בעברית או באנגלית" autocomplete="off"><div id="gl">${glHTML(list)}</div>`:`<p>המילון יתמלא עם פרק האמבריולוגיה: כל מונח עם הגדרה קצרה והפניה לעמוד בספר.</p>`);
  const gq=$("#gq");if(gq)gq.oninput=()=>{const t=gq.value.trim().toLowerCase();$("#gl").innerHTML=glHTML(list.filter(g=>(g.he+" "+g.en+" "+g.d).toLowerCase().includes(t)))};
 }
-const glHTML=list=>list.map(g=>`<div class="gl" id="g-${esc(g.en)}"><b>${esc(g.he)}</b> <bdi class="en" dir="ltr">(${esc(g.en)})</bdi>${g.noHe?` <span class="chip soon">אין מונח עברי מקובל</span>`:""}<p>${esc(g.d)} ${cite(g.c)}</p></div>`).join("")||`<p class="soft">לא נמצא.</p>`;
+const glHTML=list=>list.map(g=>`<div class="gl" id="g-${esc(g.en)}"><b>${esc(g.he)}</b> <bdi class="en" dir="ltr">(${esc(g.en)})</bdi>${g.noHe?` <span class="chip soon">אין מונח עברי מקובל</span>`:""}<p>${he(g.d)} ${cite(g.c)}</p></div>`).join("")||`<p class="soft">לא נמצא.</p>`;
 /* ---------- search ---------- */
 function find(){
  tabs("find");F=null;
@@ -478,7 +486,7 @@ async function renderPage(scrollTo){
  const doc=PV.docs[PV.src];if(!doc)return;
  const n=PV.page=clamp(PV.page,1,doc.numPages);
  const Rf=PV.ref,items=PV.items||[];
- $("#pvNum").innerHTML=`<bdi dir="ltr">${PV.src} p. ${n}</bdi>`;
+ $("#pvNum").innerHTML=`<bdi dir="ltr">${PV.src} p. ${printedPage(PV.src,n)}</bdi>`;
  drawTabs();
  const page=await doc.getPage(n);
  const w=Math.min(pvBody.clientWidth-24,900)*PV.zoom;
@@ -500,14 +508,14 @@ function drawTabs(){
  if(!Rf){t.classList.remove("on");t.innerHTML="";return}
  const pages=[...new Set(Rf.s.concat(Rf.f).map(r=>r[0]))].sort((a,b)=>a-b);
  t.classList.add("on");
- t.innerHTML=pages.map(p=>`<button class="${p===PV.page?"on":""}" data-pp="${p}"><bdi dir="ltr">p. ${p}${Rf.f.some(r=>r[0]===p)?" ●":""}</bdi></button>`).join("");
+ t.innerHTML=pages.map(p=>`<button class="${p===PV.page?"on":""}" data-pp="${p}"><bdi dir="ltr">p. ${printedPage(PV.src,p)}${Rf.f.some(r=>r[0]===p)?" ●":""}</bdi></button>`).join("");
 }
 $("#pvTabs").onclick=e=>{const b=e.target.closest("button");if(!b)return;const p=+b.dataset.pp;const k=(PV.items||[]).findIndex(r=>r[0]===p);if(k>=0)PV.idx=k;PV.page=p;renderPage()};
 function step(d){const items=PV.items||[];if(items.length>1){PV.idx=(PV.idx+d+items.length)%items.length;PV.page=items[PV.idx][0]}else PV.page+=d;renderPage()}
 async function openCite(c){
  const k=citeKey(c),Rf=REFS[k]&&(REFS[k].s.length||REFS[k].f.length)?REFS[k]:null;
  PV.src=c.s;PV.ref=Rf;PV.items=Rf?(Rf.f.length?Rf.f:Rf.s):null;PV.idx=0;
- PV.page=Rf?PV.items[0][0]:c.p;
+ PV.page=Rf?PV.items[0][0]:pdfPage(c.s,c.p);
  pvEl.classList.add("open");document.body.style.overflow="hidden";$("#pvClose").focus();
  $("#pvNum").innerHTML=`<bdi dir="ltr">${esc(c.s)} p. ${c.p}</bdi>`;drawTabs();
  if(PV.docs[c.s])return renderPage();

@@ -173,6 +173,16 @@ if (process.env.SOURCE_PDFS) {
   await page.locator("button.cite").nth(3).click();
   await page.waitForSelector("#pvBody canvas", { timeout: 15000 }).catch(() => {});
   check(await page.locator("#pvBody canvas").count() === 1 && await page.locator(".hl").count() > 0, "viewer opens the page with the passage highlighted");
+  if (process.env.SOURCE_PDFS.includes("EMB=")) {
+    await page.goto(url + "#read-fetus");
+    await page.waitForTimeout(200);
+    const ck = await page.locator(".sec button.cite").first().getAttribute("data-ck");
+    await page.locator(".sec button.cite").first().click();
+    await page.waitForSelector("#pvBody canvas", { timeout: 20000 }).catch(() => {});
+    const want = ck.split("|")[1];
+    check((await page.innerText("#pvNum")).includes("p. " + want) && await page.locator(".hl.f").count() > 0,
+      "book citation opens its printed page (" + want + ") with the passage highlighted");
+  }
 }
 
 check(!errors.length, "no script errors " + JSON.stringify(errors));
