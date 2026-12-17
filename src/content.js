@@ -754,13 +754,48 @@ const MODULES = [
     ]
   },
   {
-    id: "fetus", unit: 1, src: "EMB", draft: 1, title: "מהחודש השלישי עד הלידה: גיל העובר ומועד הלידה", pages: "EMB 117–123",
+    id: "fetus", unit: 1, src: "EMB", draft: 1, title: "מהחודש השלישי עד הלידה: התקופה הפטלית", pages: "EMB 117–125",
     concept: {
       what: "בפרק זה סופרים את זמן ההיריון בשני שעונים: מתחילת הווסת התקינה האחרונה, ומההפריה. הספר מסביר למה מועד ההפריה קשה לקביעה, ואיך מעריכים את גיל העובר.",
       why: "מיילדת מתעדת ומחשבת את גיל ההיריון ואת מועד הלידה. היא צריכה לדעת לפי איזה שעון נספר כל מספר, ומה מגביל את דיוק החישוב.",
       c: [{ s: "EMB", p: 117, q: "length of pregnancy is considered to be 280 days" }, { s: "EMB", p: 123, q: "accurate determination of fetal size and age is important for managing pregnancy" }]
     },
     lesson: [
+      { h: "התקופה הפטלית וקצב הגדילה", fig: "fgrowth", covers: ["Third Month to Birth: The Fetus and Placenta", "Development of the Fetus"], pts: [
+        { t: "התקופה הפטלית (fetal period) נמשכת מתחילת השבוע התשיעי להתפתחות ועד הלידה.", c: [{ s: "EMB", p: 117, q: "The period from the beginning of the ninth week" }] },
+        { t: "בתקופה זו הרקמות והאיברים מבשילים, והגוף גדל במהירות.", c: [{ s: "EMB", p: 117, q: "maturation of tissues and organs and rapid" }] },
+        { t: "את אורך העובר (fetus) מודדים כאורך קודקוד–עכוז (CRL, crown-rump length), אורך בישיבה, או כאורך קודקוד–עקב (CHL, crown-heel length), אורך בעמידה. המדידות בסנטימטרים, ומתאימות לגיל בשבועות או בחודשים.", c: [{ s: "EMB", p: 117, q: "crown-heel length (CHL)" }, { s: "EMB", p: 118, tab: "6.1" }] },
+        { t: "הגדילה באורך בולטת במיוחד בחודשים השלישי, הרביעי והחמישי: כ־5 ס\"מ בחודש.", c: [{ s: "EMB", p: 117, q: "Growth in length is particularly striking" }, { s: "EMB", p: 146, q: "approximately 5 cm per month" }] },
+        { t: "העלייה במשקל בולטת במיוחד בחודשיים האחרונים של ההיריון: כ־700 גרם בחודש.", c: [{ s: "EMB", p: 117, q: "increase in weight is most striking during the last 2 months" }, { s: "EMB", p: 146, q: "approximately 700 g per month" }] },
+        { t: "טבלה 6.1: בשבועות 9 עד 12 ה־CRL הוא 5 עד 8 ס\"מ והמשקל 10 עד 45 גרם. בשבועות 37 עד 38 ה־CRL הוא 35 עד 36 ס\"מ והמשקל 3000 עד 3400 גרם. הגיל בטבלה נספר מההפריה.", c: [{ s: "EMB", p: 118, tab: "6.1" }, { s: "EMB", p: 117, q: "age is calculated from the time of fertilization" }] }
+      ] },
+      { h: "החודש השלישי: הראש, הפנים והאיברים", fig: "fhead", covers: ["MONTHLY CHANGES"], pts: [
+        { t: "אחד השינויים הבולטים בחיי העובר: הראש גדל לאט יותר משאר הגוף.", c: [{ s: "EMB", p: 117, q: "relative slowdown in growth of the head" }] },
+        { t: "בתחילת החודש השלישי הראש הוא כמחצית מה־CRL. בתחילת החודש החמישי הוא כשליש מה־CHL. בלידה הוא כרבע מה־CHL.", c: [{ s: "EMB", p: 118, q: "approximately half of the CRL" }, { s: "EMB", p: 119, fig: "6.2" }] },
+        { t: "בחודש השלישי הפנים נראות אנושיות יותר. העיניים, שפנו תחילה הצידה, עוברות לחזית הפנים. האוזניים מתקרבות למקומן הסופי בצד הראש.", c: [{ s: "EMB", p: 118, q: "During the third month the face becomes more human looking" }, { s: "EMB", p: 119, q: "ears come to lie close to their definitive position" }] },
+        { t: "הגפיים מגיעות לאורכן היחסי לגוף. הגפיים התחתונות עדיין קצרות מעט ומפותחות פחות מהעליונות.", c: [{ s: "EMB", p: 119, q: "The limbs reach their relative length" }] },
+        { t: "עד השבוע ה־12 יש מרכזי הגרמה ראשוניים (primary ossification centers) בעצמות הארוכות ובגולגולת.", c: [{ s: "EMB", p: 119, q: "Primary ossification centers are present" }] },
+        { t: "עד השבוע ה־12 איברי המין החיצוניים מפותחים מספיק כדי לקבוע את מין העובר בבדיקה חיצונית (אולטרסאונד).", c: [{ s: "EMB", p: 119, q: "sex of the fetus can be determined" }] },
+        { t: "בשבוע השישי לולאות המעי יוצרות בליטה גדולה (בקע, herniation) בחבל הטבור. עד השבוע ה־12 הן חוזרות לחלל הבטן.", c: [{ s: "EMB", p: 119, q: "week the loops withdraw into the abdominal cavity" }] },
+        { t: "בסוף החודש השלישי אפשר לעורר פעילות רפלקסית בעוברים שהופלו. זה מעיד על פעילות שרירים.", c: [{ s: "EMB", p: 119, q: "reflex activity can be evoked in aborted fetuses" }] },
+        { t: "בשבוע ה־12 העור דק מאוד. התנועות מתחילות, אבל האם בדרך כלל אינה מרגישה אותן.", c: [{ s: "EMB", p: 121, fig: "6.4" }] }
+      ] },
+      { h: "החודשים הרביעי עד התשיעי", fig: "fhorizons", pts: [
+        { t: "בחודשים הרביעי והחמישי העובר מתארך מהר. בסוף מחצית החיים התוך־רחמיים ה־CRL כ־15 ס\"מ, כמחצית מאורך היילוד.", c: [{ s: "EMB", p: 119, q: "its CRL is approximately 15 cm" }] },
+        { t: "המשקל עולה מעט בתקופה זו. בסוף החודש החמישי הוא עדיין פחות מ־500 גרם.", c: [{ s: "EMB", p: 119, q: "fifth month is still less than 500 g" }] },
+        { t: "העובר מכוסה שיער דק, שיער לנוגו (lanugo hair). רואים גם גבות ושיער ראש.", c: [{ s: "EMB", p: 119, q: "called lanugo hair" }] },
+        { t: "בחודש החמישי האם מרגישה את תנועות העובר.", c: [{ s: "EMB", p: 119, q: "During the fifth month movements of the fetus can be felt by the mother" }] },
+        { t: "במחצית השנייה של ההיריון המשקל עולה הרבה, בעיקר ב־2.5 החודשים האחרונים. אז מתווספים 50% ממשקל הלידה במועד (כ־3200 גרם).", c: [{ s: "EMB", p: 119, q: "when 50% of the full-term weight" }] },
+        { t: "בחודש השישי העור אדמדם ומקומט, כי חסרה מתחתיו רקמת חיבור.", c: [{ s: "EMB", p: 119, q: "is reddish and has a wrinkled appearance" }] },
+        { t: "עובר שנולד בתחילת החודש השישי מתקשה מאוד לשרוד. מערכת הנשימה ומערכת העצבים המרכזית אינן ממוינות מספיק, והתיאום ביניהן עוד לא התבסס.", c: [{ s: "EMB", p: 120, q: "respiratory system and the central nervous system have not differentiated sufficiently" }] },
+        { t: "ב־6.5 עד 7 חודשים אורך העובר כ־25 ס\"מ ומשקלו כ־1100 גרם. אם ייוולד אז, סיכויי ההישרדות שלו 90%.", c: [{ s: "EMB", p: 120, q: "infant has a 90% chance of surviving" }] },
+        { t: "בסיכום הפרק כתוב שעובר שנולד בחודש השישי או בתחילת השביעי מתקשה לשרוד. זה שונה מעט מנתון 90% ההישרדות ב־6.5 עד 7 חודשים בגוף הפרק. שני הנתונים מהספר.", c: [{ s: "EMB", p: 146, q: "beginning of the seventh month has" }, { s: "EMB", p: 120, q: "By 6.5 to 7 months" }] },
+        { t: "טבלה 6.2 (שבועות): בלוטות טעם בשבוע 7, בליעה ב־10, תנועות נשימה ב־14 עד 16, תנועות מציצה ב־24, שמיעת קולות מסוימים ב־24 עד 26, רגישות העיניים לאור ב־28. זיהוי צורה וצבע מתרחש רק אחרי הלידה.", c: [{ s: "EMB", p: 122, tab: "6.2" }] },
+        { t: "בחודשיים האחרונים העובר מקבל קווי מתאר מעוגלים בזכות שקיעת שומן תת־עורי.", c: [{ s: "EMB", p: 120, q: "deposition of subcutaneous fat" }] },
+        { t: "בסוף ההיריון העור מכוסה בחומר לבנבן ושומני, ורניקס (vernix caseosa), מהפרשות בלוטות החלב של העור (sebaceous glands).", c: [{ s: "EMB", p: 120, q: "vernix caseosa" }] },
+        { t: "בסוף החודש התשיעי היקף הגולגולת הגדול מכל חלקי הגוף. זה חשוב למעבר בתעלת הלידה.", c: [{ s: "EMB", p: 121, q: "skull has the largest circumference" }] },
+        { t: "בלידה משקל עובר תקין 3000 עד 3400 גרם, ה־CRL כ־36 ס\"מ וה־CHL כ־50 ס\"מ. סימני המין בולטים, והאשכים אמורים להיות בשק האשכים.", c: [{ s: "EMB", p: 121, q: "weight of a normal fetus is 3000 to 3400 g" }] }
+      ] },
       { h: "שני שעוני ההיריון", fig: "clocks", pts: [
         { t: "בדרך כלל מחשבים את משך ההיריון כ־280 יום, שהם 40 שבועות, מתחילת הווסת התקינה האחרונה (LNMP, last normal menstrual period).", c: [{ s: "EMB", p: 117, q: "length of pregnancy is considered to be 280 days or 40 weeks after the onset of the last normal menstrual period" }] },
         { t: "חישוב מדויק יותר: 266 יום, שהם 38 שבועות, מההפריה (fertilization).", c: [{ s: "EMB", p: 117, q: "more accurately 266 days or 38 weeks after fertilization" }, { s: "EMB", p: 122, q: "date of birth is most accurately indicated as 266 days" }] },
@@ -783,6 +818,16 @@ const MODULES = [
         { t: "בשבועות 16 עד 30 מודדים בדרך כלל קוטר דו־קודקודי (BPD, biparietal diameter), היקף ראש, היקף בטן ואורך עצם הירך.", c: [{ s: "EMB", p: 123, q: "16th to 30th weeks are biparietal diameter (BPD), head and abdominal circumference, and femur length" }] },
         { t: "בשני טווחי השבועות האלה הספר אינו מציין אם השבועות נספרים מההפריה או מתחילת הווסת האחרונה.", c: [{ s: "EMB", p: 123, q: "7th to 14th weeks 16th to 30th weeks" }] },
         { t: "קביעה מדויקת של גודל העובר וגילו חשובה לניהול ההיריון. היא חשובה במיוחד כשלאם אגן קטן, או כשלעובר יש מום מולד.", c: [{ s: "EMB", p: 123, q: "important for managing pregnancy, especially if the mother has a small pelvis or the baby has a birth defect" }] }
+      ] },
+      { h: "משקל לידה נמוך והאטת גדילה תוך־רחמית", covers: ["Low Birth Weight"], pts: [
+        { t: "אורך העובר ומשקלו משתנים הרבה, ולפעמים אינם מתאימים לגיל המחושב. רוב הגורמים גנטיים, אבל גם לסביבה תפקיד חשוב.", c: [{ s: "EMB", p: 123, q: "Most factors influencing length and weight are genetically" }] },
+        { t: "האטת גדילה תוך־רחמית (IUGR, intrauterine growth restriction): משקל באחוזון ה־10 או מתחתיו למשקל הצפוי בגיל ההיריון. שמות נוספים: קטן לגיל ההיריון (SGA, small for gestational age), small for dates, תת־תזונה עוברית (fetally malnourished) ודיסמטורי (dysmature).", c: [{ s: "EMB", p: 123, q: "at or below the 10th percentile" }] },
+        { t: "כ־1 מכל 10 תינוקות עם IUGR. הם בסיכון מוגבר לליקויים נוירולוגיים, מומים מולדים, שאיפת מקוניום (meconium aspiration), היפוגליקמיה, היפוקלצמיה ותסמונת מצוקה נשימתית (RDS, respiratory distress syndrome).", c: [{ s: "EMB", p: 123, q: "Approximately 1 in 10 babies have IUGR" }] },
+        { t: "גורמים: חריגות כרומוזומליות (10%); טרטוגנים; זיהומים מולדים (אדמת, CMV, טוקסופלזמה, עגבת); בריאות אם ירודה (יתר לחץ דם, מחלת כליות ולב); תזונת האם ומצבה החברתי־כלכלי; עישון, אלכוהול וסמים; אי־ספיקת שליה (placental insufficiency); וריבוי עוברים.", c: [{ s: "EMB", p: 123, q: "Causative factors include chromosomal abnormalities" }] },
+        { t: "עוברים שמשקלם פחות מ־500 גרם שורדים לעתים רחוקות. במשקל 500 עד 1000 גרם הם עשויים לחיות עם טיפול מומחה. כ־50% מהשורדים שנולדו מתחת ל־1000 גרם יסבלו מליקויים נוירולוגיים קשים.", c: [{ s: "EMB", p: 124, q: "seldom survive" }, { s: "EMB", p: 124, q: "severe neurological deficits" }] },
+        { t: "תינוק יכול להיות קטן כי נולד במועד עם IUGR, או כי נולד מוקדם.", c: [{ s: "EMB", p: 124, q: "Infants may be full term, but small because of IUGR" }] },
+        { t: "לפני הלידה ואחריה, גורם הגדילה העיקרי הוא IGF-I (insulinlike growth factor-I). רקמות העובר מייצרות אותו, ורמתו בדם מתאימה לגדילת העובר. מוטציות בגן שלו גורמות ל־IUGR, והאטת הגדילה נמשכת אחרי הלידה.", c: [{ s: "EMB", p: 125, q: "insulinlike growth factor-I (IGF-I)" }] },
+        { t: "אחרי הלידה הגדילה תלויה בהורמון גדילה (GH, growth hormone), שמפעיל את ייצור IGF-I. מוטציות בקולטן שלו (GHR) גורמות לגמדות לרון (Laron dwarfism). אצלם כמעט אין IUGR, כי לפני הלידה ייצור IGF-I אינו תלוי ב־GH.", c: [{ s: "EMB", p: 125, q: "Mutations in the GHR result in Laron dwarfism" }, { s: "EMB", p: 125, q: "These individuals show little or no IUGR" }] }
       ] }
     ],
     quiz: [
@@ -802,7 +847,265 @@ const MODULES = [
         o: ["דימום כ־14 יום אחרי ההפריה, בזמן ההשרשה", "גיל האם", "מספר ההריונות הקודמים", "משקל האם לפני ההיריון"], a: 0,
         e: "הספר מזכיר מחזור לא סדיר, וגם דימום כ־14 יום אחרי ההפריה שנגרם מפעילות הכרסום של הבלסטוציסט בזמן ההשרשה.", c: [{ s: "EMB", p: 123, q: "bleeding about 14 days after fertilization as a result of erosive activity by the implanting blastocyst" }] },
       { sec: "חישוב מועד הלידה וקביעת גיל העובר", q: "רוב העוברים נולדים בטווח של כמה ימים מהמועד המחושב?", o: ["10 עד 14 יום", "3 עד 5 ימים", "21 עד 28 יום", "30 יום"], a: 0,
-        e: "רוב העוברים נולדים בטווח של 10 עד 14 יום מהמועד המחושב.", c: [{ s: "EMB", p: 123, q: "born within 10 to 14 days of the calculated delivery date" }] }
+        e: "רוב העוברים נולדים בטווח של 10 עד 14 יום מהמועד המחושב.", c: [{ s: "EMB", p: 123, q: "born within 10 to 14 days of the calculated delivery date" }] },
+      { sec: "התקופה הפטלית וקצב הגדילה", q: "מתי בולטת במיוחד העלייה במשקל העובר?", o: ["בחודשיים האחרונים של ההיריון", "בחודשים השלישי עד החמישי", "בחודש השני", "באופן שווה לאורך כל ההיריון"], a: 0,
+        e: "באורך העובר גדל מהר בחודשים 3 עד 5. במשקל העלייה בולטת בחודשיים האחרונים, כ־700 גרם בחודש.", c: [{ s: "EMB", p: 117, q: "increase in weight is most striking during the last 2 months" }] },
+      { sec: "החודש השלישי: הראש, הפנים והאיברים", q: "איזה חלק מאורך הגוף (CHL) הוא הראש בלידה?", o: ["כרבע", "כמחצית", "כשליש", "כשמינית"], a: 0,
+        e: "בתחילת החודש השלישי הראש כמחצית מה־CRL, בתחילת החודש החמישי כשליש מה־CHL, ובלידה כרבע מה־CHL.", c: [{ s: "EMB", p: 118, q: "approximately one-fourth of the CHL" }] },
+      { sec: "החודש השלישי: הראש, הפנים והאיברים", q: "עד איזה שבוע לולאות המעי חוזרות מחבל הטבור לחלל הבטן?", o: ["השבוע ה־12", "השבוע השישי", "השבוע ה־20", "רק אחרי הלידה"], a: 0,
+        e: "בשבוע השישי הלולאות יוצרות בקע בחבל הטבור. עד השבוע ה־12 הן חוזרות לבטן.", c: [{ s: "EMB", p: 119, q: "week the loops withdraw into the abdominal cavity" }] },
+      { sec: "החודשים הרביעי עד התשיעי", q: "באיזה חודש האם מרגישה את תנועות העובר, לפי הספר?", o: ["החודש החמישי", "החודש השלישי", "החודש השביעי", "החודש התשיעי"], a: 0,
+        e: "בחודש החמישי האם מרגישה את התנועות. בשבוע ה־12 התנועות מתחילות, אבל בדרך כלל אינן מורגשות.", c: [{ s: "EMB", p: 119, q: "During the fifth month movements of the fetus can be felt by the mother" }] },
+      { sec: "החודשים הרביעי עד התשיעי", q: "מהו ורניקס (vernix caseosa)?", o: ["חומר לבנבן ושומני על העור, מהפרשות בלוטות החלב של העור", "שיער דק שמכסה את העובר", "שומן תת־עורי", "הפרשה של השליה"], a: 0,
+        e: "ורניקס מכסה את העור בסוף ההיריון. השיער הדק הוא לנוגו.", c: [{ s: "EMB", p: 120, q: "vernix caseosa" }] },
+      { sec: "משקל לידה נמוך והאטת גדילה תוך־רחמית", q: "מהי ההגדרה של IUGR בספר?", o: ["משקל באחוזון ה־10 או מתחתיו למשקל הצפוי בגיל ההיריון", "משקל לידה מתחת ל־2500 גרם", "לידה לפני שבוע 34", "משקל מתחת לאחוזון ה־3"], a: 0,
+        e: "IUGR: באחוזון ה־10 או מתחתיו למשקל הצפוי בגיל ההיריון. שם נוסף הוא SGA.", c: [{ s: "EMB", p: 123, q: "at or below the 10th percentile" }] },
+      { sec: "משקל לידה נמוך והאטת גדילה תוך־רחמית", q: "מהו גורם הגדילה העיקרי של העובר לפני הלידה?", o: ["IGF-I", "הורמון גדילה (GH)", "hCG", "פרוגסטרון"], a: 0,
+        e: "לפני הלידה הגדילה תלויה ב־IGF-I. אחרי הלידה היא תלויה בהורמון גדילה, שמפעיל את ייצור IGF-I.", c: [{ s: "EMB", p: 125, q: "insulinlike growth factor-I (IGF-I)" }] }
+    ]
+  },
+  {
+    id: "placenta", unit: 1, src: "EMB", draft: 1, title: "השליה: מבנה, מחזור דם ותפקידים", pages: "EMB 125–138",
+    concept: {
+      what: "השליה (placenta) בנויה מחלק עוברי, הכוריון הסיסי, ומחלק אימהי, הדצידואה הבסיסית. דם האם שוטף את הסיסים, ודרכם עוברים גזים, מזון, נוגדנים והורמונים.",
+      why: "מיילדת בודקת את השליה אחרי הלידה, מזהה סימני אי־ספיקה, ומבינה מה עובר מהאם לעובר: נוגדנים, תרופות ונגיפים.",
+      c: [{ s: "EMB", p: 127, q: "By the beginning of the fourth month, the placenta has two components" }, { s: "EMB", p: 133, q: "Main functions of the placenta are" }]
+    },
+    lesson: [
+      { h: "הטרופובלסט בחודשים 2 עד 4", fig: "pbarrier", covers: ["Fetal Membranes and Placenta", "CHANGES IN THE TROPHOBLAST"], pts: [
+        { t: "ככל שהעובר גדל, השליה משתנה. השינוי העיקרי: גידול שטח המגע בין החלק האימהי לחלק העוברי, כדי להקל על החילוף.", c: [{ s: "EMB", p: 125, q: "Foremost among these is an increase in surface area" }] },
+        { t: "בתחילת החודש השני לטרופובלסט (trophoblast) סיסים משניים ושלישוניים רבים, שנותנים לו מראה קרני.", c: [{ s: "EMB", p: 125, q: "great number of secondary and tertiary villi" }, { s: "EMB", p: 126, fig: "6.7" }] },
+        { t: "הסיסים מעוגנים במזודרם של הלוחית הכוריונית (chorionic plate), ומחוברים בהיקפם לדצידואה של האם דרך מעטפת הציטוטרופובלסט החיצונית.", c: [{ s: "EMB", p: 125, q: "The villi are anchored in the mesoderm of the chorionic plate" }] },
+        { t: "פני הסיס עשויים סינציום (syncytium). מתחתיו שכבת ציטוטרופובלסט (cytotrophoblast), ובמרכז ליבה של מזודרם עם כלי דם.", c: [{ s: "EMB", p: 125, q: "The surface of the villi is formed by the syncytium" }] },
+        { t: "הנימים בליבת הסיסים מתחברים לנימי הלוחית הכוריונית ולגבעול המחבר, וכך נוצרת מערכת כלי הדם שמחוץ לעובר.", c: [{ s: "EMB", p: 125, q: "giving rise to the extraembryonic vascular system" }] },
+        { t: "בחודשים הבאים יוצאים מהגזעים סיסים קטנים רבים אל המרווחים הבין־סיסיים (intervillous spaces).", c: [{ s: "EMB", p: 125, q: "numerous small extensions sprout from existing villous stems" }] },
+        { t: "מתחילת החודש הרביעי תאי הציטוטרופובלסט וחלק מתאי רקמת החיבור נעלמים. רק הסינציום ודופן האנדותל של כלי הדם מפרידים בין מחזור הדם של האם לזה של העובר.", c: [{ s: "EMB", p: 125, q: "The syncytium and endothelial wall of the blood vessels are then the only" }, { s: "EMB", p: 127, fig: "6.8" }] },
+        { t: "הסינציום נעשה לעתים דק מאוד. חתיכות גדולות עם כמה גרעינים, קשרים סינציאליים (syncytial knots), ניתקות ונכנסות למחזור הדם של האם. בדרך כלל הן מתפרקות בלי תסמינים.", c: [{ s: "EMB", p: 125, q: "known as syncytial knots" }] },
+        { t: "הציטוטרופובלסט נעלם קודם מהסיסים הקטנים ואחר כך מהגדולים. בסיסים הגדולים נשארים תמיד תאים, אבל הם אינם משתתפים בחילוף.", c: [{ s: "EMB", p: 125, q: "Disappearance of cytotrophoblastic cells" }] }
+      ] },
+      { h: "הכוריון הסיסי והדצידואה", covers: ["CHORION FRONDOSUM AND DECIDUA BASALIS"], pts: [
+        { t: "בשבועות הראשונים סיסים מכסים את כל פני הכוריון (chorion).", c: [{ s: "EMB", p: 126, q: "villi cover the entire surface of the chorion" }] },
+        { t: "בקוטב העוברי הסיסים ממשיכים לגדול ויוצרים את הכוריון הסיסי (chorion frondosum, \"הכוריון השיחי\").", c: [{ s: "EMB", p: 126, q: "chorion frondosum (bushy chorion)" }] },
+        { t: "בקוטב הנגדי הסיסים מתנוונים. עד החודש השלישי הצד הזה חלק, ונקרא הכוריון החלק (chorion laeve).", c: [{ s: "EMB", p: 126, q: "now known as the chorion laeve, is smooth" }] },
+        { t: "הדצידואה (decidua) היא השכבה התפקודית של רירית הרחם (endometrium), שנושרת בלידה.", c: [{ s: "EMB", p: 126, q: "the functional layer of the endometrium, which is shed during parturition" }] },
+        { t: "הדצידואה הבסיסית (decidua basalis) נמצאת מעל הכוריון הסיסי. היא שכבה צפופה של תאים גדולים, תאי דצידואה, עשירים בשומנים ובגליקוגן. שכבה זו, הלוחית הדצידואלית (decidual plate), צמודה לכוריון.", c: [{ s: "EMB", p: 126, q: "consists of a compact layer of large cells" }] },
+        { t: "הדצידואה המכסה (decidua capsularis) נמצאת מעל הקוטב הנגדי. כשהשק גדל היא נמתחת ומתנוונת.", c: [{ s: "EMB", p: 126, q: "this layer becomes stretched and degenerates" }] },
+        { t: "אחר כך הכוריון החלק נוגע בדופן הרחם בצד הנגדי, בדצידואה הקירית (decidua parietalis), והשניים מתאחים. חלל הרחם נסגר.", c: [{ s: "EMB", p: 127, q: "obliterating the uterine lumen" }, { s: "EMB", p: 129, fig: "6.10" }] },
+        { t: "לכן רק הכוריון הסיסי משתתף בחילוף. יחד עם הדצידואה הבסיסית הוא יוצר את השליה (placenta).", c: [{ s: "EMB", p: 127, q: "together with the decidua basalis, makes up the placenta" }] },
+        { t: "גם השפיר (amnion) והכוריון מתאחים לקרום השפיר־כוריון (amniochorionic membrane), וחלל הכוריון נסגר. קרום זה נקרע בלידה (\"ירידת המים\").", c: [{ s: "EMB", p: 127, q: "amniochorionic membrane" }] }
+      ] },
+      { h: "מבנה השליה", covers: ["Structure of the Placenta"], pts: [
+        { t: "מתחילת החודש הרביעי לשליה שני חלקים: חלק עוברי מהכוריון הסיסי, וחלק אימהי מהדצידואה הבסיסית.", c: [{ s: "EMB", p: 127, q: "a fetal portion, formed by the chorion frondosum" }] },
+        { t: "בצד העוברי השליה תחומה בלוחית הכוריונית. בצד האימהי היא תחומה בדצידואה הבסיסית.", c: [{ s: "EMB", p: 127, q: "On the fetal side, the placenta is bordered by the chorionic plate" }] },
+        { t: "באזור המפגש (junctional zone) תאי טרופובלסט ותאי דצידואה מתערבבים. יש בו תאי ענק ומעט חומר חוץ־תאי אמורפי. עד אז רוב תאי הציטוטרופובלסט התנוונו.", c: [{ s: "EMB", p: 129, q: "In the junctional zone, trophoblast and decidua cells intermingle" }] },
+        { t: "בין הלוחית הכוריונית ללוחית הדצידואלית נמצאים המרווחים הבין־סיסיים, מלאים בדם האם. מקורם בלקונות (lacunae) שבסינציוטרופובלסט, והם מצופים בסינציום ממקור עוברי. עצי הסיסים צומחים לתוך \"אגמי הדם\" האלה.", c: [{ s: "EMB", p: 129, q: "which are filled with maternal blood" }] },
+        { t: "בחודשים הרביעי והחמישי הדצידואה יוצרת מחיצות (decidual septa) שבולטות למרווחים הבין־סיסיים אך אינן מגיעות ללוחית הכוריונית.", c: [{ s: "EMB", p: 129, q: "decidua forms a number of decidual septa" }] },
+        { t: "ליבת המחיצות רקמה אימהית, ופניהן מצופים סינציום. כך תמיד מפרידה שכבת סינציום בין דם האם לרקמת העובר.", c: [{ s: "EMB", p: 129, q: "at all times a syncytial layer separates" }] },
+        { t: "המחיצות מחלקות את השליה למדורים, קוטילדונים (cotyledons). כיוון שהמחיצות אינן מגיעות ללוחית הכוריונית, המרווחים של הקוטילדונים השונים נשארים מחוברים.", c: [{ s: "EMB", p: 129, q: "the placenta is divided into a number of compartments, or" }] },
+        { t: "השליה גדלה יחד עם הרחם. לאורך ההיריון היא מכסה כ־15% עד 30% משטח פנים הרחם.", c: [{ s: "EMB", p: 129, q: "15 to 30% of the internal surface of the uterus" }] },
+        { t: "השליה מתעבה בגלל הסתעפות הסיסים הקיימים, לא בגלל חדירה נוספת לרקמת האם.", c: [{ s: "EMB", p: 129, q: "not caused by further penetration into maternal tissues" }] }
+      ] },
+      { h: "השליה במועד הלידה", covers: ["FULL-TERM PLACENTA"], pts: [
+        { t: "במועד הלידה השליה דיסקית, בקוטר 15 עד 25 ס\"מ, בעובי כ־3 ס\"מ, ובמשקל כ־500 עד 600 גרם.", c: [{ s: "EMB", p: 130, q: "discoid with a diameter of 15 to 25 cm" }] },
+        { t: "בלידה השליה נקרעת מדופן הרחם, ונפלטת כ־30 דקות אחרי לידת הילד.", c: [{ s: "EMB", p: 130, q: "approximately 30 minutes after birth of the child" }] },
+        { t: "בצד האימהי רואים 15 עד 20 אזורים בולטים מעט, הקוטילדונים, מכוסים שכבה דקה של דצידואה בסיסית. החריצים ביניהם נוצרו מהמחיצות.", c: [{ s: "EMB", p: 130, q: "15 to 20 slightly bulging areas" }, { s: "EMB", p: 132, fig: "6.14" }] },
+        { t: "את הצד האימהי בודקים תמיד בקפידה בלידה. לעתים קרובות קוטילדון אחד או יותר לבנבן, בגלל עודף פיברינואיד (fibrinoid) ואוטם (infarction) של אגמים בין־סיסיים.", c: [{ s: "EMB", p: 132, fig: "6.14" }] },
+        { t: "הצד העוברי מכוסה כולו בלוחית הכוריונית. עורקים וורידים גדולים, כלי הכוריון, מתכנסים אל חבל הטבור. הכוריון מכוסה בשפיר.", c: [{ s: "EMB", p: 131, q: "The fetal surface of the placenta is covered entirely by the chorionic plate" }] },
+        { t: "חבל הטבור מתחבר לשליה בדרך כלל לא במרכז, ולעתים אף בשוליים. לעתים רחוקות הוא מתחבר לקרומים מחוץ לשליה: חיבור קרומי (velamentous insertion).", c: [{ s: "EMB", p: 131, q: "velamentous insertion" }] }
+      ] },
+      { h: "מחזור הדם בשליה", fig: "pflow", covers: ["CIRCULATION OF THE PLACENTA"], pts: [
+        { t: "הקוטילדונים מקבלים דם מ־80 עד 100 עורקים ספירליים (spiral arteries), שחודרים את הלוחית הדצידואלית.", c: [{ s: "EMB", p: 131, q: "80 to 100 spiral arteries" }] },
+        { t: "חלל העורק הספירלי צר, ולכן לחץ הדם במרווח הבין־סיסי גבוה. הלחץ דוחף את הדם עמוק פנימה ושוטף את הסיסים בדם מחומצן.", c: [{ s: "EMB", p: 132, q: "The lumen of the spiral artery is narrow" }] },
+        { t: "כשהלחץ יורד, הדם זורם חזרה מהלוחית הכוריונית אל הדצידואה, ונכנס לוורידי רירית הרחם (endometrial veins). חלק קטן עובר לקוטילדונים שכנים.", c: [{ s: "EMB", p: 132, q: "where it enters the endometrial veins" }, { s: "EMB", p: 132, fig: "6.13" }] },
+        { t: "במרווחים הבין־סיסיים של שליה בוגרת כ־150 מ\"ל דם. הוא מתחלף כ־3 עד 4 פעמים בדקה.", c: [{ s: "EMB", p: 132, q: "which is replenished about 3 or 4 times per minute" }] },
+        { t: "שטח הסיסים 4 עד 14 מ\"ר. החילוף מתרחש רק בסיסים שכלי הדם העובריים בהם צמודים לקרום הסינציאלי. שם יש לסינציום לעתים קרובות גבול מברשת של מיקרוווילי (microvilli), שמגדיל את שטח החילוף.", c: [{ s: "EMB", p: 133, q: "surface area of 4 to 14 m" }, { s: "EMB", p: 133, q: "brush border consisting of numerous" }] },
+        { t: "קרום השליה (placental membrane) מפריד בין דם האם לדם העובר. בהתחלה יש בו 4 שכבות: אנדותל כלי העובר, רקמת החיבור בליבת הסיס, שכבת הציטוטרופובלסט והסינציום.", c: [{ s: "EMB", p: 133, q: "is initially composed of four layers" }] },
+        { t: "מהחודש הרביעי הקרום מתדלדל: האנדותל נצמד לסינציום, וקצב החילוף עולה מאוד.", c: [{ s: "EMB", p: 133, q: "From the fourth month on, however, the placental membrane thins" }] },
+        { t: "הקרום נקרא לפעמים מחסום השליה (placental barrier), אבל הוא אינו מחסום אמיתי. חומרים רבים עוברים בו בחופשיות.", c: [{ s: "EMB", p: 133, q: "is not a true barrier" }] },
+        { t: "דם האם מופרד מדם העובר בנגזרת של הכוריון. לכן השליה של האדם היא מהסוג ההמוכוריאלי (hemochorial).", c: [{ s: "EMB", p: 133, q: "the human placenta is considered to be of the hemochorial type" }] }
+      ] },
+      { h: "תפקידי השליה: גזים, מזון ונוגדנים", covers: ["FUNCTION OF THE PLACENTA", "Exchange of Gases", "Exchange of Nutrients and Electrolytes", "Transmission of Maternal Antibodies"], pts: [
+        { t: "שני תפקידים עיקריים: חילוף חומרי חילוף וגזים בין דם האם לדם העובר, וייצור הורמונים.", c: [{ s: "EMB", p: 133, q: "Main functions of the placenta are" }] },
+        { t: "חמצן, פחמן דו־חמצני ופחמן חד־חמצני עוברים בדיפוזיה פשוטה (simple diffusion).", c: [{ s: "EMB", p: 133, q: "is accomplished by simple diffusion" }] },
+        { t: "במועד הלידה העובר מוציא 20 עד 30 מ\"ל חמצן בדקה מדם האם. גם הפסקה קצרה באספקת החמצן קטלנית לעובר.", c: [{ s: "EMB", p: 133, q: "the fetus extracts 20 to 30 ml" }] },
+        { t: "כמות החמצן שמגיעה לעובר תלויה בעיקר באספקה, כלומר בזרימת הדם בשליה, ולא בדיפוזיה.", c: [{ s: "EMB", p: 133, q: "primarily depends on delivery, not diffusion" }] },
+        { t: "חילוף חומרי מזון ואלקטרוליטים (חומצות אמינו, חומצות שומן חופשיות, פחמימות וויטמינים) מהיר, ועולה ככל שההיריון מתקדם.", c: [{ s: "EMB", p: 133, q: "is rapid and increases as pregnancy advances" }] },
+        { t: "יכולת חיסונית מתחילה להתפתח בסוף השליש הראשון. עד אז העובר מייצר את כל מרכיבי המשלים (complement).", c: [{ s: "EMB", p: 133, q: "Immunological competence begins to develop late in the first trimester" }] },
+        { t: "הנוגדנים של העובר הם כמעט כולם IgG (immunoglobulin G) של האם. ההעברה מתחילה בערך בשבוע 14. כך העובר מקבל חיסון סביל (passive immunity) נגד מחלות זיהומיות.", c: [{ s: "EMB", p: 133, q: "begins to be transported from mother to fetus at approximately 14 weeks" }] },
+        { t: "יילודים מתחילים לייצר IgG בעצמם, אבל רמת מבוגר מושגת רק בגיל 3 שנים.", c: [{ s: "EMB", p: 133, q: "adult levels are not attained until the age of 3 years" }] },
+        { t: "בסיכום הפרק מופיע תפקיד נוסף: פירוק רעלים (detoxification) של חלק מהתרופות.", c: [{ s: "EMB", p: 146, q: "detoxification of some drugs" }] }
+      ] },
+      { h: "מחלה המוליטית של העובר", covers: ["Erythroblastosis Fetalis and Fetal Hydrops"], pts: [
+        { t: "זוהו יותר מ־400 אנטיגנים של תאי דם אדומים. רובם אינם גורמים בעיה בהיריון, אבל חלקם מעוררים בגוף האם נוגדנים נגד תאי הדם של העובר. זו חיסון־איזו (isoimmunization).", c: [{ s: "EMB", p: 134, q: "Over 400 red blood cell antigens have been identified" }] },
+        { t: "אם התגובה חזקה מספיק, הנוגדנים מפרקים את תאי הדם האדומים של העובר: מחלה המוליטית של היילוד (erythroblastosis fetalis).", c: [{ s: "EMB", p: 134, q: "hemolytic disease of the newborn" }] },
+        { t: "האנמיה עלולה להיות קשה עד כדי הידרופס עוברי (fetal hydrops): בצקת ותפליטים בחללי הגוף, שמובילים למות העובר.", c: [{ s: "EMB", p: 134, q: "edema and effusions into the body cavities" }] },
+        { t: "רוב המקרים הקשים נגרמים מאנטיגנים של מערכת CDE (Rhesus). אנטיגן D (Rh) המסוכן מכולם: חשיפה אחת מספיקה, והתגובה מוקדמת וחמורה יותר בכל היריון נוסף.", c: [{ s: "EMB", p: 134, q: "The D or Rh antigen is the most dangerous" }] },
+        { t: "התגובה מתרחשת כשהעובר D(Rh) חיובי והאם D(Rh) שלילית. היא מתעוררת כשתאי דם של העובר נכנסים לדם האם, בדימומים קטנים על פני הסיסים או בלידה.", c: [{ s: "EMB", p: 134, q: "the fetus is D(Rh) positive and the mother is D(Rh) negative" }] },
+        { t: "בדיקת בילירובין (bilirubin) במי השפיר משקפת את מידת פירוק תאי הדם.", c: [{ s: "EMB", p: 134, q: "Analysis of amniotic fluid for bilirubin" }] },
+        { t: "הטיפול בעובר הוא עירויי דם בתוך הרחם או אחרי הלידה. את המחלה מונעים: מזהים נשים בסיכון בבדיקת סקר נוגדנים, ומטפלים בהן באימונוגלובולין אנטי־D (anti-D immunoglobulin).", c: [{ s: "EMB", p: 134, q: "the disease is prevented by identifying women at risk" }] },
+        { t: "גם אנטיגנים של מערכת ABO מעוררים נוגדנים, אבל ההשפעה קלה בהרבה. בכ־20% מהתינוקות יש אי־התאמת ABO עם האם, ורק 5% מושפעים קלינית. אפשר לטפל בהם ביעילות אחרי הלידה.", c: [{ s: "EMB", p: 134, q: "About 20% of all infants have an ABO maternal incompatibility" }] }
+      ] },
+      { h: "הורמוני השליה", covers: ["Hormone Production"], pts: [
+        { t: "בסוף החודש הרביעי השליה מייצרת מספיק פרוגסטרון (progesterone) כדי לשמור על ההיריון, גם אם הגופיף הצהוב (corpus luteum) הוסר או אינו מתפקד.", c: [{ s: "EMB", p: 134, q: "sufficient amounts to maintain pregnancy if the corpus luteum is removed" }] },
+        { t: "ככל הנראה כל ההורמונים מיוצרים בסינציוטרופובלסט (syncytiotrophoblast).", c: [{ s: "EMB", p: 134, q: "all hormones are synthesized in the syncytial trophoblast" }] },
+        { t: "השליה מייצרת גם כמויות עולות של אסטרוגנים, בעיקר אסטריול (estriol), עד שיא מעט לפני סוף ההיריון. הם מגרים את גדילת הרחם ואת התפתחות בלוטות החלב.", c: [{ s: "EMB", p: 134, q: "predominantly estriol" }] },
+        { t: "בחודשיים הראשונים הסינציוטרופובלסט מייצר hCG (human chorionic gonadotropin), ששומר על הגופיף הצהוב. האם מפרישה אותו בשתן, ונוכחותו משמשת סימן להיריון.", c: [{ s: "EMB", p: 134, q: "human chorionic gonadotropin (hCG), which maintains the corpus" }] },
+        { t: "סומטומאמוטרופין (somatomammotropin, בעבר placental lactogen) דומה להורמון גדילה. הוא נותן לעובר עדיפות על הסוכר בדם האם, והופך את האם לנוטה מעט לסוכרת (diabetogenic). הוא גם מקדם התפתחות השדיים לייצור חלב.", c: [{ s: "EMB", p: 134, q: "somatomammotropin (formerly placental lactogen)" }] }
+      ] },
+      { h: "מה עובר דרך השליה", covers: ["The Placental Barrier"], pts: [
+        { t: "רוב ההורמונים של האם אינם עוברים את השליה. אלה שעוברים, כמו תירוקסין (thyroxine), עוברים לאט.", c: [{ s: "EMB", p: 135, q: "Most maternal hormones do not cross the placenta" }] },
+        { t: "פרוגסטינים סינתטיים מסוימים עוברים מהר ועלולים לגרום להזכרה (masculinization) של עוברות.", c: [{ s: "EMB", p: 135, q: "may masculinize female fetuses" }] },
+        { t: "מסוכן עוד יותר היה האסטרוגן הסינתטי דיאתילסטילבסטרול (DES, diethylstilbestrol), שעובר בקלות. הוא גרם לסרטן הנרתיק ולחריגות באשכים אצל מי שנחשפו אליו ברחם.", c: [{ s: "EMB", p: 135, q: "diethylstilbestrol" }] },
+        { t: "נגיפים רבים עוברים את השליה בלי קושי: אדמת, CMV (cytomegalovirus), קוקסקי, אבעבועות שחורות (variola), אבעבועות רוח (varicella), חצבת ופוליו. בעובר חלקם גורמים זיהום, מות תאים ומומים.", c: [{ s: "EMB", p: 135, q: "traverse the placenta without difficulty" }] },
+        { t: "רוב התרופות ותוצרי הפירוק שלהן עוברים את השליה בלי קושי, ורבות מהן פוגעות קשות בעובר. שימוש האם בהרואין ובקוקאין עלול לגרום התמכרות (habituation) של העובר.", c: [{ s: "EMB", p: 135, q: "most drugs and drug metabolites traverse the placenta" }] }
+      ] },
+      { h: "השליה בסוף ההיריון", covers: ["Placental Changes at the End of Pregnancy"], pts: [
+        { t: "בסוף ההיריון חלים בשליה שינויים שעשויים להעיד על חילוף מופחת בין שני מחזורי הדם.", c: [{ s: "EMB", p: 137, q: "may indicate reduced exchange between the two circulations" }] },
+        { t: "השינויים: עלייה ברקמה סיבית בליבת הסיס; עיבוי קרום הבסיס של נימי העובר; סגירת נימים קטנים בסיסים; ושקיעת פיברינואיד (fibrinoid) על פני הסיסים באזור המפגש ובלוחית הכוריונית.", c: [{ s: "EMB", p: 138, q: "an increase in fibrous tissue in the core of the villus" }] },
+        { t: "עודף פיברינואיד גורם לעתים קרובות לאוטם (infarction) של אגם בין־סיסי, ולפעמים של קוטילדון שלם. הקוטילדון נראה אז לבנבן.", c: [{ s: "EMB", p: 138, q: "The cotyledon then assumes a whitish appearance" }] }
+      ] }
+    ],
+    quiz: [
+      { sec: "הכוריון הסיסי והדצידואה", q: "מאילו שני חלקים בנויה השליה?", o: ["הכוריון הסיסי והדצידואה הבסיסית", "הכוריון החלק והדצידואה המכסה", "השפיר והכוריון", "הדצידואה הקירית והדצידואה הבסיסית"], a: 0,
+        e: "החלק העוברי הוא הכוריון הסיסי (chorion frondosum). החלק האימהי הוא הדצידואה הבסיסית.", c: [{ s: "EMB", p: 127, q: "together with the decidua basalis, makes up the placenta" }] },
+      { sec: "הכוריון הסיסי והדצידואה", q: "איזה קרום נקרע בלידה (\"ירידת המים\")?", o: ["קרום השפיר־כוריון", "הדצידואה הבסיסית", "הלוחית הכוריונית", "הדצידואה המכסה"], a: 0,
+        e: "השפיר והכוריון מתאחים לקרום השפיר־כוריון, וזה הקרום שנקרע בלידה.", c: [{ s: "EMB", p: 127, q: "amniochorionic membrane" }] },
+      { sec: "הטרופובלסט בחודשים 2 עד 4", q: "מהחודש הרביעי, אילו שכבות מפרידות בסיסים הקטנים בין דם האם לדם העובר?", o: ["סינציום ואנדותל כלי הדם", "סינציום, ציטוטרופובלסט, רקמת חיבור ואנדותל", "ציטוטרופובלסט בלבד", "דצידואה וסינציום"], a: 0,
+        e: "בהתחלה 4 שכבות. מהחודש הרביעי הציטוטרופובלסט וחלק מרקמת החיבור נעלמים, ונשארים סינציום ואנדותל.", c: [{ s: "EMB", p: 125, q: "The syncytium and endothelial wall of the blood vessels are then the only" }, { s: "EMB", p: 127, fig: "6.8" }] },
+      { sec: "השליה במועד הלידה", q: "מהו משקל השליה במועד הלידה, לפי הספר?", o: ["כ־500 עד 600 גרם", "כ־200 גרם", "כ־1000 עד 1200 גרם", "כ־3000 גרם"], a: 0,
+        e: "השליה במועד: קוטר 15 עד 25 ס\"מ, עובי כ־3 ס\"מ, משקל כ־500 עד 600 גרם.", c: [{ s: "EMB", p: 130, q: "discoid with a diameter of 15 to 25 cm" }] },
+      { sec: "השליה במועד הלידה", q: "מהו חיבור קרומי (velamentous insertion) של חבל הטבור?", o: ["חבל הטבור מתחבר לקרומים מחוץ לשליה", "חבל הטבור מתחבר במרכז השליה", "חבל הטבור מתחבר בשולי השליה", "בחבל הטבור עורק אחד בלבד"], a: 0,
+        e: "בדרך כלל החיבור לא במרכז, ולעתים בשוליים. לעתים רחוקות הוא בקרומים מחוץ לשליה: חיבור קרומי.", c: [{ s: "EMB", p: 131, q: "velamentous insertion" }] },
+      { sec: "מחזור הדם בשליה", q: "כמה דם יש במרווחים הבין־סיסיים של שליה בוגרת?", o: ["כ־150 מ\"ל, מתחלף 3 עד 4 פעמים בדקה", "כ־500 מ\"ל, מתחלף פעם בדקה", "כ־50 מ\"ל, מתחלף פעם בשעה", "כ־1000 מ\"ל"], a: 0,
+        e: "כ־150 מ\"ל דם אימהי, שמתחלף כ־3 עד 4 פעמים בדקה.", c: [{ s: "EMB", p: 132, q: "which is replenished about 3 or 4 times per minute" }] },
+      { sec: "תפקידי השליה: גזים, מזון ונוגדנים", q: "במה תלויה בעיקר כמות החמצן שמגיעה לעובר?", o: ["בזרימת הדם בשליה (אספקה)", "בקצב הדיפוזיה", "בכמות ה־IgG", "בעובי הלוחית הכוריונית"], a: 0,
+        e: "הגזים עוברים בדיפוזיה פשוטה, אבל כמות החמצן תלויה בעיקר באספקה, כלומר בזרימת הדם.", c: [{ s: "EMB", p: 133, q: "primarily depends on delivery, not diffusion" }] },
+      { sec: "תפקידי השליה: גזים, מזון ונוגדנים", q: "בערך מאיזה שבוע מתחילה העברת IgG מהאם לעובר?", o: ["שבוע 14", "שבוע 4", "שבוע 30", "רק בלידה"], a: 0,
+        e: "IgG של האם מתחיל לעבור בערך בשבוע 14, וכך העובר מקבל חיסון סביל.", c: [{ s: "EMB", p: 133, q: "begins to be transported from mother to fetus at approximately 14 weeks" }] },
+      { sec: "מחלה המוליטית של העובר", q: "באיזה מצב מתעוררת תגובת נוגדנים נגד אנטיגן D (Rh)?", o: ["העובר D חיובי והאם D שלילית", "העובר D שלילי והאם D חיובית", "שניהם D חיוביים", "שניהם D שליליים"], a: 0,
+        e: "התגובה מתרחשת כשהעובר D(Rh) חיובי והאם D(Rh) שלילית, ותאי דם של העובר נכנסים לדם האם.", c: [{ s: "EMB", p: 134, q: "the fetus is D(Rh) positive and the mother is D(Rh) negative" }] },
+      { sec: "הורמוני השליה", q: "מאיזה שלב השליה מייצרת מספיק פרוגסטרון לשמירת ההיריון גם בלי הגופיף הצהוב?", o: ["סוף החודש הרביעי", "סוף השבוע השני", "החודש השמיני", "מיד אחרי ההשרשה"], a: 0,
+        e: "בסוף החודש הרביעי השליה מייצרת מספיק פרוגסטרון.", c: [{ s: "EMB", p: 134, q: "sufficient amounts to maintain pregnancy if the corpus luteum is removed" }] },
+      { sec: "מה עובר דרך השליה", q: "האם השליה מגינה על העובר מנגיפים ומתרופות?", o: ["לא. נגיפים רבים ורוב התרופות עוברים בלי קושי", "כן, היא חוסמת את כל הנגיפים", "היא חוסמת תרופות אבל לא נגיפים", "היא חוסמת נגיפים אבל לא תרופות"], a: 0,
+        e: "הקרום אינו מחסום אמיתי. אדמת, CMV ונגיפים נוספים עוברים, וגם רוב התרופות.", c: [{ s: "EMB", p: 135, q: "traverse the placenta without difficulty" }, { s: "EMB", p: 135, q: "most drugs and drug metabolites traverse the placenta" }] }
+    ]
+  },
+  {
+    id: "amnion", unit: 1, src: "EMB", draft: 1, title: "השפיר, חבל הטבור, תאומים והלידה", pages: "EMB 135–147",
+    concept: {
+      what: "השפיר הוא שק מלא נוזל שבו העובר תלוי על חבל הטבור. הפרק מסביר את מבנה חבל הטבור ומי השפיר, את קרומי התאומים, ואת שלבי הלידה.",
+      why: "מיילדת מעריכה את כמות מי השפיר, בודקת את חבל הטבור, מזהה סוג קרומים בתאומים, ומלווה את שלושת שלבי הלידה.",
+      c: [{ s: "EMB", p: 146, q: "The amnion is a large sac containing amniotic fluid" }, { s: "EMB", p: 144, q: "Labor itself is divided into three stages" }]
+    },
+    lesson: [
+      { h: "השפיר וחבל הטבור", fig: "cord", covers: ["Amnion and Umbilical Cord"], pts: [
+        { t: "קו ההחזרה הסגלגל בין השפיר (amnion) לאקטודרם של העובר הוא טבעת הטבור הראשונית (primitive umbilical ring).", c: [{ s: "EMB", p: 135, q: "is the primitive umbilical ring" }] },
+        { t: "בשבוע החמישי להתפתחות עוברים בטבעת: הגבעול המחבר (connecting stalk) עם האלנטואיס (allantois) וכלי הטבור, שני עורקים ווריד אחד; גבעול החלמון (vitelline duct) עם כלי החלמון; והתעלה שמחברת את החלל שבתוך העובר לחלל שמחוצה לו.", c: [{ s: "EMB", p: 135, q: "consisting of two arteries and one vein" }, { s: "EMB", p: 136, fig: "6.15" }] },
+        { t: "חלל השפיר גדל מהר על חשבון חלל הכוריון. השפיר עוטף את הגבעול המחבר ואת גבעול החלמון, וכך נוצר חבל הטבור הראשוני (primitive umbilical cord).", c: [{ s: "EMB", p: 135, q: "giving rise to the primitive umbilical cord" }] },
+        { t: "בסוף החודש השלישי השפיר נוגע בכוריון, וחלל הכוריון נסגר. שק החלמון (yolk sac) מתכווץ בדרך כלל ונעלם בהדרגה.", c: [{ s: "EMB", p: 135, q: "The yolk sac then usually shrinks" }] },
+        { t: "חלל הבטן קטן זמנית מדי ללולאות המעי, וחלקן נדחקות לחבל הטבור. זה בקע טבורי פיזיולוגי (physiological umbilical hernia). בערך בסוף החודש השלישי הן חוזרות לגוף.", c: [{ s: "EMB", p: 136, q: "umbilical hernia" }] },
+        { t: "כשהאלנטואיס, צינור החלמון וכלי החלמון נסגרים, נשארים בחבל רק כלי הטבור, מוקפים ג'לי וורטון (Wharton's jelly). הרקמה עשירה בפרוטאוגליקנים ומגינה על כלי הדם.", c: [{ s: "EMB", p: 136, q: "jelly of Wharton" }] },
+        { t: "דופן העורקים שרירית ועשירה בסיבים אלסטיים. היא תורמת להתכווצות מהירה של כלי הטבור אחרי קשירת החבל.", c: [{ s: "EMB", p: 136, q: "after the cord is tied off" }] }
+      ] },
+      { h: "מומים בחבל הטבור ופסי שפיר", covers: ["Umbilical Cord Abnormalities", "Amniotic Bands"], pts: [
+        { t: "בלידה קוטר חבל הטבור כ־2 ס\"מ ואורכו 50 עד 60 ס\"מ. הוא מפותל, ולכן נוצרים קשרים מדומים (false knots).", c: [{ s: "EMB", p: 136, q: "approximately 2 cm in diameter and 50 to 60 cm" }] },
+        { t: "חבל ארוך מאוד עלול להיכרך סביב צוואר העובר, בדרך כלל בלי סיכון מוגבר. חבל קצר עלול להקשות בלידה, כי הוא מושך את השליה ממקום חיבורה ברחם.", c: [{ s: "EMB", p: 137, q: "usually without increased risk" }] },
+        { t: "בחבל תקין שני עורקים ווריד אחד. ב־1 מכל 200 יילודים יש עורק אחד בלבד, ולהם סיכוי של כ־20% למומי לב וכלי דם.", c: [{ s: "EMB", p: 137, q: "only one artery is present" }] },
+        { t: "העורק החסר לא נוצר (agenesis) או התנוון מוקדם.", c: [{ s: "EMB", p: 137, q: "either fails to form (agenesis)" }] },
+        { t: "קרעים בשפיר יוצרים לעתים פסי שפיר (amniotic bands) שנכרכים סביב חלקי העובר, בעיקר גפיים ואצבעות. התוצאה: קטיעות, טבעות היצרות ומומים נוספים, כולל עיוותי גולגולת ופנים.", c: [{ s: "EMB", p: 137, q: "amniotic bands that may encircle" }, { s: "EMB", p: 137, fig: "6.16" }] },
+        { t: "מקור הפסים הוא ככל הנראה זיהום או פגיעה רעילה בעובר, בקרומים או בשניהם. הפסים נוצרים מהשפיר כמו רקמת צלקת, ומהדקים את איברי העובר.", c: [{ s: "EMB", p: 137, q: "Origin of the bands is probably from infection" }] }
+      ] },
+      { h: "מי השפיר", fig: "fluid", covers: ["Amniotic Fluid"], pts: [
+        { t: "חלל השפיר מלא בנוזל צלול ומימי. חלקו מיוצר בתאי השפיר, אבל מקורו העיקרי בדם האם.", c: [{ s: "EMB", p: 138, q: "derived primarily from maternal blood" }] },
+        { t: "הכמות עולה מכ־30 מ\"ל בשבוע 10 להיריון ל־450 מ\"ל בשבוע 20 ול־800 עד 1000 מ\"ל בשבוע 37. הספר כותב \"weeks of gestation\" ואינו מפרט מאיזה מועד נספר.", c: [{ s: "EMB", p: 138, q: "approximately 30 ml at 10 weeks of gestation" }] },
+        { t: "הנוזל משמש כרית מגן. הוא בולם זעזועים, מונע הידבקות העובר לשפיר, ומאפשר תנועות עובר.", c: [{ s: "EMB", p: 138, q: "absorbs jolts" }] },
+        { t: "נפח מי השפיר מתחלף כל 3 שעות.", c: [{ s: "EMB", p: 138, q: "replaced every 3 hours" }] },
+        { t: "מתחילת החודש החמישי העובר בולע מי שפיר, כ־400 מ\"ל ביום, כמחצית מהכמות.", c: [{ s: "EMB", p: 138, q: "it drinks about" }] },
+        { t: "בחודש החמישי העובר מוסיף שתן למי השפיר מדי יום. השתן הוא בעיקר מים, כי השליה מפנה את הפסולת.", c: [{ s: "EMB", p: 138, q: "this urine is mostly water" }] },
+        { t: "בלידה קרום השפיר־כוריון יוצר טריז הידרוסטטי (hydrostatic wedge) שעוזר לפתוח את תעלת צוואר הרחם.", c: [{ s: "EMB", p: 138, q: "hydrostatic wedge" }] },
+        { t: "ריבוי מי שפיר (hydramnios, polyhydramnios): 1500 עד 2000 מ\"ל. מיעוט מי שפיר (oligohydramnios): פחות מ־400 מ\"ל. שני המצבים קשורים לעלייה בשכיחות מומים מולדים.", c: [{ s: "EMB", p: 138, q: "oligohydramnios refers to a decreased" }] },
+        { t: "סיבות לריבוי מי שפיר: ללא סיבה ידועה (idiopathic, 35%), סוכרת אימהית (25%), ומומים שמונעים בליעה: מומי מערכת העצבים (למשל אננצפליה, anencephaly) ומומי מערכת העיכול (למשל אטרזיה של הוושט, esophageal atresia).", c: [{ s: "EMB", p: 138, q: "Primary causes of hydramnios include" }] },
+        { t: "מיעוט מי שפיר נדיר, ועשוי לנבוע מהיעדר כליות (renal agenesis).", c: [{ s: "EMB", p: 138, q: "may result from renal agenesis" }] },
+        { t: "קרע מוקדם של השפיר (premature rupture of the amnion) הוא הסיבה השכיחה ביותר ללידה מוקדמת, ומתרחש ב־10% מההריונות. מיעוט מי שפיר אחרי קרע עלול לגרום לכף רגל קלובה (clubfoot) ולתת־פיתוח של הריאות (lung hypoplasia). הסיבות לקרע לרוב אינן ידועות; לפעמים יש תפקיד לחבלה.", c: [{ s: "EMB", p: 138, q: "the most common cause of preterm" }] }
+      ] },
+      { h: "תאומים דו־ביציים", fig: "twins", covers: ["Fetal Membranes in Twins", "DIZYGOTIC TWINS"], pts: [
+        { t: "סידור הקרומים בתאומים משתנה לפי סוג התאומים, ובתאומים זהים גם לפי מועד ההיפרדות.", c: [{ s: "EMB", p: 139, q: "depending on the type of twins and on the time of separation" }] },
+        { t: "כשני שלישים מהתאומים הם דו־ביציים (dizygotic), \"תאומים אחים\" (fraternal). שכיחותם 7 עד 11 ל־1000 לידות, ועולה עם גיל האם.", c: [{ s: "EMB", p: 139, q: "Approximately two-thirds of twins are dizygotic" }] },
+        { t: "הם נוצרים משחרור בו־זמני של שתי ביציות והפריה בשני תאי זרע שונים. הדמיון ביניהם אינו גדול מזה של אחים אחרים, והם יכולים להיות מאותו מין או ממין שונה.", c: [{ s: "EMB", p: 139, q: "simultaneous shedding of two oocytes" }] },
+        { t: "כל זיגוטה משתרשת לחוד. בדרך כלל לכל אחד שליה, שפיר ושק כוריון משלו.", c: [{ s: "EMB", p: 139, q: "usually each develops its own placenta, amnion, and chorionic sac" }] },
+        { t: "לפעמים שתי השליות קרובות כל כך שהן מתאחות. גם דפנות שקי הכוריון יכולות להתאחות.", c: [{ s: "EMB", p: 139, q: "the two placentas are so close together that they fuse" }, { s: "EMB", p: 140, fig: "6.17" }] },
+        { t: "לעתים לכל תאום דו־ביצי שני סוגי תאי דם אדומים (erythrocyte mosaicism). זה מעיד שהשליות התאחו כך שתאי דם עברו ביניהן.", c: [{ s: "EMB", p: 139, q: "erythrocyte mosaicism" }] }
+      ] },
+      { h: "תאומים חד־ביציים", covers: ["MONOZYGOTIC TWINS"], pts: [
+        { t: "תאומים חד־ביציים (monozygotic), \"זהים\", מתפתחים מביצית מופרית אחת. שכיחותם 3 עד 4 ל־1000. הם נוצרים מהתפצלות הזיגוטה בשלבים שונים.", c: [{ s: "EMB", p: 139, q: "The rate for monozygotic twins is 3 to 4 per" }] },
+        { t: "ההיפרדות המוקדמת ביותר כנראה בשלב שני התאים. כל בלסטוציסט משתרש לחוד, ולכל עובר שליה ושק כוריון משלו.", c: [{ s: "EMB", p: 139, q: "The earliest separation is believed to occur at the two-cell stage" }] },
+        { t: "סידור הקרומים כאן דומה לזה של תאומים דו־ביציים. מזהים אותם כזוג חד־ביצי לפי דמיון רב בסוגי דם, טביעות אצבע, מין ומראה (צבע עיניים ושיער).", c: [{ s: "EMB", p: 139, q: "strong resemblance in blood groups" }] },
+        { t: "בדרך כלל ההתפצלות בשלב הבלסטוציסט המוקדם: מסת התאים הפנימית מתחלקת לשתי קבוצות באותו חלל. לעוברים שליה משותפת וחלל כוריון משותף, אבל חללי שפיר נפרדים.", c: [{ s: "EMB", p: 139, q: "Splitting of the zygote usually occurs at the early blastocyst stage" }, { s: "EMB", p: 141, fig: "6.18" }] },
+        { t: "לעתים רחוקות ההיפרדות בשלב הדיסקה הדו־שכבתית, מעט לפני הופעת הפס הראשוני. אז לתאומים שליה אחת, ושק כוריון ושק שפיר משותפים.", c: [{ s: "EMB", p: 139, q: "In rare cases the separation occurs at the bilaminar germ disc stage" }] },
+        { t: "למרות השליה המשותפת, אספקת הדם בדרך כלל מאוזנת.", c: [{ s: "EMB", p: 139, q: "blood supply is usually well" }] },
+        { t: "שלישיות נדירות (כ־1 ל־7600 הריונות), וריבוי גדול יותר נדיר עוד יותר. בשנים האחרונות לידות מרובות שכיחות יותר אצל נשים שקיבלו גונדוטרופינים (תרופות פוריות) בגלל כשל ביוץ.", c: [{ s: "EMB", p: 139, q: "triplets are rare" }] }
+      ] },
+      { h: "סיבוכים בהיריון תאומים", covers: ["Twin Defects"], pts: [
+        { t: "בהיריון תאומים שיעור גבוה של תמותה ותחלואה סב־לידתיות (perinatal), ונטייה ללידה מוקדמת. כ־12% מהפגים הם תאומים, ותאומים בדרך כלל קטנים בלידה.", c: [{ s: "EMB", p: 142, q: "Approximately 12% of prema" }] },
+        { t: "כ־10% עד 20% מתינוקות של היריון תאומים מתים, לעומת 2% בלבד בהיריון יחיד.", c: [{ s: "EMB", p: 142, q: "compared with only 2% of infants from single" }] },
+        { t: "תאומים נוצרים יותר משהם נולדים. לפי מחקרים מסוימים, רק 29% מהנשים ההרות לתאומים יולדות שני תינוקות.", c: [{ s: "EMB", p: 142, q: "only 29% of women pregnant with twins" }] },
+        { t: "תאום נעלם (vanishing twin): מות אחד העוברים בשליש הראשון או בתחילת השני. הוא נספג, או הופך לעובר מיובש ושטוח (fetus papyraceus).", c: [{ s: "EMB", p: 142, q: "vanishing twin" }, { s: "EMB", p: 142, fig: "6.19" }] },
+        { t: "תסמונת העברת דם בין תאומים (twin transfusion syndrome) מופיעה ב־5% עד 15% מההריונות החד־ביציים החד־כוריוניים. החיבורים בין כלי הדם בשליה אינם מאוזנים, ותאום אחד מקבל את רוב הדם. תאום אחד גדול מהשני.", c: [{ s: "EMB", p: 142, q: "twin transfusion syndrome" }, { s: "EMB", p: 143, q: "one twin receives most of the blood" }] },
+        { t: "הפרוגנוזה גרועה: שני התאומים מתים ב־60% עד 100% מהמקרים.", c: [{ s: "EMB", p: 143, q: "60 to 100% of cases" }] },
+        { t: "התפצלות חלקית של הקשר והפס הראשוני בשלב מאוחר יוצרת תאומים מחוברים (conjoined twins). הם מסווגים לפי מקום החיבור: בחזה (thoracopagus), בעכוז (pygopagus) ובראש (craniopagus). לפעמים החיבור הוא רק גשר עור או גשר כבד.", c: [{ s: "EMB", p: 143, q: "conjoined (Siamese) twins" }, { s: "EMB", p: 145, fig: "6.22" }] },
+        { t: "סוג התאומים תלוי במועד ובהיקף החריגות בקשר ובפס. גם ביטוי שגוי של גנים כמו Goosecoid עלול לגרום לתאומים מחוברים. אפשר להפריד אותם רק אם אין להם איברים חיוניים משותפים.", c: [{ s: "EMB", p: 143, q: "Goosecoid" }, { s: "EMB", p: 144, fig: "6.21" }] },
+        { t: "רבים מהתאומים המחוברים שרדו. הזוג המפורסם, צ'אנג ואנג (Chang and Eng), היו מחוברים בבטן, הופיעו בתערוכות במאה ה־19, והקימו משפחות.", c: [{ s: "EMB", p: 143, q: "Chang and Eng" }] }
+      ] },
+      { h: "הלידה", fig: "labor", covers: ["Parturition (Birth)"], pts: [
+        { t: "ב־34 עד 38 השבועות הראשונים של ההיריון שריר הרחם (myometrium) אינו מגיב לאותות הלידה (parturition).", c: [{ s: "EMB", p: 144, q: "the uterine myometrium does not respond to signals for parturition" }] },
+        { t: "ב־2 עד 4 השבועות האחרונים הרקמה עוברת שלב מעבר לקראת הלידה. בסופו שריר הרחם מתעבה בחלק העליון, והחלק התחתון וצוואר הרחם מתרככים ומתדלדלים.", c: [{ s: "EMB", p: 144, q: "softening and thinning of the lower region" }] },
+        { t: "הלידה מחולקת לשלושה שלבים: 1. מחיקה (effacement: הידלדלות והתקצרות) ופתיחה (dilatation) של צוואר הרחם, עד פתיחה מלאה. 2. לידת העובר. 3. לידת השליה והקרומים.", c: [{ s: "EMB", p: 144, q: "Labor itself is divided into three stages" }] },
+        { t: "שלב 1: צירי הרחם דוחפים את שק השפיר לתעלת הצוואר כמו טריז. אם הקרומים נקרעו, הלחץ מגיע מהחלק המציג של העובר, בדרך כלל הראש.", c: [{ s: "EMB", p: 144, q: "force the amniotic sac against the cervical canal like a wedge" }] },
+        { t: "שלב 2: הצירים עוזרים, אבל הכוח החשוב ביותר הוא עליית הלחץ התוך־בטני מכיווץ שרירי הבטן.", c: [{ s: "EMB", p: 144, q: "the most important force is provided by increased intra-abdominal pressure" }] },
+        { t: "שלב 3: נדרשים צירי רחם, ועליית הלחץ התוך־בטני עוזרת.", c: [{ s: "EMB", p: 144, q: "Stage 3 requires uterine contractions" }] },
+        { t: "כשהרחם מתכווץ, החלק העליון נסוג והחלל קטן, והחלק התחתון מתרחב. כך הכוח מקבל כיוון.", c: [{ s: "EMB", p: 144, q: "thereby producing direction to the" }] },
+        { t: "בהתחלה הצירים בהפרש של כ־10 דקות. בשלב השני הם עשויים להופיע בהפרש של פחות מדקה ולהימשך 30 עד 90 שניות.", c: [{ s: "EMB", p: 144, q: "Contractions usually begin about 10 minutes apart" }] },
+        { t: "חשוב שהצירים יבואו בגלים: כוחם מספיק כדי לפגוע בזרימת הדם מהרחם לשליה ולעובר.", c: [{ s: "EMB", p: 144, q: "Their occurrence in pulses is essential to fetal survival" }] }
+      ] },
+      { h: "לידה מוקדמת", covers: ["Preterm Birth"], pts: [
+        { t: "הגורמים שמתחילים את הלידה אינם ידועים. ייתכן שזו \"נסיגה משמירת ההיריון\" (גורמים תומכים, כמו הורמונים, נסוגים), או השראה פעילה בגורמים שמגרים את הרחם. כנראה שניהם מעורבים.", c: [{ s: "EMB", p: 144, q: "Factors initiating labor are not known" }, { s: "EMB", p: 145, q: "Probably, components of both phenomena are involved" }] },
+        { t: "חוסר הידע על הגורמים האלה הגביל את ההתקדמות במניעת לידה מוקדמת.", c: [{ s: "EMB", p: 145, q: "has restricted progress in preventing preterm birth" }] },
+        { t: "הספר מגדיר לידה מוקדמת (preterm birth) כלידה לפני שבוע 34. בארצות הברית היא הסיבה השנייה בשכיחותה לתמותת תינוקות, ותורמת הרבה לתחלואה.", c: [{ s: "EMB", p: 145, q: "delivery before 34 weeks" }] },
+        { t: "הסיבות: קרע מוקדם של הקרומים, התחלה מוקדמת של צירים, או סיבוכי היריון שמחייבים ילוד מוקדם.", c: [{ s: "EMB", p: 146, q: "rupture of the membranes, premature onset of labor" }] },
+        { t: "גורמי סיכון: יתר לחץ דם וסוכרת אצל האם, היפרדות שליה (abruptio placenta), וזיהומים אימהיים, כולל וגינוזיס חיידקי (bacterial vaginosis).", c: [{ s: "EMB", p: 146, q: "Maternal hypertension and diabetes" }] }
+      ] },
+      { h: "סיכום פרק 6 ושאלות לתרגול", covers: ["Summary", "Problems to Solve"], pts: [
+        { t: "קרומי תאומים בקיצור: תאומים דו־ביציים: שני שקי שפיר, שני כוריונים ושתי שליות, שלפעמים מתאחות. חד־ביציים: בדרך כלל שני שקי שפיר, כוריון אחד ושליה אחת. מחוברים: שפיר אחד, כוריון אחד ושליה אחת.", c: [{ s: "EMB", p: 147, q: "Monozygotic twins usually have two amnions, one chorion, and one placenta" }] },
+        { t: "חבל הטבור, מוקף השפיר, מכיל שני עורקי טבור, וריד טבור אחד וג'לי וורטון.", c: [{ s: "EMB", p: 147, q: "two umbili" }] },
+        { t: "ההכנה ללידה מתחילה בדרך כלל בין שבוע 34 ל־38.", c: [{ s: "EMB", p: 147, q: "preparation for labor usually begins between 34 and 38 weeks" }] },
+        { t: "שאלה לתרגול 1: באולטרסאונד בחודש 7 להיריון יש יותר מדי נוזל בחלל השפיר. איך נקרא המצב, ומה סיבותיו?", c: [{ s: "EMB", p: 147, q: "too much space" }] },
+        { t: "שאלה לתרגול 2: אישה נחשפה לטולואן (toluene) בעבודה בשבוע השלישי, ואומרת שהשליה מגינה על התינוק כמחסום. האם היא צודקת?", c: [{ s: "EMB", p: 147, q: "exposed to toluene in the workplace" }] },
+        { t: "התשובות אינן בעותק הספר שבידינו. רמזים מהפרק: ריבוי מי שפיר וסיבותיו בעמוד 138; ומה עובר דרך השליה בעמוד 135.", c: [{ s: "EMB", p: 138, q: "Primary causes of hydramnios include" }, { s: "EMB", p: 135, q: "most drugs and drug metabolites traverse the placenta" }] }
+      ] }
+    ],
+    quiz: [
+      { sec: "השפיר וחבל הטבור", q: "אילו כלי דם יש בחבל טבור תקין?", o: ["שני עורקים ווריד אחד", "עורק אחד ושני ורידים", "שני עורקים ושני ורידים", "עורק אחד ווריד אחד"], a: 0,
+        e: "שני עורקי טבור ווריד טבור אחד, מוקפים ג'לי וורטון.", c: [{ s: "EMB", p: 135, q: "consisting of two arteries and one vein" }, { s: "EMB", p: 147, q: "two umbili" }] },
+      { sec: "השפיר וחבל הטבור", q: "מה תפקיד ג'לי וורטון?", o: ["שכבת הגנה לכלי הטבור", "ייצור מי שפיר", "חילוף גזים", "ייצור תאי דם"], a: 0,
+        e: "ג'לי וורטון עשיר בפרוטאוגליקנים ומגן על כלי הדם בחבל.", c: [{ s: "EMB", p: 136, q: "jelly of Wharton" }] },
+      { sec: "מומים בחבל הטבור ופסי שפיר", q: "בחבל הטבור של יילוד יש עורק אחד בלבד. מה הסיכון לפי הספר?", o: ["כ־20% למומי לב וכלי דם", "אין סיכון נוסף", "כ־90% למומי לב", "סיכון למיעוט מי שפיר בלבד"], a: 0,
+        e: "ב־1 מכל 200 יילודים יש עורק אחד, ולהם סיכוי של כ־20% למומי לב וכלי דם.", c: [{ s: "EMB", p: 137, q: "only one artery is present" }] },
+      { sec: "מי השפיר", q: "מהי ההגדרה של מיעוט מי שפיר (oligohydramnios) בספר?", o: ["פחות מ־400 מ\"ל", "פחות מ־1500 מ\"ל", "פחות מ־30 מ\"ל", "פחות מ־800 מ\"ל"], a: 0,
+        e: "מיעוט: פחות מ־400 מ\"ל. ריבוי: 1500 עד 2000 מ\"ל.", c: [{ s: "EMB", p: 138, q: "oligohydramnios refers to a decreased" }] },
+      { sec: "מי השפיר", q: "איזה מום עלול לגרום לריבוי מי שפיר?", o: ["אטרזיה של הוושט", "היעדר כליות", "עורק טבור יחיד", "פסי שפיר"], a: 0,
+        e: "מומים שמונעים מהעובר לבלוע (אננצפליה, אטרזיה של הוושט) גורמים לריבוי. היעדר כליות קשור למיעוט.", c: [{ s: "EMB", p: 138, q: "Primary causes of hydramnios include" }, { s: "EMB", p: 138, q: "may result from renal agenesis" }] },
+      { sec: "מי השפיר", q: "מהי הסיבה השכיחה ביותר ללידה מוקדמת לפי הספר?", o: ["קרע מוקדם של השפיר", "ריבוי מי שפיר", "עורק טבור יחיד", "שליה גדולה"], a: 0,
+        e: "קרע מוקדם של השפיר הוא הסיבה השכיחה ביותר, ומתרחש ב־10% מההריונות.", c: [{ s: "EMB", p: 138, q: "the most common cause of preterm" }] },
+      { sec: "תאומים חד־ביציים", q: "הזיגוטה מתפצלת בשלב הבלסטוציסט המוקדם. אילו קרומים יהיו לתאומים?", o: ["שליה וכוריון משותפים, שני שקי שפיר", "שתי שליות, שני כוריונים ושני שקי שפיר", "שליה, כוריון ושפיר משותפים", "שתי שליות וכוריון משותף"], a: 0,
+        e: "בהתפצלות מסת התאים הפנימית יש שליה וחלל כוריון משותפים, וחללי שפיר נפרדים.", c: [{ s: "EMB", p: 139, q: "Splitting of the zygote usually occurs at the early blastocyst stage" }] },
+      { sec: "תאומים דו־ביציים", q: "איזה חלק מהתאומים הם דו־ביציים?", o: ["כשני שלישים", "כשליש", "כמחצית", "כעשירית"], a: 0,
+        e: "כשני שלישים מהתאומים הם דו־ביציים, ושכיחותם עולה עם גיל האם.", c: [{ s: "EMB", p: 139, q: "Approximately two-thirds of twins are dizygotic" }] },
+      { sec: "סיבוכים בהיריון תאומים", q: "באילו הריונות מופיעה תסמונת העברת דם בין תאומים?", o: ["הריונות חד־ביציים חד־כוריוניים", "הריונות דו־ביציים עם שליות נפרדות", "בכל היריון תאומים באותה מידה", "רק בשלישיות"], a: 0,
+        e: "היא מופיעה ב־5% עד 15% מההריונות החד־ביציים החד־כוריוניים, בגלל חיבורי כלי דם לא מאוזנים בשליה.", c: [{ s: "EMB", p: 142, q: "twin transfusion syndrome" }] },
+      { sec: "הלידה", q: "מהו הכוח החשוב ביותר בשלב השני של הלידה?", o: ["לחץ תוך־בטני מכיווץ שרירי הבטן", "צירי הרחם בלבד", "הטריז ההידרוסטטי של שק השפיר", "כובד העובר"], a: 0,
+        e: "הצירים עוזרים, אבל הכוח החשוב ביותר בשלב השני הוא הלחץ התוך־בטני.", c: [{ s: "EMB", p: 144, q: "the most important force is provided by increased intra-abdominal pressure" }] },
+      { sec: "הלידה", q: "מה קורה בשלב השלישי של הלידה?", o: ["לידת השליה והקרומים", "פתיחת צוואר הרחם", "לידת העובר", "קרע הקרומים"], a: 0,
+        e: "שלב 1: מחיקה ופתיחה. שלב 2: לידת העובר. שלב 3: לידת השליה והקרומים.", c: [{ s: "EMB", p: 144, q: "Labor itself is divided into three stages" }] }
     ]
   }
 ];
@@ -811,6 +1114,20 @@ const MODULES = [
    guess  – shown before the rule as an unscored warm-up: { k: "guess", sit, o, a, why, c }
    worked – shown after the rule: { k: "worked", sit, steps, c } */
 const EX = {
+  "placenta|מה עובר דרך השליה": {
+    k: "guess",
+    sit: "אישה בהיריון שואלת: 'השליה מסננת הכול, נכון? אז התרופה שאני לוקחת לא מגיעה לתינוק.' מה נכון לפי הספר?",
+    o: ["רוב התרופות עוברות את השליה בלי קושי", "השליה חוסמת את כל התרופות", "רק תרופות בזריקה עוברות"], a: 0,
+    why: "קרום השליה אינו מחסום אמיתי. רוב התרופות ותוצרי הפירוק שלהן עוברים, וגם נגיפים רבים.",
+    c: [{ s: "EMB", p: 133, q: "is not a true barrier" }, { s: "EMB", p: 135, q: "most drugs and drug metabolites traverse the placenta" }]
+  },
+  "amnion|תאומים חד־ביציים": {
+    k: "guess",
+    sit: "באולטרסאונד רואים תאומים עם שליה אחת וכוריון אחד, אבל שני שקי שפיר. האם הם דו־ביציים או חד־ביציים?",
+    o: ["חד־ביציים: התפצלות בשלב הבלסטוציסט המוקדם", "דו־ביציים שהשליות שלהם התאחו", "אי אפשר לדעת"], a: 0,
+    why: "כוריון אחד ושני שקי שפיר מתאימים להתפצלות מסת התאים הפנימית בבלסטוציסט. בתאומים דו־ביציים גם כשהשליות מתאחות, לכל אחד בדרך כלל כוריון משלו, אם כי דפנות השקים יכולות להתאחות.",
+    c: [{ s: "EMB", p: 139, q: "Splitting of the zygote usually occurs at the early blastocyst stage" }, { s: "EMB", p: 139, q: "usually each develops its own placenta, amnion, and chorionic sac" }]
+  },
   "organo|המראה החיצוני בחודש השני": {
     k: "guess",
     sit: "באולטרסאונד נמדד עובר עם CRL של 20 מ\"מ. לפי טבלה 5.3 בספר, בן כמה שבועות התפתחות הוא?",
