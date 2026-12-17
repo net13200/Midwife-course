@@ -43,6 +43,17 @@ def load_data():
     return json.loads(out.stdout)
 
 
+def pdf_page(source, printed):
+    """Printed page -> PDF page, from the source's map of [first PDF page, its printed page] segments."""
+    seg = [s for s in source["pdf"].get("map") or [[1, 1]] if s[1] <= printed]
+    return seg[-1][0] + printed - seg[-1][1] if seg else printed
+
+
+def printed_page(source, pdf):
+    seg = [s for s in source["pdf"].get("map") or [[1, 1]] if s[0] <= pdf]
+    return seg[-1][1] + pdf - seg[-1][0] if seg else pdf
+
+
 def cites_of(D):
     """Every (where, citation) pair in the content."""
     for m in D["MODULES"]:
@@ -84,7 +95,7 @@ def check(D):
             errs.append("%s: unknown source %r" % (where, c.get("s")))
         elif not isinstance(c.get("p"), int) or c["p"] < 1:
             errs.append("%s: bad page %r" % (where, c.get("p")))
-        elif S[c["s"]]["pdf"].get("pages") and c["p"] > S[c["s"]]["pdf"]["pages"]:
+        elif S[c["s"]]["pdf"].get("pages") and pdf_page(S[c["s"]], c["p"]) > S[c["s"]]["pdf"]["pages"]:
             errs.append("%s: page %d is past the end of %s" % (where, c["p"], c["s"]))
     ids = set()
     for m in D["MODULES"]:
@@ -118,11 +129,17 @@ def coverage(D):
                 covered.setdefault((m["src"], h), []).append("%s|%s" % (m["id"], s["h"]))
     lines, missing = [], []
     for src, heads in D["TOC"].items():
-        lines.append("== %s: %d headings" % (src, len(heads)))
+        scope = D["SOURCES"][src].get("scope", [])
+        lines.append("== %s: %d headings; chapters in scope: %s" % (src, len(heads), scope or "none yet"))
         for t in heads:
             where = covered.get((src, t["h"]))
-            lines.append("%s p.%-4s %s%s -> %s" % ("  " * (t.get("l", 1) - 1), t["p"], "" if where else "!! ", t["h"], "; ".join(where or ["UNMAPPED"])))
-            if not where:
+            if t.get("l") == 0:
+                lines.append("")
+            ins = t.get("ch") in scope
+            state = "; ".join(where) if where else ("UNMAPPED" if ins else "(not in scope yet)")
+            lines.append("%s%s p.%-4s %s%s -> %s" % ("!! " if ins and not where else "   ", "  " * t.get("l", 1),
+                                                    t["p"], "[CC] " if t.get("cc") else "", t["h"], state))
+            if ins and not where:
                 missing.append("%s p.%s %s" % (src, t["p"], t["h"]))
     known = {(s, t["h"]) for s, hs in D["TOC"].items() for t in hs}
     for (src, h), where in covered.items():

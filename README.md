@@ -47,7 +47,7 @@ python3 tools/highlights/check.py materials/syllabus.pdf SYL      # eyeball -> b
 
 1. Get the user's approval for the source.
 2. Put the PDF in `materials/`. Identify title, edition and authors from the PDF and add them to `src/sources.js` (with the page count).
-3. `python3 tools/highlights/toc.py <ID> materials/<file>.pdf` → headings in `src/toc.js`. Review them.
+3. Build the printed→PDF page map (`pdf.map` in `src/sources.js`) from the page numbers printed on the pages, add a font profile to `tools/highlights/toc.py`, then `python3 tools/highlights/toc.py <ID> materials/<file>.pdf` → headings in `src/toc.js`. Review them.
 4. Propose a chapter plan and one sample section; write the rest once approved. Map every heading with `covers`.
 5. Regenerate highlights (above), build, test, then the audit pass.
 

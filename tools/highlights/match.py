@@ -2,7 +2,7 @@
 Usage: python3 tools/highlights/match.py <SOURCE ID>   (after blocks.py for that source)
 Updates src/refs.js (keys of other sources are kept) and writes build/match-<ID>.txt.
 
-For each citation {s, p, q?, fig?, tab?} on PDF page p:
+For each citation {s, p, q?, fig?, tab?} on printed page p (turned into a PDF page by the source's map):
   q    – the lines that best contain the anchor's words are the focus (red), their paragraph the section (yellow)
   fig  – the caption line that starts with "Figure <fig>" (or "Fig."), plus its paragraph
   tab  – the same for "Table <tab>"
@@ -41,14 +41,14 @@ def union(rs):
 
 
 def find(c):
-    pg = B["pages"][c["p"] - 1]
+    pg = B["pages"][build.pdf_page(D["SOURCES"][SRC], c["p"]) - 1]
     L = pg["lines"]
     if not L:
         return None, 0
     want = c.get("fig") and ("fig", c["fig"]) or c.get("tab") and ("tab", c["tab"])
     if want:
         kind, num = want
-        pat = re.compile(r"^\s*(%s)\.?\s*%s\b" % ("figure|fig" if kind == "fig" else "table", re.escape(num)), re.I)
+        pat = re.compile(r"^\s*(%s)\.?\s*%s(?![\d.])" % ("figure|fig" if kind == "fig" else "table", re.escape(num)), re.I)
         hit = [i for i, l in enumerate(L) if pat.search(l["t"])]
         if not hit:
             return None, 0
@@ -83,7 +83,8 @@ for where, c in build.cites_of(D):
     seen.add(key(c))
     r, sc = find(c)
     if r:
-        REFS[key(c)] = dict(s=[[c["p"]] + box(x) for x in r["s"]], f=[[c["p"]] + box(x) for x in r["f"]])
+        pp = build.pdf_page(D["SOURCES"][SRC], c["p"])
+        REFS[key(c)] = dict(s=[[pp] + box(x) for x in r["s"]], f=[[pp] + box(x) for x in r["f"]])
     flag = "  " if r and sc >= 0.7 else "!!"
     report.append("%s %.2f p.%s %s  <- %s" % (flag, sc, c["p"], c.get("q") or c.get("fig") or c.get("tab"), where))
 keys = sorted(REFS)
