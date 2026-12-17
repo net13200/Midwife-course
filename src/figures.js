@@ -29,6 +29,14 @@ const FIG = {
     </svg>
     <p class="cap">באפליקציה, כמו בספר, גיל ההתפתחות נספר מההפריה, אלא אם צוין אחרת. ${cite([{ s: "EMB", p: 117, q: "length of pregnancy is considered to be 280 days" }])}</p></figure>`;
   },
+  /* the "week of twos": four pairs formed in the second week */
+  twos() {
+    const rows = [["הטרופובלסט", "ציטוטרופובלסט", "סינציוטרופובלסט"], ["האמבריובלסט", "אפיבלסט", "היפובלסט"],
+      ["המזודרם שמחוץ לעובר", "סומטופלאורי", "ספלנכנופלאורי"], ["חללים", "חלל השפיר", "שק החלמון"]];
+    return `<figure class="figbox"><figcaption class="figt">שבוע השתיים</figcaption><div class="pairs">${rows.map(([a, b, c]) =>
+      `<div class="pr"><b>${a}</b><span>${b}</span><span>${c}</span></div>`).join("")}</div>
+      <p class="cap">על פי ${cite([{ s: "EMB", p: 62, q: "known as the week of twos" }])}</p></figure>`;
+  },
   /* one primary germ cell through meiosis I and II: the woman keeps one oocyte (plus three polar bodies),
      the man gets four sperm. Numbers are chromosomes per cell. */
   meiosis() {
