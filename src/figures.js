@@ -28,5 +28,94 @@ const FIG = {
       <text x="${(X0 + x2) / 2}" y="140" text-anchor="middle" font-size="12" fill="currentColor">14 יום</text>
     </svg>
     <p class="cap">באפליקציה, כמו בספר, גיל ההתפתחות נספר מההפריה, אלא אם צוין אחרת. ${cite([{ s: "EMB", p: 117, q: "length of pregnancy is considered to be 280 days" }])}</p></figure>`;
+  },
+  /* one primary germ cell through meiosis I and II: the woman keeps one oocyte (plus three polar bodies),
+     the man gets four sperm. Numbers are chromosomes per cell. */
+  meiosis() {
+    const cell = (x, y, r, txt, fill) => `<circle cx="${x}" cy="${y}" r="${r}" fill="${fill}" stroke="currentColor" stroke-opacity=".35"/>` +
+      (txt ? `<text x="${x}" y="${y + 4}" text-anchor="middle" font-size="${r > 12 ? 13 : 10}" font-weight="700" fill="var(--paper)">${txt}</text>` : "");
+    const F = "var(--pri)", M = "var(--acc)", P = "var(--soft)";
+    const row = (y, t) => `<text x="180" y="${y}" text-anchor="middle" font-size="12" fill="currentColor" opacity=".8">${t}</text><path d="M180 ${y + 5}v10" stroke="currentColor" opacity=".5"/>`;
+    return `<figure class="figbox"><figcaption class="figt">מיוזה: מתא אחד ל־4 תאים, עם 23 כרומוזומים בכל אחד</figcaption>
+    <svg class="fig" viewBox="0 0 360 290" role="img" aria-label="אצל האישה: ביצית ראשונית אחת נותנת ביצית אחת ושלושה גופיפי קוטב. אצל הגבר: זרעון ראשוני אחד נותן ארבעה תאי זרע, שניים עם X ושניים עם Y.">
+      <text x="270" y="18" text-anchor="middle" font-size="14" font-weight="700" fill="currentColor">אצל האישה</text>
+      <text x="90" y="18" text-anchor="middle" font-size="14" font-weight="700" fill="currentColor">אצל הגבר</text>
+      ${cell(270, 55, 24, "46", F)}${cell(90, 55, 18, "46", M)}
+      <text x="270" y="96" text-anchor="middle" font-size="12" fill="currentColor">ביצית ראשונית</text>
+      <text x="90" y="96" text-anchor="middle" font-size="12" fill="currentColor">זרעון ראשוני</text>
+      ${row(112, "מיוזה I")}
+      ${cell(282, 152, 21, "23", F)}${cell(240, 160, 8, "", P)}${cell(112, 152, 14, "23", M)}${cell(68, 152, 14, "23", M)}
+      <text x="235" y="185" text-anchor="middle" font-size="11" fill="currentColor">גופיף קוטב</text>
+      ${row(200, "מיוזה II")}
+      ${cell(282, 240, 21, "23", F)}${cell(244, 226, 7, "", P)}${cell(240, 246, 7, "", P)}${cell(256, 262, 7, "", P)}
+      ${[30, 70, 110, 150].map((x, i) => cell(x, 240, 12, i < 2 ? "X" : "Y", M)).join("")}
+      <text x="270" y="282" text-anchor="middle" font-size="12" fill="currentColor">ביצית אחת + 3 גופיפי קוטב</text>
+      <text x="90" y="282" text-anchor="middle" font-size="12" fill="currentColor">4 תאי זרע</text>
+    </svg>
+    <p class="cap">המספר בעיגול: מספר הכרומוזומים בתא. בתחילת מיוזה I כל כרומוזום כבר מוכפל לשתי כרומטידות. על פי ${cite([{ s: "EMB", p: 6, q: "the other three, the polar bodies" }, { s: "EMB", p: 8, fig: "1.4" }])}</p></figure>`;
+  },
+  /* nondisjunction: normal separation vs. a pair that fails to separate in meiosis I */
+  nondis() {
+    const c = (x, y, n, fill) => `<circle cx="${x}" cy="${y}" r="17" fill="${fill}"/><text x="${x}" y="${y + 5}" text-anchor="middle" font-size="13" font-weight="700" fill="var(--paper)">${n}</text>`;
+    const a = (x1, y1, x2, y2) => `<path d="M${x1} ${y1}L${x2} ${y2}" stroke="currentColor" opacity=".45"/>`;
+    const N = "var(--pri)", B = "var(--acc)";
+    return `<figure class="figbox"><figcaption class="figt">אי־היפרדות: מאיפה מגיעים 47 ו־45</figcaption>
+    <svg class="fig" viewBox="0 0 360 230" role="img" aria-label="בחלוקה תקינה כל תא מין מקבל 23 כרומוזומים, ואחרי הפריה יש 46. באי־היפרדות תא אחד מקבל 24 והשני 22. אחרי הפריה עם תא מין תקין: 47, טריזומיה, או 45, מונוזומיה.">
+      <text x="270" y="16" text-anchor="middle" font-size="13" font-weight="700" fill="currentColor">חלוקה תקינה</text>
+      <text x="90" y="16" text-anchor="middle" font-size="13" font-weight="700" fill="currentColor">אי־היפרדות</text>
+      ${a(270, 58, 240, 92)}${a(270, 58, 300, 92)}${a(90, 58, 60, 92)}${a(90, 58, 120, 92)}
+      ${c(270, 42, 46, N)}${c(90, 42, 46, N)}
+      ${c(300, 108, 23, N)}${c(240, 108, 23, N)}${c(120, 108, 24, B)}${c(60, 108, 22, B)}
+      <text x="180" y="112" text-anchor="middle" font-size="11" fill="currentColor" opacity=".8">תאי מין</text>
+      <text x="180" y="150" text-anchor="middle" font-size="11" fill="currentColor" opacity=".8">+ תא מין תקין (23)</text>
+      ${a(300, 126, 300, 172)}${a(240, 126, 240, 172)}${a(120, 126, 120, 172)}${a(60, 126, 60, 172)}
+      ${c(300, 188, 46, N)}${c(240, 188, 46, N)}${c(120, 188, 47, B)}${c(60, 188, 45, B)}
+      <text x="120" y="222" text-anchor="middle" font-size="12" fill="currentColor">טריזומיה</text>
+      <text x="60" y="222" text-anchor="middle" font-size="12" fill="currentColor">מונוזומיה</text>
+      <text x="270" y="222" text-anchor="middle" font-size="12" fill="currentColor">זיגוטה תקינה</text>
+    </svg>
+    <p class="cap">על פי ${cite([{ s: "EMB", p: 8, q: "one cell receives 24 chromosomes" }, { s: "EMB", p: 9, fig: "1.5" }])}</p></figure>`;
+  },
+  /* the oocyte's long wait, as a vertical timeline */
+  oolife() {
+    return timeline("הדרך הארוכה של הביצית (חודשי ההתפתחות לפני הלידה)", [
+      ["חודש 3 להתפתחות", "אווגוניה באשכולות. חלקם הופכים לביציות ראשוניות ונעצרים בפרופאזה של מיוזה I."],
+      ["חודש 5 להתפתחות", "שיא: כ־7 מיליון תאי נבט בשחלה. מתחיל ניוון."],
+      ["חודש 7 להתפתחות", "רוב האווגוניה התנוונו. כל הביציות הראשוניות בפרופאזה של מיוזה I."],
+      ["לידה", "700,000 עד 2 מיליון ביציות ראשוניות, עצורות בשלב הדיפלוטן."],
+      ["התבגרות", "כ־400,000 ביציות. פחות מ־500 ישתחררו בביוץ במשך החיים."],
+      ["לקראת ביוץ", "עליית LH: מיוזה I מסתיימת. עצירה במטפאזה של מיוזה II, כ־3 שעות לפני הביוץ."],
+      ["הפריה", "רק אז מיוזה II מסתיימת. בלי הפריה, הביצית מתנוונת כ־24 שעות אחרי הביוץ."]
+    ], [{ s: "EMB", p: 20, q: "estimated at 7 million" }, { s: "EMB", p: 21, q: "700,000 to 2 million" }, { s: "EMB", p: 24, q: "arrests in metaphase approximately 3 hours before ovulation" }]);
+  },
+  /* the first week, timed from fertilization */
+  week1() {
+    return timeline("השבוע הראשון, מההפריה", [
+      ["הפריה", "באמפולה של החצוצרה, כ־12 עד 24 שעות אחרי הביוץ."],
+      ["כ־30 שעות", "שני תאים."],
+      ["כ־40 שעות", "ארבעה תאים."],
+      ["כ־3 ימים", "מורולה, 12 עד 16 תאים."],
+      ["כ־4 ימים", "מורולה מאוחרת מגיעה לחלל הרחם. הזונה פלוצידה נעלמת בסוף היום הרביעי."],
+      ["כ־4.5 ימים", "בלסטוציסט מוקדם."],
+      ["כ־6 ימים", "תחילת ההשרשה ברירית הרחם."]
+    ], [{ s: "EMB", p: 45, fig: "2.11" }, { s: "EMB", p: 42, fig: "2.8" }]);
+  },
+  /* endometrial phases on the cycle-day axis of the book's Fig. 2.12 (days of the cycle) */
+  cycle() {
+    const X0 = 344, X1 = 16, d = (X0 - X1) / 28, x = n => X0 - n * d;
+    const seg = (a, b, fill, label, y) => `<rect x="${x(b)}" y="40" width="${(b - a) * d}" height="26" fill="${fill}"/>` +
+      `<text x="${(x(a) + x(b)) / 2}" y="${y}" text-anchor="middle" font-size="12" font-weight="700" fill="currentColor">${label}</text>`;
+    return `<figure class="figbox"><figcaption class="figt">רירית הרחם לאורך המחזור (ימי המחזור)</figcaption>
+    <svg class="fig" viewBox="0 0 360 120" role="img" aria-label="ימים 0 עד 4: שלב הווסת. ימים 4 עד 14: השלב השגשוגי. ימים 14 עד 28: שלב ההפרשה. לפי ציר הימים באיור 2.12 בספר.">
+      ${seg(0, 4, "var(--acc)", "וסת", 30)}${seg(4, 14, "light-dark(#e7c6ef,#5a3a66)", "שגשוגי", 30)}${seg(14, 28, "var(--pri)", "הפרשה", 30)}
+      ${[0, 4, 14, 28].map(n => `<path d="M${x(n)} 66v6" stroke="currentColor"/><text x="${x(n)}" y="88" text-anchor="middle" font-size="12" fill="currentColor">${n}</text>`).join("")}
+      <text x="180" y="110" text-anchor="middle" font-size="12" fill="currentColor" opacity=".8">השכבה הבסיסית נשארת ובונה את הרירית מחדש</text>
+    </svg>
+    <p class="cap">על פי ${cite([{ s: "EMB", p: 46, fig: "2.12" }, { s: "EMB", p: 47, q: "functions as the regenerative layer" }])}</p></figure>`;
   }
 };
+/* a vertical timeline: steps of [when, what], with the citations it is drawn from */
+function timeline(title, steps, c) {
+  return `<figure class="figbox"><figcaption class="figt">${esc(title)}</figcaption><ol class="tl">${steps.map(([w, t]) =>
+    `<li><b>${esc(w)}</b><span>${esc(t)}</span></li>`).join("")}</ol><p class="cap">על פי ${cite(c)}</p></figure>`;
+}

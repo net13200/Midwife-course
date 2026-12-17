@@ -78,6 +78,12 @@ def cites_of(D):
     for u in D["UNITS"]:
         yield "unit %d" % u["n"], {"s": "SYL", "p": 3, "q": u["name"]}
         yield "unit %d topics" % u["n"], {"s": "SYL", "p": u["p"], "q": u.get("pq") or u["name"]}
+    # citations drawn by the diagrams in src/figures.js (read from the code: FIG holds functions)
+    for m in re.finditer(r'\{ s: "(\w+)", p: (\d+)(?:, (fig|tab|q): "([^"]*)")? \}', open(os.path.join(ROOT, "src", "figures.js"), encoding="utf8").read()):
+        c = {"s": m.group(1), "p": int(m.group(2))}
+        if m.group(3):
+            c[m.group(3)] = m.group(4)
+        yield "figure", c
     for g in D["GLOSSARY"]:
         if not g.get("c"):
             yield "glossary " + g.get("he", "?"), None

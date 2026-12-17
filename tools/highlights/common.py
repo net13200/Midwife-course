@@ -1,5 +1,6 @@
 """Shared text helpers for the highlight tools: Hebrew-aware normalisation and tokens."""
 import re
+import unicodedata
 
 HEB = re.compile(r"[\u0590-\u05FF]")
 NIQQUD = re.compile(r"[\u0591-\u05C7]")
@@ -15,7 +16,7 @@ def logical(text):
 
 
 def tokens(text):
-    text = NIQQUD.sub("", text.lower()).replace("״", '"').replace("׳", "'")
+    text = NIQQUD.sub("", unicodedata.normalize("NFKC", text).lower()).replace("״", '"').replace("׳", "'")
     out = []
     for w in re.findall(r"[a-z]{3,}|[\u05d0-\u05ea\"']{2,}|\d+(?:[.,]\d+)?", text):
         w = w.strip("\"'")

@@ -24,7 +24,7 @@ A phone-first, installable Hebrew (RTL) study app for the Israeli accredited pos
 - A citation is `{s: source id, p: printed page, fig?, tab?, q?}`, shown as `[EMB p. 123, Fig. 6.2]`. `p` is the page number printed in the book; the viewer opens the PDF page from the source's `pdf.map` in `src/sources.js` (the EMB copy has an offset that changes where blank pages are missing). REFS boxes store PDF pages.
 - `q` is a short anchor phrase from that page; `tools/highlights/match.py` boxes the lines that contain it. Hebrew is matched word by word (prefix letters tolerated). `fig`/`tab` find the caption line.
 - The REFS key is `source|page|fig|tab|anchor`. Changing a citation means regenerating `src/refs.js` (README).
-- Unit pages and the hours figure also draw citations; `build.cites_of()` lists them so the highlight tool covers them. Keep the two in step.
+- Unit pages and the hours figure also draw citations; `build.cites_of()` lists them so the highlight tool covers them. Keep the two in step. Diagram citations are read from `src/figures.js` by a regex, so write them literally as `{ s: "EMB", p: 8, fig: "1.4" }` (one optional `fig`, `tab` or `q`).
 
 ## Hard rules: sources
 - Only use approved sources: so far the syllabus (`SYL`), the embryology book (`EMB`), the embryology atlas (`ATL`), and the Ministry of Health / Nursing Administration circulars the syllabus lists. Anything else, including general knowledge, other books and websites: ask the user first.
