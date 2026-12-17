@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>מיילדות: לומדים מהמקור</title>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#0f5f5c">
+<meta name="description" content="עזר לימוד לקורס העל בסיסי במיילדות, בעברית, עם הפניה למקור לכל עובדה.">
+<link rel="icon" type="image/png" href="favicon-64.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="מיילדות">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700&family=Frank+Ruhl+Libre:wght@500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE  a calm, exact study companion for clinical learners
+   IDEA   a well-kept clinical notebook: cream pages, teal section bands, source tags on every line
+   COLOUR cream ground, ink, deep teal dominant, coral accent for what to act on
+   TYPE   Frank Ruhl Libre headings + Assistant text
+   LAYOUT teal band and tabs, then one card column up to 760px; sticky action bar on phones; RTL throughout */
+:root{color-scheme:light dark;--bg:light-dark(#f4efe6,#111816);--paper:light-dark(#fcfaf5,#19221f);--ink:light-dark(#1b2421,#e7eee9);--soft:light-dark(#5a655f,#a3b2aa);--line:light-dark(#ddd4c4,#2e3b36);--pri:light-dark(#0f5f5c,#5cc4bd);--pri2:light-dark(#0a4744,#0b3a37);--band:light-dark(#0f5f5c,#0e4a47);--acc:light-dark(#b9472f,#f08a72);--accbg:light-dark(#fbe6df,#3a221c);--ok:light-dark(#2d6a3a,#7fc48c);--bad:light-dark(#a3271f,#f07b70);--warn:light-dark(#8a5a00,#e6b450)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:18px/1.6 Assistant,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Frank Ruhl Libre",Georgia,serif;line-height:1.2;margin:0;font-weight:700}
+button,select,input{font:inherit;color:inherit}
+button{cursor:pointer}
+button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+bdi.en,.en{unicode-bidi:isolate}
+.wrap{max-width:820px;margin:0 auto;padding:0 max(14px,4vw)}
+header{background:linear-gradient(180deg,var(--band),var(--pri2));color:#eef7f4;padding:16px 0 12px;border-bottom:4px solid var(--acc)}
+header h1{font-size:clamp(24px,4.4vw,32px);color:#fff}
+header .sub{font-size:15px;color:#cfe6e1;margin:2px 0 0}
+.meter{display:flex;align-items:center;gap:10px;font-size:15px;color:#d9eeea;margin-top:8px}
+.bar{flex:1;height:8px;background:rgba(255,255,255,.2);border-radius:6px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--acc);border-radius:6px;transition:inline-size .3s}
+nav.tabs{display:flex;gap:2px;overflow-x:auto;padding-top:10px;scrollbar-width:none}
+nav.tabs a{flex:none;display:flex;align-items:center;min-height:46px;padding:8px clamp(10px,2.6vw,16px);border-radius:10px 10px 0 0;text-decoration:none;color:var(--soft);font-weight:700;font-size:17px}
+nav.tabs a.on{background:var(--paper);color:var(--pri);border:1px solid var(--line);border-bottom-color:var(--paper)}
+main{padding-bottom:40px}
+.sheet{background:var(--paper);border:1px solid var(--line);border-radius:12px 0 12px 12px;padding:clamp(14px,3vw,26px)}
+.btn{min-height:46px;padding:10px 18px;border-radius:10px;border:1px solid var(--line);background:var(--bg);font-weight:700;font-size:17px}
+.btn.pri{background:var(--pri);border-color:var(--pri);color:light-dark(#fff,#06201e)}
+.btn:disabled{opacity:.45;cursor:default}
+.btn.sm{min-height:44px;padding:6px 14px;font-size:16px}
+.soft{color:var(--soft)}
+.disc{display:flex;gap:10px;align-items:flex-start;padding:12px 14px;margin-bottom:14px;border-radius:12px;background:var(--accbg);border-inline-start:5px solid var(--acc);font-size:16px;line-height:1.45}
+.disc b{color:var(--acc)}
+.next{background:linear-gradient(135deg,var(--band),var(--pri2));color:#eef7f4;border-radius:14px;padding:22px;display:grid;gap:10px;position:relative;overflow:hidden}
+.next h2{font-size:clamp(26px,4.6vw,36px);color:#fff;max-width:85%}
+.next .lab{font-size:15px;color:#bfe0da;font-weight:700}
+.next .bar{max-width:420px}
+.next .btn{justify-self:start;background:var(--acc);border-color:var(--acc);color:#fff;font-size:18px;padding:12px 28px}
+.next svg{position:absolute;inset-inline-end:-20px;bottom:-20px;width:150px;height:150px;opacity:.15}
+.duo{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:10px;margin-top:12px}
+.tile{text-align:start;border:1px solid var(--line);background:var(--bg);border-radius:12px;padding:14px 16px;display:grid;gap:4px;min-height:84px}
+a.tile{color:inherit;text-decoration:none}
+.tile b{font-size:19px}
+.tile small{color:var(--soft);font-size:15px;line-height:1.4}
+.tile:hover:not(:disabled){border-color:var(--pri)}
+.tile:disabled{opacity:.55;cursor:default}
+.grp{font-family:"Frank Ruhl Libre",serif;font-size:21px;color:var(--pri);margin:22px 0 10px}
+.grp:first-child{margin-top:0}
+.mods{display:grid;gap:8px}
+.mod{display:grid;grid-template-columns:34px minmax(0,1fr) auto;gap:12px;align-items:center;text-align:start;border:1px solid var(--line);background:var(--bg);border-radius:10px;padding:10px 14px;min-height:60px;text-decoration:none;color:inherit}
+.mod:hover:not(:disabled){border-color:var(--pri)}
+.mod:disabled{cursor:default}
+.mod b{display:block;font-size:18px;line-height:1.3}
+.mod small{color:var(--soft);font-size:14px}
+.mod .bar{background:var(--line);height:5px;margin-top:6px}
+.tick{width:34px;height:34px;border-radius:50%;border:2px solid var(--line);display:grid;place-items:center;font-weight:700;color:var(--soft);font-size:14px}
+.tick.full{background:var(--ok);border-color:var(--ok);color:#fff}
+.chip{display:inline-block;font-size:13px;font-weight:700;color:var(--pri);border:1px solid currentColor;border-radius:999px;padding:1px 9px;white-space:nowrap}
+.chip.soon{color:var(--soft)}
+.flowtop{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.lnk{background:none;border:0;color:var(--pri);font-weight:700;padding:8px 0;min-height:44px}
+.dots{display:flex;gap:3px;margin:8px 0 16px}
+.dots i{flex:1;height:5px;border-radius:3px;background:var(--line)}
+.dots i.d{background:var(--acc)}
+.dots i.c{background:var(--pri)}
+.kind{font-size:15px;font-weight:700;color:var(--soft);margin-bottom:6px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.card{animation:rise .22s ease-out}
+.rule h2{font-size:clamp(23px,3.6vw,29px);margin-bottom:6px}
+.rule ul,.sec ul{margin:10px 0 0;padding-inline-start:22px}
+.rule li,.sec li{margin:8px 0}
+/* citations: a small source tag, inside a 44px tap target */
+button.cite{display:inline-flex;align-items:center;min-height:44px;min-width:44px;padding:0 2px;margin:0 2px;border:0;background:none;vertical-align:middle;font-size:13px;font-weight:700;color:var(--pri)}
+button.cite bdi{border:1px solid currentColor;border-radius:999px;padding:1px 8px;white-space:nowrap;line-height:1.5}
+button.cite:hover bdi{background:color-mix(in srgb,var(--pri) 12%,transparent)}
+button.cite.pending{color:var(--soft)}
+.cites{display:inline}
+.q{font-size:clamp(20px,3vw,24px);font-weight:700;line-height:1.35;margin:0 0 16px}
+.opts{display:grid;gap:10px}
+.opt{text-align:start;min-height:54px;padding:12px 16px;border:2px solid var(--line);border-radius:12px;background:var(--bg);font-size:18px;display:flex;gap:12px;align-items:center}
+.opt:hover:not(:disabled){border-color:var(--pri)}
+.opt .k{font-weight:700;color:var(--pri);flex:none;width:1.2em}
+.opt.good{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 14%,var(--bg))}
+.opt.wrong{border-color:var(--bad);background:color-mix(in srgb,var(--bad) 12%,var(--bg))}
+.opt:disabled{cursor:default}
+.fb{margin-top:14px;padding:14px 16px;border-radius:12px;border-inline-start:5px solid var(--ok);background:var(--bg)}
+.fb.x{border-inline-start-color:var(--bad)}
+.fb b{display:block;margin-bottom:4px}
+.act{position:sticky;bottom:0;display:flex;gap:10px;justify-content:space-between;padding:12px 0 calc(12px + env(safe-area-inset-bottom,0px));margin-top:18px;background:linear-gradient(transparent,var(--paper) 30%)}
+.act .btn{flex:1;max-width:220px}
+.act .btn.pri{margin-inline-start:auto}
+.done{text-align:center;padding:16px 0}
+.done .big{font-family:"Frank Ruhl Libre",serif;font-size:clamp(48px,9vw,72px);color:var(--pri);line-height:1}
+.sec{border-top:1px solid var(--line);padding:14px 0 4px}
+.sec h3{font-size:20px}
+.concept{display:grid;gap:12px}
+.cblock{padding:14px 16px;border-radius:12px;background:var(--bg);border:1px solid var(--line)}
+.cblock b{display:block;font-family:"Frank Ruhl Libre",serif;color:var(--pri);font-size:16px;margin-bottom:4px}
+.cblock p{margin:0;font-size:19px;line-height:1.5}
+.figbox{margin:12px 0 4px;padding:10px 12px;border-radius:12px;background:var(--bg);border:1px solid var(--line)}
+.figt{font-weight:700;font-size:15px;margin-bottom:8px}
+.cap{font-size:14px;color:var(--soft);margin:6px 0 0}
+.hbars{display:grid;gap:4px}
+.hrow{display:grid;grid-template-columns:22px minmax(0,1fr) minmax(0,38%) 30px;gap:8px;align-items:center;font-size:14px;line-height:1.25;min-height:28px}
+.hn{font-weight:700;color:var(--soft);text-align:center}
+.hname{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.htrack{block-size:12px}
+.htrack i{display:block;block-size:100%;background:var(--pri);border-radius:2px 4px 4px 2px}
+.hv{font-variant-numeric:tabular-nums;text-align:end}
+.scene{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 12px}
+.exq{font-size:clamp(18px,2.8vw,21px);font-weight:700;line-height:1.4;margin:0 0 14px}
+.warm{font-size:14px;color:var(--soft);margin-top:8px}
+.wk{margin:6px 0 0;padding-inline-start:22px}
+.wk li{margin:8px 0}
+.exbox{border:1px dashed var(--acc);border-radius:12px;padding:10px 14px;margin:10px 0;background:var(--bg)}
+.exbox summary{cursor:pointer;font-weight:700;color:var(--acc);min-height:44px;display:flex;align-items:center}
+.flip{border:1px solid var(--line);border-radius:12px;background:var(--bg);margin-bottom:8px}
+.flip summary{list-style:none;cursor:pointer;padding:12px 14px;min-height:44px;font-weight:700;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:start}
+.flip summary::-webkit-details-marker{display:none}
+.flip summary::after{content:"הצגה";font-size:13px;color:var(--pri);border:1px solid currentColor;border-radius:999px;padding:1px 9px}
+.flip[open] summary::after{content:"הסתרה"}
+.flip .ans{padding:0 14px 12px;border-top:1px dashed var(--line)}
+.flip .ans b{display:block;color:var(--ok);margin-top:8px}
+.flip .miss{color:var(--bad);font-size:13px;font-weight:700}
+.srch{width:100%;font-size:18px;min-height:48px;padding:10px 14px;border:2px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);margin-bottom:14px}
+.hit{padding:10px 0;border-bottom:1px solid var(--line)}
+.hit small{color:var(--soft)}
+mark{background:color-mix(in srgb,var(--acc) 30%,transparent);color:inherit;border-radius:3px}
+.note{color:var(--soft);font-size:14px;margin-top:16px}
+.gl{padding:10px 0;border-bottom:1px solid var(--line)}
+.gl b{font-size:19px}
+.gl .en{color:var(--soft);font-weight:600}
+.gl p{margin:4px 0 0}
+.topics{margin:8px 0 0;padding-inline-start:22px}
+.topics li{margin:2px 0}
+.unithead{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:4px 0 10px}
+.srcrow{display:grid;gap:4px;padding:14px;border:1px solid var(--line);border-radius:12px;background:var(--bg);margin-bottom:10px}
+.srcrow b{font-size:18px}
+.srcrow .rbb{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
+.srcrow input{position:absolute;opacity:0;width:1px;height:1px}
+.srcrow label.btn{display:inline-flex;align-items:center;cursor:pointer}
+.srcrow a,.pmsg a,.note a{display:inline-flex;align-items:center;min-height:44px;color:var(--pri);font-weight:700}
+.ok{color:var(--ok);font-weight:700}
+.err{color:var(--bad);font-weight:700}
+.instcard{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 14px;align-items:start;padding:16px;margin-bottom:14px;border-radius:14px;border:1px solid var(--line);background:var(--bg)}
+.instcard img{border-radius:11px}
+.instcard b{font-size:19px;color:var(--pri)}
+.instcard p{margin:6px 0 0;font-size:16px}
+.instcard .rbb{grid-column:1/-1;display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+/* viewer: the user's own PDFs, read only in this browser */
+.pdfv{position:fixed;inset:0;z-index:50;background:#0d1514;display:none;flex-direction:column;color:#eef7f4}
+.pdfv.open{display:flex}
+.pbar{display:flex;align-items:center;gap:6px;padding:10px 12px;padding-top:max(10px,env(safe-area-inset-top,0px));flex-wrap:wrap;background:#122523;border-bottom:3px solid var(--acc)}
+.pbar button{min-width:44px;min-height:44px;border-radius:10px;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.08);color:#fff;font-weight:700;font-size:18px}
+.pbar .pn{font-weight:700;min-width:90px;text-align:center}
+.pbar .sp{flex:1}
+.ptabs{display:none;gap:6px;padding:8px 12px;overflow-x:auto;background:#0f1d1b;border-bottom:1px solid rgba(255,255,255,.12)}
+.ptabs.on{display:flex}
+.ptabs button{flex:none;min-height:44px;padding:4px 12px;border-radius:999px;border:1px solid rgba(255,255,255,.3);background:none;color:#fff;font-weight:700;font-size:14px}
+.ptabs button.on{background:var(--acc);border-color:var(--acc)}
+.pscroll{flex:1;overflow:auto;-webkit-overflow-scrolling:touch;padding:12px;direction:ltr}
+.pwrap{position:relative;margin:0 auto}
+.pwrap canvas{display:block;background:#fff;box-shadow:0 2px 12px rgba(0,0,0,.5)}
+.pmsg{max-width:520px;margin:30px auto;padding:20px;border-radius:14px;background:var(--paper);color:var(--ink);direction:rtl}
+.pmsg h3{font-size:22px;margin-bottom:8px}
+.pmsg label.btn{display:inline-flex;align-items:center;margin-top:10px;cursor:pointer}
+.pmsg input{position:absolute;opacity:0;width:1px;height:1px}
+.hl{position:absolute;border-radius:4px;pointer-events:none}
+.hl.s{background:rgba(255,196,0,.16);border:2px solid rgba(214,150,0,.7)}
+.hl.f{background:rgba(214,40,30,.07);border:3px solid #d0281e;box-shadow:0 0 0 3px rgba(255,255,255,.6)}
+.hl.cur{animation:hlp 1.2s ease-in-out 2}
+@keyframes hlp{50%{box-shadow:0 0 0 8px rgba(208,40,30,.35)}}
+@keyframes rise{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.card,.hl.cur{animation:none}.bar i{transition:none}}
+</style>
+</head>
+<body>
+<header>
+<div class="wrap">
+<h1>מיילדות: לומדים מהמקור</h1>
+<p class="sub">הקורס העל בסיסי במיילדות, בעברית, עם הפניה למקור לכל עובדה</p>
+<div class="meter"><span id="mtxt"></span><div class="bar"><i id="mbar" style="inline-size:0"></i></div></div>
+</div>
+</header>
+<main class="wrap">
+<nav class="tabs" id="tabs" aria-label="ניווט"><a href="#home" data-t="home">בית</a><a href="#units" data-t="units">יחידות</a><a href="#review" data-t="review">חזרה</a><a href="#gloss" data-t="gloss">מילון</a><a href="#find" data-t="find">חיפוש</a></nav>
+<div class="sheet" id="view"></div>
+<p class="note">עזר לימוד בלבד, לא מקור מידע קליני. כל עובדה מפנה למקור שלה. ההתקדמות וקובצי ה־PDF נשמרים בדפדפן הזה בלבד, ואין באפליקציה מידע על מטופלות. <a href="#about">אודות</a></p>
+</main>
+<div class="pdfv" id="pdfv" role="dialog" aria-modal="true" aria-label="עמוד מהמקור"><div class="pbar"><button id="pvClose" aria-label="סגירה">✕</button><button id="pvPrev" aria-label="הקודם">›</button><span class="pn" id="pvNum"></span><button id="pvNext" aria-label="הבא">‹</button><span class="sp"></span><button id="pvOut" aria-label="הקטנה">−</button><button id="pvIn" aria-label="הגדלה">+</button></div><div class="ptabs" id="pvTabs"></div><div class="pscroll" id="pvBody"></div></div>
+<script>
+/*DATA*/
+</script>
+<script>
+"use strict";
+const $=s=>document.querySelector(s);
+const V=()=>$("#view");
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+/* ---------- citations ---------- */
+const citeKey=c=>[c.s,c.p,c.fig||"",c.tab||"",c.q||""].join("|");
+const citeLabel=c=>`${c.s} p. ${c.p}${c.fig?", Fig. "+c.fig:""}${c.tab?", Table "+c.tab:""}`;
+function cite(list){return (list||[]).map(c=>`<button type="button" class="cite${SOURCES[c.s]&&SOURCES[c.s].status==="ready"?"":" pending"}" data-ck="${esc(citeKey(c))}" aria-label="מקור: ${esc(citeLabel(c))}"><bdi dir="ltr">[${esc(citeLabel(c))}]</bdi></button>`).join("")}
+const ptHTML=p=>`<li>${esc(p.t)} <span class="cites">${cite(p.c)}</span></li>`;
+const CITES={};
+function walkCites(fn){
+ MODULES.forEach(m=>{(m.concept?m.concept.c:[]).forEach(fn);m.lesson.forEach(s=>s.pts.forEach(p=>p.c.forEach(fn)));m.quiz.forEach(q=>q.c.forEach(fn))});
+ Object.values(EX).forEach(e=>(e.c||[]).forEach(fn));GLOSSARY.forEach(g=>(g.c||[]).forEach(fn));
+}
+walkCites(c=>{CITES[citeKey(c)]=c});
+/* ---------- state ---------- */
+const KEY="mw-trainer-v1";
+let st={};
+try{st=JSON.parse(localStorage.getItem(KEY)||"{}")||{}}catch(e){st={}}
+st.ans=st.ans||{};st.pos=st.pos||{};
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
+const ALL=[];
+MODULES.forEach(m=>{m.lesson.forEach(s=>s.qs=[]);m.quiz.forEach((q,i)=>{q.id=m.id+"-"+i;q.mod=m;ALL.push(q);const s=m.lesson.find(x=>x.h===q.sec)||m.lesson[m.lesson.length-1];s.qs.push(q)})});
+const byId=Object.fromEntries(MODULES.map(m=>[m.id,m]));
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const mastered=q=>st.ans[q.id]===1;
+const modPct=m=>[m.quiz.filter(mastered).length,m.quiz.length];
+const LET="אבגד";
+function header(){const n=ALL.filter(mastered).length;$("#mtxt").textContent=`${n} מתוך ${ALL.length} שאלות נשלטו`;$("#mbar").style.inlineSize=(ALL.length?100*n/ALL.length:0)+"%"}
+function tabs(t){document.querySelectorAll("#tabs a").forEach(a=>a.classList.toggle("on",a.dataset.t===t))}
+const DISC=`<div class="disc" role="note"><span aria-hidden="true">ⓘ</span><span><b>עזר לימוד, לא מקור מידע קליני.</b> התוכן מסכם את המקורות המאושרים בלבד, וכל עובדה מפנה לעמוד שלה. בהחלטות קליניות פועלים לפי הנהלים והמקורות המעודכנים.</span></div>`;
+/* ---------- lesson pieces ---------- */
+const exFor=(m,s)=>EX[m.id+"|"+s.h]||null;
+const figFor=s=>s.fig&&FIG[s.fig]?FIG[s.fig]():"";
+const secBody=s=>figFor(s)+`<ul>${s.pts.map(ptHTML).join("")}</ul>`;
+const conceptHTML=m=>{const c=m.concept;if(!c)return"";return `<div class="concept"><div class="cblock"><b>מה זה</b><p>${esc(c.what)}</p></div><div class="cblock"><b>למה זה חשוב למיילדת</b><p>${esc(c.why)}</p></div><p class="cap">${cite(c.c)}</p></div>`};
+function secSteps(m,s){const e=exFor(m,s),out=[];if(e&&e.k==="guess")out.push({t:"ex",e,s,m});out.push({t:"rule",s,m});if(e&&e.k==="worked")out.push({t:"worked",e,s,m});s.qs.forEach(q=>out.push({t:"q",q,m}));return out}
+function steps(m){const out=m.concept?[{t:"concept"}]:[];m.lesson.forEach(s=>out.push(...secSteps(m,s)));out.push({t:"end"});return out}
+function exStatic(m,s){const e=exFor(m,s);if(!e)return"";return e.k==="guess"?`<details class="exbox"><summary>מה יקרה? דוגמה</summary><p>${esc(e.sit)}</p><p><b>${esc(e.o[e.a])}</b><br>${esc(e.why)} ${cite(e.c)}</p></details>`:`<details class="exbox"><summary>דוגמה פתורה</summary><p>${esc(e.sit)}</p><ol class="wk">${e.steps.map(x=>`<li>${esc(x)}</li>`).join("")}</ol><p class="cap">${cite(e.c)}</p></details>`}
+function nextUp(){
+ if(st.last&&byId[st.last]){const m=byId[st.last];const[n,t]=modPct(m);const p=st.pos[m.id]||0;if(n<t||p>0)return m}
+ return MODULES.find(m=>modPct(m)[0]<m.quiz.length)||null;
+}
+const MARK=`<svg viewBox="0 0 100 100" aria-hidden="true"><path fill="none" stroke="#fff" stroke-width="11" stroke-linecap="round" d="M22 62A30 30 0 1 1 50 82"/><circle cx="20" cy="60" r="12" fill="#fff"/><circle cx="53" cy="52" r="8" fill="#fff"/></svg>`;
+/* ---------- home ---------- */
+function home(){
+ tabs("home");
+ const m=nextUp();
+ const wrong=ALL.filter(q=>st.ans[q.id]===0).length;
+ let hero;
+ if(m){const S=steps(m),p=st.pos[m.id]||0,[n,t]=modPct(m);const started=p>0;
+  hero=`<div class="next card">${MARK}<span class="lab">${started?"להמשיך מאיפה שעצרת":"הבא בתור"}</span><h2>${esc(m.title)}</h2><span>${started?`שלב ${p+1} מתוך ${S.length}`:`${S.length-1} שלבים קצרים`} · ${n} מתוך ${t} שאלות נשלטו</span><div class="bar"><i style="inline-size:${100*(started?p/(S.length-1):n/t)}%"></i></div><button class="btn" data-flow="${m.id}">${started?"המשך":"התחלה"}</button></div>`;
+ }else hero=`<div class="next card">${MARK}<span class="lab">כל הפרקים נשלטו</span><h2>כל הכבוד</h2><span>אפשר לחזור על החומר במבחן מעורב.</span></div>`;
+ const soon=UNITS.flatMap(u=>(u.chapters||[]).filter(c=>c.soon).map(c=>({u,c})));
+ V().innerHTML=DISC+`<div id="instcard"></div>`+hero+
+ (soon.length?`<div class="duo">${soon.map(({u,c})=>`<a class="tile" href="#unit-${u.n}"><b>${esc(c.t)} <span class="chip soon">בהכנה</span></b><small>יחידה ${u.n}: ${esc(u.name)}. הפרק ייכתב מתוך הספר, עם הפניה לעמוד לכל עובדה.</small></a>`).join("")}</div>`:"")+
+ `<div class="duo"><button class="tile" id="mix"><b>מבחן מעורב</b><small>10 שאלות מכל הפרקים, קודם אלה שעוד לא נשלטו</small></button><button class="tile" id="rev" ${wrong?"":"disabled"}><b>חזרה על טעויות${wrong?` (${wrong})`:""}</b><small>${wrong?"השאלות שטעית בהן, שוב":"אין עדיין טעויות לחזרה"}</small></button><a class="tile" href="#flip"><b>כרטיסיות</b><small>שאלה מצד אחד, תשובה ומקור מצד שני</small></a><a class="tile" href="#sources"><b>המקורות שלי</b><small>הוספת קובצי ה־PDF, כדי שכל הפניה תיפתח בעמוד עם סימון</small></a></div>`;
+ drawInstall();
+ $("#mix").onclick=()=>{const f=ALL.filter(q=>!mastered(q));quizRun(shuffle(f.length>=10?f:ALL).slice(0,10),"מבחן מעורב")};
+ $("#rev").onclick=()=>quizRun(ALL.filter(q=>st.ans[q.id]===0),"חזרה על טעויות");
+}
+/* ---------- units ---------- */
+function modRow(m){const[n,t]=modPct(m);return `<button class="mod" data-flow="${m.id}"><span class="tick ${n===t?"full":""}">${n===t?"✓":n}</span><span><b>${esc(m.title)}</b><small>${n}/${t} נשלטו</small><div class="bar"><i style="inline-size:${100*n/t}%"></i></div></span><span class="chip">${steps(m).length-1} שלבים</span></button>`}
+function units(){
+ tabs("units");
+ const intro=MODULES.filter(m=>m.unit===0);
+ V().innerHTML=`<h2 class="grp">מבוא</h2><div class="mods">${intro.map(modRow).join("")}</div><h2 class="grp">12 יחידות הלימוד ${cite([{s:"SYL",p:3,q:"שם הקורס שעות יחידות לימוד"}])}</h2><div class="mods">`+
+ UNITS.map(u=>{const mods=MODULES.filter(m=>m.unit===u.n);const soon=(u.chapters||[]).filter(c=>c.soon);
+  const status=mods.length?`${mods.length} פרקים`:soon.length?"בהכנה":"בקרוב";
+  return `<a class="mod" href="#unit-${u.n}"><span class="tick">${u.n}</span><span><b>${esc(u.name)}</b><small>${u.hours} שעות · ${u.su} יחידות לימוד</small></span><span class="chip${mods.length?"":" soon"}">${status}</span></a>`}).join("")+`</div>`;
+}
+function unit(n){
+ const u=UNITS.find(x=>x.n===n);if(!u)return units();
+ tabs("units");
+ const mods=MODULES.filter(m=>m.unit===n);
+ const soon=(u.chapters||[]).filter(c=>c.soon);
+ V().innerHTML=`<div class="flowtop"><a class="lnk" href="#units">→ יחידות</a></div><h2 style="font-size:clamp(23px,3.6vw,29px)">יחידה ${u.n}: ${esc(u.name)}</h2><div class="unithead"><span class="chip">${u.hours} שעות</span><span class="chip">${u.su} יחידות לימוד</span>${cite([{s:"SYL",p:3,q:u.name}])}</div>`+
+ (u.topics?`<h3 class="grp" style="font-size:18px">תכני היחידה בסילבוס ${cite([{s:"SYL",p:u.p,q:u.pq||u.name}])}</h3><ul class="topics">${u.topics.map(t=>`<li>${esc(t)}</li>`).join("")}</ul>`:`<p class="soft">תכני היחידה מפורטים בסילבוס ${cite([{s:"SYL",p:u.p,q:u.pq||u.name}])}. היחידה תיכתב בהמשך, מקור אחרי מקור.</p>`)+
+ `<h3 class="grp" style="font-size:18px">פרקים</h3><div class="mods">${mods.map(modRow).join("")}${soon.map(c=>`<button class="mod" disabled><span class="tick">…</span><span><b>${esc(c.t)}</b><small>מקור: ${esc(SOURCES[c.src].titleEn)}</small></span><span class="chip soon">בהכנה</span></button>`).join("")}${!mods.length&&!soon.length?`<p class="soft">בקרוב.</p>`:""}</div>`;
+ window.scrollTo({top:0});
+}
+/* ---------- lesson flow ---------- */
+let F=null,R=null;
+function flow(id){
+ const m=byId[id];if(!m)return units();
+ tabs("units");R=null;
+ const S=steps(m);let i=st.pos[id]||0;if(i>=S.length-1)i=0;
+ F={m,S,i,right:0,total:0};st.last=id;save();drawFlow();
+}
+function drawFlow(){
+ const{S,i,m}=F;const s=S[i];
+ st.pos[m.id]=s.t==="end"?0:i;save();
+ const prog=`<div class="dots">${S.slice(0,-1).map((x,k)=>`<i class="${k<i?"d":k===i?"c":""}"></i>`).join("")}</div>`;
+ let body="",canNext=true;
+ if(s.t==="concept")body=`<div class="card rule"><div class="kind">הרעיון</div><h2>${esc(m.title)}</h2>${conceptHTML(m)}</div>`;
+ else if(s.t==="ex"){const e=s.e,done=s.pick!==undefined;if(!s.order)s.order=shuffle(e.o.map((_,k)=>k));
+  body=`<div class="card"><div class="kind">מה יקרה? · חימום</div><p class="exq">${esc(e.sit)}</p><div class="opts">${s.order.map((oi,k)=>`<button class="opt${done&&oi===e.a?" good":""}${done&&oi===s.pick&&s.pick!==e.a?" wrong":""}" data-x="${oi}" ${done?"disabled":""}><span class="k">${LET[k]}</span><span>${esc(e.o[oi])}</span></button>`).join("")}</div>${done?`<div class="fb${s.pick===e.a?"":" x"}"><b>${s.pick===e.a?"ניחוש טוב.":"לא בדיוק: "+esc(e.o[e.a])}</b>${esc(e.why)} ${cite(e.c)}</div>`:""}<p class="warm">חימום לפני הכלל: מנחשים, ואז רואים למה. זה לא נספר בציון.</p></div>`}
+ else if(s.t==="worked")body=`<div class="card rule"><div class="kind">דוגמה פתורה</div><p class="exq" style="font-weight:600">${esc(s.e.sit)}</p><ol class="wk">${s.e.steps.map(x=>`<li>${esc(x)}</li>`).join("")}</ol><p class="cap">${cite(s.e.c)}</p></div>`;
+ else if(s.t==="rule")body=`<div class="card rule"><div class="kind">שיעור</div><h2>${esc(s.s.h)}</h2>${secBody(s.s)}</div>`;
+ else if(s.t==="q"){if(!s.order)s.order=shuffle(s.q.o.map((_,k)=>k));body=`<div class="card"><div class="kind">בדיקה מהירה</div>${qHTML(s.q,s.order,s.ans)}</div>`;canNext=s.ans!==undefined}
+ else{const nx=MODULES[MODULES.indexOf(m)+1];const[n,t]=modPct(m);
+  body=`<div class="card done"><div class="big">${n}/${t}</div><p>סיימת את "${esc(m.title)}"${F.total?` · ${F.right} מתוך ${F.total} נכונות הפעם`:""}.</p><div class="act" style="justify-content:center;position:static;background:none;flex-wrap:wrap">${n<t?`<button class="btn" id="again">תרגול השאלות שנשארו</button>`:""}${nx?`<button class="btn pri" data-flow="${nx.id}" data-fresh="1">הבא: ${esc(nx.title)}</button>`:`<a class="btn pri" href="#units" style="text-decoration:none;display:inline-flex;align-items:center">ליחידות</a>`}</div></div>`}
+ V().innerHTML=`<div class="flowtop"><a class="lnk" href="#units">→ יחידות</a><button class="lnk" data-read="${m.id}">קריאת הפרק כולו</button></div><h2 style="font-size:clamp(20px,3.2vw,24px)">${esc(m.title)}</h2>${prog}${body}${s.t==="end"?"":`<div class="act"><button class="btn" id="fb" ${i===0?"disabled":""}>הקודם</button><button class="btn pri" id="fn" ${canNext?"":"disabled"}>${s.t==="q"?"הבא":s.t==="ex"?(s.pick===undefined?"דילוג לכלל":"לכלל"):"הבנתי"}</button></div>`}`;
+ const a=$("#again");if(a)a.onclick=()=>quizRun(m.quiz.filter(q=>!mastered(q)),m.title);
+ const fb=$("#fb"),fn=$("#fn");
+ if(fb)fb.onclick=()=>{if(F.i>0){F.i--;drawFlow()}};
+ if(fn)fn.onclick=()=>{F.i++;drawFlow();window.scrollTo({top:0})};
+}
+function qHTML(q,order,ans){
+ const done=ans!==undefined;
+ const opts=order.map((oi,k)=>`<button class="opt${done&&oi===q.a?" good":""}${done&&oi===ans&&ans!==q.a?" wrong":""}" data-o="${oi}" ${done?"disabled":""}><span class="k">${LET[k]}</span><span>${esc(q.o[oi])}</span></button>`).join("");
+ const fb=done?`<div class="fb${ans===q.a?"":" x"}"><b>${ans===q.a?"נכון.":"לא בדיוק. התשובה: "+esc(q.o[q.a])}</b>${esc(q.e)} ${cite(q.c)}</div>`:"";
+ return `<p class="q">${esc(q.q)}</p><div class="opts">${opts}</div>${fb}`;
+}
+function record(q,oi){st.ans[q.id]=oi===q.a?1:0;save();header()}
+function quizRun(list,label){if(!list.length)return;F=null;R={list:shuffle(list).map(q=>({q,order:shuffle(q.o.map((_,k)=>k))})),i:0,score:0,label};drawRun()}
+function drawRun(){
+ const z=R;
+ if(z.i>=z.list.length){const miss=z.list.filter(x=>x.ans!==x.q.a).map(x=>x.q);
+  V().innerHTML=`<div class="card done"><div class="big">${z.score}/${z.list.length}</div><p>${esc(z.label)}: הסתיים.</p><div class="act" style="justify-content:center;position:static;background:none">${miss.length?`<button class="btn" id="again">שוב את ${miss.length} הטעויות</button>`:""}<a class="btn pri" href="#home" style="text-decoration:none;display:inline-flex;align-items:center">לדף הבית</a></div></div>`;
+  const a=$("#again");if(a)a.onclick=()=>quizRun(miss,"שוב");return}
+ const x=z.list[z.i];
+ V().innerHTML=`<div class="flowtop"><a class="lnk" href="#home">→ עצירה</a><span class="soft">${esc(z.label)} · ${z.i+1} מתוך ${z.list.length}</span></div><div class="dots">${z.list.map((_,k)=>`<i class="${k<z.i?"d":k===z.i?"c":""}"></i>`).join("")}</div><div class="card"><div class="kind">${esc(x.q.mod.title)}</div>${qHTML(x.q,x.order,x.ans)}</div><div class="act"><button class="btn" data-flow="${x.q.mod.id}" data-fresh="1">ללמוד את הפרק</button><button class="btn pri" id="fn" ${x.ans===undefined?"disabled":""}>${z.i+1<z.list.length?"הבא":"לתוצאה"}</button></div>`;
+ $("#fn").onclick=()=>{z.i++;drawRun();window.scrollTo({top:0})};
+}
+function answer(oi){
+ if(R&&!F){const x=R.list[R.i];if(x.ans!==undefined)return;x.ans=oi;if(oi===x.q.a)R.score++;record(x.q,oi);drawRun();return}
+ if(F){const s=F.S[F.i];if(s.t!=="q"||s.ans!==undefined)return;s.ans=oi;F.total++;if(oi===s.q.a)F.right++;record(s.q,oi);drawFlow()}
+}
+function read(id){
+ const m=byId[id];if(!m)return units();
+ tabs("units");F=null;
+ V().innerHTML=`<div class="flowtop"><a class="lnk" href="#units">→ יחידות</a><button class="btn pri sm" data-flow="${m.id}" data-fresh="1">לשיעורים</button></div><h2 style="font-size:clamp(24px,3.6vw,30px);margin:6px 0 8px">${esc(m.title)}</h2>${conceptHTML(m)}`+m.lesson.map(s=>`<div class="sec"><h3>${esc(s.h)}</h3>${secBody(s)}${exStatic(m,s)}</div>`).join("");
+ window.scrollTo({top:0});
+}
+/* ---------- review: mixed quiz, mistakes, flip cards ---------- */
+function review(){
+ tabs("review");F=null;
+ const wrong=ALL.filter(q=>st.ans[q.id]===0).length,un=ALL.filter(q=>st.ans[q.id]===undefined).length;
+ V().innerHTML=`<h2 class="grp">חזרה</h2><div class="duo" style="margin-top:0"><button class="tile" id="mix"><b>מבחן מעורב</b><small>10 שאלות, קודם אלה שעוד לא נשלטו (${un} שלא נענו)</small></button><button class="tile" id="rev" ${wrong?"":"disabled"}><b>חזרה על טעויות${wrong?` (${wrong})`:""}</b><small>${wrong?"רק השאלות שטעית בהן":"אין עדיין טעויות"}</small></button><a class="tile" href="#flip"><b>כרטיסיות</b><small>${ALL.length} כרטיסים, קודם אלה שטעית בהם</small></a></div>
+ <h3 class="grp" style="font-size:18px">לפי פרק</h3><div class="mods">${MODULES.map(m=>{const[n,t]=modPct(m);return `<button class="mod" data-quiz="${m.id}"><span class="tick ${n===t?"full":""}">${n===t?"✓":n}</span><span><b>${esc(m.title)}</b><small>${t} שאלות · ${n} נשלטו</small></span><span class="chip">מבחן</span></button>`}).join("")}</div>`;
+ $("#mix").onclick=()=>{const f=ALL.filter(q=>!mastered(q));quizRun(shuffle(f.length>=10?f:ALL).slice(0,10),"מבחן מעורב")};
+ $("#rev").onclick=()=>quizRun(ALL.filter(q=>st.ans[q.id]===0),"חזרה על טעויות");
+}
+function flip(){
+ tabs("review");F=null;
+ const order=[0,undefined,1].flatMap(v=>ALL.filter(q=>st.ans[q.id]===v));
+ V().innerHTML=`<div class="flowtop"><a class="lnk" href="#review">→ חזרה</a></div><h2 class="grp" style="margin-top:4px">כרטיסיות</h2><p class="soft" style="margin:0 0 10px">קודם אלה שטעית בהן, אחר כך אלה שלא נענו.</p>`+order.map(q=>`<details class="flip"><summary><span>${st.ans[q.id]===0?`<span class="miss">טעות · </span>`:""}${esc(q.q)}</span></summary><div class="ans"><b>${esc(q.o[q.a])}</b>${esc(q.e)} ${cite(q.c)} <span class="soft" style="font-size:13px">${esc(q.mod.title)}</span></div></details>`).join("");
+ window.scrollTo({top:0});
+}
+/* ---------- glossary ---------- */
+function gloss(){
+ tabs("gloss");F=null;
+ const list=GLOSSARY.slice().sort((a,b)=>a.he.localeCompare(b.he,"he"));
+ V().innerHTML=`<h2 class="grp">מילון מונחים</h2><p class="soft" style="margin:0 0 10px">מונח עברי אחד לכל מושג בכל האפליקציה, עם המונח באנגלית ובהפניה למקור.</p>`+(list.length?`<input class="srch" id="gq" type="search" placeholder="חיפוש מונח בעברית או באנגלית" autocomplete="off"><div id="gl">${glHTML(list)}</div>`:`<p>המילון יתמלא עם פרק האמבריולוגיה: כל מונח עם הגדרה קצרה והפניה לעמוד בספר.</p>`);
+ const gq=$("#gq");if(gq)gq.oninput=()=>{const t=gq.value.trim().toLowerCase();$("#gl").innerHTML=glHTML(list.filter(g=>(g.he+" "+g.en+" "+g.d).toLowerCase().includes(t)))};
+}
+const glHTML=list=>list.map(g=>`<div class="gl" id="g-${esc(g.en)}"><b>${esc(g.he)}</b> <bdi class="en" dir="ltr">(${esc(g.en)})</bdi>${g.noHe?` <span class="chip soon">אין מונח עברי מקובל</span>`:""}<p>${esc(g.d)} ${cite(g.c)}</p></div>`).join("")||`<p class="soft">לא נמצא.</p>`;
+/* ---------- search ---------- */
+function find(){
+ tabs("find");F=null;
+ V().innerHTML=`<input class="srch" id="sq" type="search" placeholder="חיפוש בשיעורים ובמילון" autocomplete="off"><div id="hits"><p class="soft">אפשר לחפש בעברית או באנגלית.</p></div>`;
+ const inp=$("#sq");inp.focus();
+ inp.oninput=()=>{
+  const t=inp.value.trim().toLowerCase();
+  if(t.length<2){$("#hits").innerHTML=`<p class="soft">אפשר לחפש בעברית או באנגלית.</p>`;return}
+  const re=new RegExp(t.replace(/[.*+?^${}()|[\]\\]/g,"\\$&"),"gi");
+  const hl=s=>esc(s).replace(re,x=>`<mark>${x}</mark>`);
+  const hits=[];
+  MODULES.forEach(m=>m.lesson.forEach(s=>s.pts.forEach(p=>{if((s.h+" "+p.t).toLowerCase().includes(t))hits.push(`<div class="hit">${hl(p.t)} ${cite(p.c)}<br><small>${esc(m.title)} · ${esc(s.h)}</small></div>`)})));
+  GLOSSARY.forEach(g=>{if((g.he+" "+g.en+" "+g.d).toLowerCase().includes(t))hits.push(`<div class="hit"><b>${hl(g.he)}</b> <bdi dir="ltr">(${hl(g.en)})</bdi>: ${hl(g.d)} ${cite(g.c)}<br><small>מילון</small></div>`)});
+  $("#hits").innerHTML=hits.length?hits.slice(0,60).join(""):`<p class="soft">לא נמצא דבר עבור "${esc(t)}".</p>`;
+ };
+}
+/* ---------- about and sources ---------- */
+function about(){
+ tabs("");F=null;
+ V().innerHTML=`<h2 class="grp">אודות</h2>${DISC}<p>האפליקציה מלמדת את חומרי הקורס העל בסיסי במיילדות בעברית, לפי מבנה הסילבוס של מינהל הסיעוד. כל משפט מסכם את המקור במילים שלנו ומפנה לעמוד שלו. הקשה על הפניה פותחת את העמוד מתוך קובץ ה־PDF שלך, עם הקטע המסומן.</p>
+ <h3 class="grp" style="font-size:18px">המקורות</h3>${Object.entries(SOURCES).map(([id,s])=>`<div class="srcrow"><b><bdi dir="ltr">${id}</bdi> · ${esc(s.title)}</b><span class="soft"><bdi dir="ltr">${esc(s.titleEn)}</bdi></span>${s.authors?`<span>${esc(s.authors)}${s.edition?" · "+esc(s.edition):""}</span>`:""}<span class="soft">${s.status==="ready"?"בשימוש":"מאושר, טרם נוסף"} · ${esc(s.note)}</span></div>`).join("")}
+ <h3 class="grp" style="font-size:18px">פרטיות</h3><p>אין באפליקציה מידע על מטופלות, ואין להזין בה מידע כזה. ההתקדמות וקובצי ה־PDF נשמרים בדפדפן הזה בלבד ואינם נשלחים לשום מקום.</p>
+ <h3 class="grp" style="font-size:18px">זכויות</h3><p>הסיכומים נכתבו במילים שלנו. האפליקציה לא כוללת טקסט, איורים או סריקות מהספרים. איורים פתוחים לשימוש, אם יתווספו, יופיעו עם המקור, היוצר והרישיון.</p>`;
+}
+async function sources(){
+ tabs("");F=null;
+ const rows=await Promise.all(Object.entries(SOURCES).map(async([id,s])=>{const has=!!(await idbGet(id));return `<div class="srcrow"><b><bdi dir="ltr">${id}</bdi> · ${esc(s.title)}</b><span class="soft"><bdi dir="ltr">${esc(s.titleEn)}</bdi></span>${has?`<span class="ok">✓ הקובץ שמור בדפדפן הזה</span>`:`<span class="soft">לא נוסף קובץ</span>`}${s.url?`<span class="soft">להורדה: <a href="${esc(s.url)}" target="_blank" rel="noopener">האתר של המקור</a></span>`:""}<span class="err" id="er-${id}"></span><div class="rbb">${has?`<button class="btn sm pri" data-open="${id}">פתיחה</button><button class="btn sm" data-del="${id}">הסרה</button>`:`<label class="btn sm pri" for="f-${id}">הוספת PDF</label><input type="file" id="f-${id}" data-add="${id}" accept="application/pdf,.pdf">`}</div></div>`}));
+ V().innerHTML=`<div class="flowtop"><a class="lnk" href="#home">→ בית</a></div><h2 class="grp" style="margin-top:4px">המקורות שלי</h2><p>הוספת קובץ PDF של מקור מאפשרת לפתוח כל הפניה בעמוד הנכון, עם הקטע המסומן. הקובץ נשמר בדפדפן הזה בלבד, ואינו מועלה לשום מקום.</p>${rows.join("")}`;
+ V().querySelectorAll("[data-add]").forEach(inp=>inp.onchange=async e=>{const id=inp.dataset.add,f=e.target.files[0];if(!f)return;const buf=await f.arrayBuffer();
+  if(new TextDecoder().decode(new Uint8Array(buf.slice(0,5)))!=="%PDF-"){$("#er-"+id).textContent="הקובץ הזה אינו PDF.";return}
+  await idbPut(id,buf);delete PV.docs[id];sources()});
+ V().querySelectorAll("[data-del]").forEach(b=>b.onclick=async()=>{await idbDel(b.dataset.del);delete PV.docs[b.dataset.del];sources()});
+ V().querySelectorAll("[data-open]").forEach(b=>b.onclick=()=>openCite({s:b.dataset.open,p:1}));
+}
+/* ---------- routing ---------- */
+function route(){
+ const h=decodeURIComponent(location.hash.slice(1));R=null;if(pvEl.classList.contains("open"))pvClose();
+ if(h.startsWith("ch-"))return flow(h.slice(3));
+ if(h.startsWith("read-"))return read(h.slice(5));
+ if(h.startsWith("unit-"))return unit(+h.slice(5));
+ if(h==="units"){F=null;return units()}
+ if(h==="review")return review();
+ if(h==="flip")return flip();
+ if(h==="gloss")return gloss();
+ if(h==="find")return find();
+ if(h==="about")return about();
+ if(h==="sources")return sources();
+ F=null;home();
+}
+function go(h){if(location.hash==="#"+h)route();else location.hash=h}
+document.addEventListener("click",e=>{
+ const t=e.target.closest("button");if(!t||!V().contains(t))return;
+ if(t.dataset.o!==undefined)return answer(+t.dataset.o);
+ if(t.dataset.x!==undefined){if(F){const s=F.S[F.i];if(s.t==="ex"&&s.pick===undefined){s.pick=+t.dataset.x;drawFlow()}}return}
+ if(t.dataset.flow){const id=t.dataset.flow;if(t.dataset.fresh)st.pos[id]=0;save();R=null;if(location.hash==="#ch-"+id)flow(id);else location.hash="ch-"+id;return}
+ if(t.dataset.read)return go("read-"+t.dataset.read);
+ if(t.dataset.quiz){const m=byId[t.dataset.quiz];return quizRun(m.quiz,m.title)}
+});
+/* RTL: the next step is to the left */
+document.addEventListener("keydown",e=>{
+ if(pvEl.classList.contains("open")||e.target.tagName==="INPUT"||e.target.tagName==="SELECT")return;
+ const k="1234".indexOf(e.key);
+ if(k>=0){const b=V().querySelectorAll(".opt:not(:disabled)")[k];if(b){b.click();return}}
+ if(e.key==="ArrowLeft"||e.key==="Enter"){const n=$("#fn");if(n&&!n.disabled){e.preventDefault();n.click()}}
+ if(e.key==="ArrowRight"){const b=$("#fb");if(b&&!b.disabled)b.click()}
+});
+let tx=null,ty=0;
+V().addEventListener("touchstart",e=>{if(e.target.closest("input,select")){tx=null;return}tx=e.touches[0].clientX;ty=e.touches[0].clientY},{passive:true});
+V().addEventListener("touchend",e=>{if(tx===null||!F)return;const dx=e.changedTouches[0].clientX-tx,dy=e.changedTouches[0].clientY-ty;tx=null;if(Math.abs(dx)<70||Math.abs(dy)>60)return;if(dx>0){const n=$("#fn");if(n&&!n.disabled)n.click()}else{const b=$("#fb");if(b&&!b.disabled)b.click()}},{passive:true});
+
+/* ---------- source viewer: the user's own PDFs, read only in this browser ---------- */
+const PV={docs:{},src:null,page:1,zoom:1};
+const pvEl=$("#pdfv"),pvBody=$("#pvBody");
+const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
+function idb(){return new Promise((res,rej)=>{try{const r=indexedDB.open("mw-sources",1);r.onupgradeneeded=()=>r.result.createObjectStore("f");r.onsuccess=()=>res(r.result);r.onerror=()=>rej(r.error)}catch(e){rej(e)}})}
+async function idbGet(id){try{const db=await idb();return await new Promise(res=>{const t=db.transaction("f").objectStore("f").get(id);t.onsuccess=()=>res(t.result||null);t.onerror=()=>res(null)})}catch(e){return null}}
+async function idbPut(id,buf){try{const db=await idb();await new Promise(res=>{const t=db.transaction("f","readwrite");t.objectStore("f").put(buf,id);t.oncomplete=res;t.onerror=res})}catch(e){}}
+async function idbDel(id){try{const db=await idb();await new Promise(res=>{const t=db.transaction("f","readwrite");t.objectStore("f").delete(id);t.oncomplete=res;t.onerror=res})}catch(e){}}
+function loadScript(src){return new Promise((res,rej)=>{const sc=document.createElement("script");sc.src=src;sc.onload=res;sc.onerror=()=>rej(new Error("load"));document.head.appendChild(sc)})}
+async function pdfLib(){
+ if(window.pdfjsLib&&window.pdfjsWorker)return window.pdfjsLib;
+ const base="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/";
+ await loadScript(base+"pdf.min.js");await loadScript(base+"pdf.worker.min.js");
+ window.pdfjsLib.GlobalWorkerOptions.workerSrc=base+"pdf.worker.min.js";
+ return window.pdfjsLib;
+}
+function pvMsg(html){pvBody.innerHTML=`<div class="pmsg">${html}</div>`}
+function pvAsk(id,extra){
+ const s=SOURCES[id];
+ pvMsg(`<h3>פתיחת המקור</h3><p>ההפניה היא ל־<bdi dir="ltr">${id}</bdi>: ${esc(s.title)}.</p><p>לפתיחת העמוד צריך את קובץ ה־PDF שלך. הוא נשמר בדפדפן הזה בלבד ואינו מועלה לשום מקום.</p>${s.url?`<p>להורדה: <a href="${esc(s.url)}" target="_blank" rel="noopener">האתר של המקור</a></p>`:""}${extra||""}<label class="btn pri" for="pvFile">בחירת PDF</label><input type="file" id="pvFile" accept="application/pdf,.pdf">`);
+ $("#pvFile").onchange=async e=>{const f=e.target.files[0];if(!f)return;pvMsg("<p>קורא את הקובץ…</p>");const buf=await f.arrayBuffer();
+  if(new TextDecoder().decode(new Uint8Array(buf.slice(0,5)))!=="%PDF-")return pvAsk(id,"<p><b>הקובץ הזה אינו PDF.</b></p>");
+  await openDoc(id,buf,true)};
+}
+async function openDoc(id,buf,store){
+ try{
+  pvMsg("<p>טוען את מציג ה־PDF…</p>");
+  const lib=await pdfLib();
+  if(store)await idbPut(id,buf.slice(0));
+  PV.docs[id]=await lib.getDocument({data:new Uint8Array(buf.slice(0))}).promise;
+  const want=SOURCES[id].pdf.pages,n=PV.docs[id].numPages;
+  if(want&&n!==want){delete PV.docs[id];if(!store)await idbDel(id);return pvAsk(id,`<p><b>בקובץ הזה ${n} עמודים, ובמקור ${want}.</b> כנראה שזה קובץ אחר או מהדורה אחרת, ומספרי העמודים לא יתאימו.</p>`)}
+  renderPage();
+ }catch(e){delete PV.docs[id];pvAsk(id,`<p><b>לא ניתן לפתוח את הקובץ${String(e.message)==="load"?": מציג ה־PDF לא נטען. כדאי לבדוק את החיבור לרשת":""}.</b></p>`)}
+}
+async function renderPage(scrollTo){
+ const doc=PV.docs[PV.src];if(!doc)return;
+ const n=PV.page=clamp(PV.page,1,doc.numPages);
+ const Rf=PV.ref,items=PV.items||[];
+ $("#pvNum").innerHTML=`<bdi dir="ltr">${PV.src} p. ${n}</bdi>`;
+ drawTabs();
+ const page=await doc.getPage(n);
+ const w=Math.min(pvBody.clientWidth-24,900)*PV.zoom;
+ const vp0=page.getViewport({scale:1});const scale=w/vp0.width;const dpr=Math.min(window.devicePixelRatio||1,2.5);
+ const vp=page.getViewport({scale:scale*dpr});
+ const c=document.createElement("canvas");c.width=vp.width;c.height=vp.height;const cw=vp.width/dpr,ch=vp.height/dpr;c.style.width=cw+"px";c.style.height=ch+"px";
+ await page.render({canvasContext:c.getContext("2d"),viewport:vp}).promise;
+ if(PV.page!==n)return;
+ const wrap=document.createElement("div");wrap.className="pwrap";wrap.style.width=cw+"px";wrap.appendChild(c);
+ const box=(r,cls)=>{const d=document.createElement("div");d.className="hl "+cls;d.style.left=(r[1]*100)+"%";d.style.top=(r[2]*100)+"%";d.style.width=((r[3]-r[1])*100)+"%";d.style.height=((r[4]-r[2])*100)+"%";wrap.appendChild(d);return d};
+ let target=null;
+ if(Rf){Rf.s.filter(r=>r[0]===n).forEach(r=>box(r,"s"));Rf.f.filter(r=>r[0]===n).forEach(r=>{const d=box(r,"f");const it=items[PV.idx];if(it&&it===r){d.classList.add("cur");target=r}});
+  if(!target){const it=items[PV.idx];if(it&&it[0]===n)target=it}}
+ pvBody.innerHTML="";pvBody.appendChild(wrap);
+ if(target&&scrollTo!==false){pvBody.scrollTop=Math.max(0,target[2]*ch-70);pvBody.scrollLeft=Math.max(0,target[1]*cw-16)}else pvBody.scrollTop=0;
+}
+function drawTabs(){
+ const t=$("#pvTabs");const Rf=PV.ref;
+ if(!Rf){t.classList.remove("on");t.innerHTML="";return}
+ const pages=[...new Set(Rf.s.concat(Rf.f).map(r=>r[0]))].sort((a,b)=>a-b);
+ t.classList.add("on");
+ t.innerHTML=pages.map(p=>`<button class="${p===PV.page?"on":""}" data-pp="${p}"><bdi dir="ltr">p. ${p}${Rf.f.some(r=>r[0]===p)?" ●":""}</bdi></button>`).join("");
+}
+$("#pvTabs").onclick=e=>{const b=e.target.closest("button");if(!b)return;const p=+b.dataset.pp;const k=(PV.items||[]).findIndex(r=>r[0]===p);if(k>=0)PV.idx=k;PV.page=p;renderPage()};
+function step(d){const items=PV.items||[];if(items.length>1){PV.idx=(PV.idx+d+items.length)%items.length;PV.page=items[PV.idx][0]}else PV.page+=d;renderPage()}
+async function openCite(c){
+ const k=citeKey(c),Rf=REFS[k]&&(REFS[k].s.length||REFS[k].f.length)?REFS[k]:null;
+ PV.src=c.s;PV.ref=Rf;PV.items=Rf?(Rf.f.length?Rf.f:Rf.s):null;PV.idx=0;
+ PV.page=Rf?PV.items[0][0]:c.p;
+ pvEl.classList.add("open");document.body.style.overflow="hidden";$("#pvClose").focus();
+ $("#pvNum").innerHTML=`<bdi dir="ltr">${esc(c.s)} p. ${c.p}</bdi>`;drawTabs();
+ if(PV.docs[c.s])return renderPage();
+ pvMsg("<p>מחפש את הקובץ השמור…</p>");
+ const buf=await idbGet(c.s);
+ if(buf)return openDoc(c.s,buf,false);
+ pvAsk(c.s);
+}
+function pvClose(){pvEl.classList.remove("open");document.body.style.overflow=""}
+$("#pvClose").onclick=pvClose;
+$("#pvPrev").onclick=()=>step(-1);
+$("#pvNext").onclick=()=>step(1);
+$("#pvIn").onclick=()=>{PV.zoom=Math.min(3,PV.zoom*1.4);renderPage()};
+$("#pvOut").onclick=()=>{PV.zoom=Math.max(1,PV.zoom/1.4);renderPage()};
+pvBody.addEventListener("dblclick",()=>{PV.zoom=PV.zoom>1?1:1.8;renderPage()});
+document.addEventListener("keydown",e=>{if(!pvEl.classList.contains("open"))return;if(e.key==="Escape")pvClose();if(e.key==="ArrowLeft")step(1);if(e.key==="ArrowRight")step(-1)},true);
+document.addEventListener("click",e=>{const b=e.target.closest("button.cite");if(!b)return;e.preventDefault();e.stopPropagation();openCite(CITES[b.dataset.ck]||{s:b.dataset.ck.split("|")[0],p:+b.dataset.ck.split("|")[1]})},true);
+
+/* ---------- installable app ---------- */
+let deferredInstall=null;
+const standalone=()=>matchMedia("(display-mode: standalone)").matches||navigator.standalone===true;
+const isIOS=/iPhone|iPad|iPod/.test(navigator.userAgent)||(navigator.platform==="MacIntel"&&navigator.maxTouchPoints>1);
+function drawInstall(){
+ const el=$("#instcard");if(!el)return;
+ if(standalone()||st.noInstall||(!deferredInstall&&!isIOS)){el.innerHTML="";return}
+ el.innerHTML=`<div class="instcard"><img src="apple-touch-icon.png" alt="" width="48" height="48"><div><b>התקנה כאפליקציה</b><p>${deferredInstall?"הוספה למסך הבית: נפתחת כמו אפליקציה ועובדת גם בלי רשת.":"באייפון או באייפד: שיתוף, ואז <b>הוספה למסך הבית</b>. נפתחת כמו אפליקציה ועובדת גם בלי רשת."}</p><p class="soft">לאפליקציה המותקנת יש אחסון נפרד, ולכן צריך להוסיף בה שוב את קובצי ה־PDF.</p></div><div class="rbb">${deferredInstall?`<button class="btn sm pri" id="instGo">התקנה</button>`:""}<button class="btn sm" id="instNo">לא עכשיו</button></div></div>`;
+ const g=$("#instGo");if(g)g.onclick=async()=>{deferredInstall.prompt();try{await deferredInstall.userChoice}catch(e){}deferredInstall=null;drawInstall()};
+ $("#instNo").onclick=()=>{st.noInstall=1;save();drawInstall()};
+}
+window.addEventListener("beforeinstallprompt",e=>{e.preventDefault();deferredInstall=e;drawInstall()});
+window.addEventListener("appinstalled",()=>{deferredInstall=null;drawInstall()});
+if("serviceWorker" in navigator&&/^https?:/.test(location.protocol)){navigator.serviceWorker.register("sw.js").catch(()=>{})}
+window.addEventListener("hashchange",route);
+header();route();
+</script>
+</body>
+</html>
