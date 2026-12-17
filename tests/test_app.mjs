@@ -46,7 +46,7 @@ check(!/UNMAPPED/.test(cov), "coverage: every source heading maps to an app sect
   await ctx.setOffline(true);
   for (const u of [url, url.replace("index.html", "")]) {
     let ok = false;
-    try { await p.goto(u); ok = await p.evaluate("typeof MODULES!=='undefined'&&!!document.querySelector('.next')"); } catch (e) { ok = false; }
+    try { await p.goto(u); await p.waitForSelector(".next,.welcome", { timeout: 3000 }).catch(() => {}); ok = await p.evaluate("typeof MODULES!=='undefined'&&!!document.querySelector('.next,.welcome')"); } catch (e) { ok = false; }
     check(ok, "works offline: " + (u.endsWith("/") ? "start URL" : "index.html"));
   }
   check(await p.evaluate("fetch('icon-192.png').then(r=>r.ok).catch(()=>false)"), "works offline: icon from cache");
@@ -67,6 +67,19 @@ const unreffed = () => page.evaluate(`[...document.querySelectorAll('#view butto
 
 await page.goto(url);
 await page.waitForTimeout(300);
+// --- first open: asks for the books right away, and can be skipped
+check(await page.locator(".welcome").count() === 1, "first open shows the welcome screen");
+check(await page.locator(".welcome [data-add]").count() === await page.evaluate("Object.keys(SOURCES).length"), "welcome: one upload per source");
+await noSideways("welcome");
+{ const t = await smallTargets(); check(!t.length, "welcome: tap targets >= 44px " + JSON.stringify(t.slice(0, 4))); }
+await page.click("#wSkip");
+await page.waitForTimeout(200);
+check(await page.locator(".next").count() === 1 && await page.evaluate("JSON.parse(localStorage.getItem('mw-trainer-v1')).pdfAsked===1"), "welcome: skip goes home and is remembered");
+check(await page.locator(".srcnote").count() === 1, "home: reminds about missing books");
+await page.goto(url);
+await page.waitForTimeout(200);
+check(await page.locator(".welcome").count() === 0, "welcome: not shown again after skipping");
+check(await page.evaluate("[...document.querySelectorAll('*')].every(e=>{const c=getComputedStyle(e).backgroundColor.match(/\\d+/g);if(!c)return true;const[r,g,b]=c.map(Number);return !(g>r+25&&g>b)})"), "palette: no green backgrounds");
 check(await page.evaluate("document.documentElement.dir==='rtl'&&document.documentElement.lang==='he'"), "page is Hebrew and RTL");
 check(await page.evaluate("getComputedStyle(document.querySelector('#view')).direction==='rtl'"), "content runs right to left");
 check((await page.innerText(".disc")).includes("לא מקור מידע קליני"), "home says it is a study aid, not a clinical reference");
