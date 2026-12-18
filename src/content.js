@@ -2213,6 +2213,63 @@ const MODULES = [
     ]
   },
   {
+    id: "ear", unit: 1, src: "EMB", draft: 1, title: "האוזן", pages: "EMB 403–414",
+    concept: {
+      what: "האוזן היא יחידה אחת של שמיעה ושיווי משקל, אבל היא נוצרת משלושה חלקים שונים: האוזן הפנימית מפלקודה באקטודרם, האוזן התיכונה מכיס הלוע הראשון, והאוזן החיצונית מהסדק ומקשתות הלוע הראשונה והשנייה.",
+      why: "מומי אפרכסת שכיחים ונראים בבדיקת היילוד. הספר מדגיש שהם רמז לבדוק את התינוק היטב למומים נוספים. אדמת בשבועות 7 עד 8 עלולה לפגוע באיבר השמיעה.",
+      c: [{ s: "EMB", p: 403, q: "In the adult, the ear forms one anatomical unit" }, { s: "EMB", p: 411, q: "Thus, they serve as clues to" }]
+    },
+    lesson: [
+      { h: "האוזן הפנימית: מפלקודה למבוך", fig: "earparts", covers: ["Ear", "Internal Ear", "SACCULE, COCHLEA, AND ORGAN OF CORTI", "UTRICLE AND SEMICIRCULAR CANALS"], pts: [
+        { t: "בעובר בן 22 יום בערך מופיע עיבוי של האקטודרם בכל צד של המוח האחורי (rhombencephalon): פלקודת האוזן (otic placode). היא שוקעת במהירות ויוצרת את שלפוחית האוזן (otic vesicle, otocyst).", c: [{ s: "EMB", p: 403, q: "thickenings, the otic placodes, invaginate rapidly" }, { s: "EMB", p: 404, fig: "16.1" }] },
+        { t: "השלפוחית מתחלקת לחלק בטני, שיוצר את השקיק (saccule) ואת צינור השבלול (cochlear duct), ולחלק גבי, שיוצר את האוטריקולוס (utricle), התעלות החצי־מעגליות (semicircular canals) וצינור האנדולימפה. יחד הם המבוך הקרומי (membranous labyrinth).", c: [{ s: "EMB", p: 403, q: "saccule and cochlear duct and (b) a dorsal component that forms" }, { s: "EMB", p: 406, fig: "16.3" }] },
+        { t: "בשבוע השישי להתפתחות צינור השבלול יוצא מהשקיק וחודר בספירלה למזנכים. בסוף השבוע השמיני הוא משלים 2.5 סיבובים.", c: [{ s: "EMB", p: 404, q: "fashion until at the end of the eighth week it has completed 2.5 turns" }] },
+        { t: "המזנכים סביב הצינור הופכים לסחוס. בשבוע העשירי נוצרים בסחוס חללים: שני חללי הפרילימפה (scala vestibuli ו־scala tympani). צינור השבלול נפרד מהם בקרום הווסטיבולרי ובקרום הבזילרי.", c: [{ s: "EMB", p: 404, q: "In the 10th week, this cartilaginous shell undergoes" }, { s: "EMB", p: 407, fig: "16.4" }] },
+        { t: "תאי האפיתל של הצינור יוצרים שני רכסים. מהרכס החיצוני נוצרים שורה אחת של תאי שערה פנימיים ושלוש עד ארבע שורות של תאי שערה חיצוניים: תאי החישה של השמיעה. הם מכוסים בקרום הטקטוריאלי, ויחד הם איבר קורטי (organ of Corti). הדחפים עוברים לגנגליון הספירלי ולעצב הגולגולת השמיני.", c: [{ s: "EMB", p: 404, q: "of inner and three or four rows of outer hair cells" }, { s: "EMB", p: 404, q: "constitute the organ of Corti" }] },
+        { t: "בשבוע השישי התעלות החצי־מעגליות מופיעות כבליטות שטוחות של האוטריקולוס. מרכזי הדפנות נצמדים ונעלמים, ונוצרות שלוש תעלות. קצה אחד של כל תעלה מתרחב לאמפולה; שני קצוות לא מורחבים מתאחים, ולכן רק חמש רגליות נכנסות לאוטריקולוס.", c: [{ s: "EMB", p: 405, q: "semicircular canals appear as" }, { s: "EMB", p: 405, q: "utricle, three with an ampulla and two without" }, { s: "EMB", p: 408, fig: "16.6" }] },
+        { t: "באמפולות נוצרת הציצה (crista ampullaris), ובדפנות האוטריקולוס והשקיק כתמי החישה (maculae acusticae). שניהם חשים שינוי בתנוחת הגוף, והדחפים עוברים בסיבי שיווי המשקל של עצב הגולגולת השמיני.", c: [{ s: "EMB", p: 405, q: "Cells in the ampullae form a crest, the crista ampullaris" }, { s: "EMB", p: 406, q: "in sensory cells of the cristae and maculae as a result of a change in position" }] },
+        { t: "קבוצת תאים מדופן השלפוחית, יחד עם תאים מציצת העצבים, יוצרת את הגנגליון הסטטו־אקוסטי (statoacoustic ganglion). הוא מתפצל לחלק שבלולי (לאיבר קורטי) ולחלק וסטיבולרי (לשקיק, לאוטריקולוס ולתעלות).", c: [{ s: "EMB", p: 406, q: "from its wall and forms the statoacoustic ganglion" }, { s: "EMB", p: 407, q: "splits into cochlear and vestibular portions" }] }
+      ] },
+      { h: "האוזן התיכונה", covers: ["Middle Ear", "TYMPANIC CAVITY AND AUDITORY TUBE", "OSSICLES"], pts: [
+        { t: "חלל התוף (tympanic cavity) נוצר מהאנדודרם של כיס הלוע הראשון. הכיס מתרחב החוצה ונוגע ברצפת סדק הלוע הראשון. החלק הרחוק מתרחב לחלל התוף, והחלק הקרוב נשאר צר והופך לחצוצרת השמע (auditory tube, eustachian tube), שמחברת את חלל התוף ללוע האף.", c: [{ s: "EMB", p: 407, q: "The tympanic cavity, which originates in the endoderm, is derived from the" }, { s: "EMB", p: 407, q: "the auditory tube (eustachian tube" }, { s: "EMB", p: 410, fig: "16.7" }] },
+        { t: "הפטיש (malleus) והסדן (incus) נוצרים מהסחוס של קשת הלוע הראשונה, והארכובה (stapes) מהשנייה. העצמות מופיעות במחצית הראשונה של התקופה העוברית אבל נשארות במזנכים עד החודש השמיני; אז הרקמה מסביב מתמוססת וחלל התוף גדל לפחות פי שניים.", c: [{ s: "EMB", p: 409, q: "The malleus and incus are derived from cartilage of the" }, { s: "EMB", p: 409, q: "mesenchyme until the eighth month" }, { s: "EMB", p: 411, fig: "16.9" }] },
+        { t: "לכן שריר הפטיש (tensor tympani) מעוצבב בענף הלסת התחתונה של העצב התלת־ראשי, ושריר הארכובה (stapedius) בעצב הפנים, העצב של הקשת השנייה.", c: [{ s: "EMB", p: 409, q: "tensor tympani, is innervated by the mandibular branch of the trigeminal" }] },
+        { t: "בסוף ההיריון חלל התוף מתרחב לאחור ויוצר את המערה (tympanic antrum). אחרי הלידה האפיתל חודר לעצם הזיז הפטמי (mastoid) ונוצרים תאי אוויר. התפשטות דלקת של האוזן התיכונה למערה ולתאי הזיז הפטמי היא סיבוך שכיח.", c: [{ s: "EMB", p: 409, q: "During late fetal life, the tympanic cavity expands dorsally" }, { s: "EMB", p: 409, q: "common complication of middle ear infections" }] }
+      ] },
+      { h: "האוזן החיצונית", covers: ["External Ear", "EXTERNAL AUDITORY MEATUS", "EARDRUM OR TYMPANIC MEMBRANE", "AURICLE"], pts: [
+        { t: "תעלת השמע החיצונית (external auditory meatus) נוצרת מהחלק הגבי של סדק הלוע הראשון. בתחילת החודש השלישי תאי האפיתל בקרקעיתה יוצרים פקק מוצק (meatal plug). בחודש השביעי הפקק מתמוסס. לפעמים הפקק נשאר עד הלידה, והתוצאה חירשות מולדת.", c: [{ s: "EMB", p: 409, q: "The external auditory meatus develops from the dorsal portion of the" }, { s: "EMB", p: 409, q: "In the seventh month, this plug dissolves" }, { s: "EMB", p: 409, q: "Occasionally the meatal plug persists until birth" }] },
+        { t: "עור התוף (eardrum) בנוי משלוש שכבות: אפיתל אקטודרמי בקרקעית התעלה, אפיתל אנדודרמי של חלל התוף, ושכבת ביניים של רקמת חיבור. רובו מחובר בחוזקה לידית הפטיש.", c: [{ s: "EMB", p: 409, q: "The eardrum is made up of (a) ectodermal epithelial lining" }] },
+        { t: "האפרכסת (auricle) נוצרת משש בליטות מזנכים, שלוש בכל צד של הסדק הראשון, בקצוות הגביים של הקשתות הראשונה והשנייה (auricular hillocks). האיחוי שלהן מורכב, ולכן מומי אפרכסת שכיחים.", c: [{ s: "EMB", p: 410, q: "The auricle develops from six mesenchymal proliferations" }, { s: "EMB", p: 411, q: "As fusion of the auricular hillocks is complicated" }, { s: "EMB", p: 412, fig: "16.10" }] },
+        { t: "בהתחלה האוזניים נמצאות בחלק התחתון של הצוואר. עם התפתחות הלסת התחתונה הן עולות לצד הראש, לגובה העיניים.", c: [{ s: "EMB", p: 411, q: "they ascend to the side of the head at the level of the eyes" }] }
+      ] },
+      { h: "חירשות מולדת ומומי האפרכסת", covers: ["Deafness and External Ear Abnormalities"], pts: [
+        { t: "חירשות מולדת יכולה לנבוע מהתפתחות לא תקינה של המבוך הקרומי והגרמי, או ממומים בעצמות השמע ובעור התוף. במקרים הקיצוניים חסרים חלל התוף והתעלה החיצונית.", c: [{ s: "EMB", p: 411, q: "may be caused by abnormal development of the membranous and bony labyrinths" }] },
+        { t: "רוב החירשות המולדת גנטית, אבל גם גורמי סביבה פוגעים. נגיף האדמת בשבוע השביעי או השמיני עלול לפגוע קשה באיבר קורטי. לפי הספר הוצע שגם פוליו, מחלה המוליטית של העובר (erythroblastosis fetalis), סוכרת, תת־פעילות של בלוטת התריס וטוקסופלסמה יכולים לגרום לחירשות מולדת.", c: [{ s: "EMB", p: 411, q: "Rubella virus, affecting the embryo in the seventh or eighth" }, { s: "EMB", p: 411, q: "poliomyelitis, erythroblastosis fetalis, diabetes" }] },
+        { t: "מומי אוזן חיצונית שכיחים, קלים או קשים. הם חשובים בגלל הנזק הנפשי והרגשי שהם עלולים לגרום, ובעיקר כי הם קשורים לעיתים קרובות למומים אחרים: רמז לבדוק את התינוק היטב. לכל התסמונות הכרומוזומליות השכיחות ולרוב הנדירות יש מומי אוזן.", c: [{ s: "EMB", p: 411, q: "External ear defects are common" }, { s: "EMB", p: 411, q: "chromosomal syndromes and most of the less common ones have ear" }] },
+        { t: "תוספות עור לפני האוזן (preauricular appendages) וגומות לפני האוזן (preauricular pits): גומות עשויות להעיד על התפתחות לא תקינה של הבליטות, ותוספות על בליטות נוספות. כמו מומי אוזן חיצונית אחרים, שתיהן קשורות למומים נוספים.", c: [{ s: "EMB", p: 413, q: "Preauricular appendages and pits" }, { s: "EMB", p: 413, fig: "16.11" }] }
+      ] },
+      { h: "סיכום פרק 16 ושאלה לתרגול", covers: ["Summary", "Problem to Solve"], pts: [
+        { t: "האוזן הפנימית מגיעה משלפוחית האוזן, שמתנתקת מהאקטודרם בשבוע הרביעי. פרט לצינור השבלול (איבר קורטי), כל מבני המבוך הקרומי קשורים לשיווי משקל.", c: [{ s: "EMB", p: 413, q: "in the fourth week of development detaches from surface ectoderm" }, { s: "EMB", p: 413, q: "Except for the cochlear duct, which forms the organ of Corti" }] },
+        { t: "האוזן התיכונה (חלל התוף וחצוצרת השמע) מכיס הלוע הראשון, עם אפיתל אנדודרמי. עצמות השמע מהקשתות הראשונה (פטיש וסדן) והשנייה (ארכובה). התעלה החיצונית מסדק הלוע הראשון, והאפרכסת משש בליטות.", c: [{ s: "EMB", p: 413, q: "The middle ear, consisting of the tympanic cavity and auditory tube" }, { s: "EMB", p: 414, q: "The auricle develops from six mesenchymal hillocks" }] },
+        { t: "שאלה לתרגול מהספר: ליילוד אוזניים קטנות בשני הצדדים (microtia). האם לחשוש ממומים נוספים, ואיזו אוכלוסיית תאים אולי מעורבת? התשובה אינה בעותק הספר; רמזים: עמוד 411, ופרק 15 על ציצת העצבים.", c: [{ s: "EMB", p: 414, q: "A newborn has bilateral microtia" }] }
+      ] }
+    ],
+    quiz: [
+      { sec: "האוזן הפנימית: מפלקודה למבוך", q: "ממה נוצרת האוזן הפנימית?", o: ["מפלקודת האוזן באקטודרם, ליד המוח האחורי", "מכיס הלוע הראשון", "מסדק הלוע הראשון", "מקשת הלוע השנייה"], a: 0,
+        e: "פלקודת האוזן שוקעת ויוצרת את שלפוחית האוזן, ממנה המבוך הקרומי.", c: [{ s: "EMB", p: 403, q: "thickenings, the otic placodes, invaginate rapidly" }] },
+      { sec: "האוזן הפנימית: מפלקודה למבוך", q: "כמה סיבובים משלים צינור השבלול עד סוף השבוע השמיני?", o: ["2.5", "1", "4", "6"], a: 0,
+        e: "צינור השבלול חודר בספירלה ומשלים 2.5 סיבובים.", c: [{ s: "EMB", p: 404, q: "fashion until at the end of the eighth week it has completed 2.5 turns" }] },
+      { sec: "האוזן התיכונה", q: "מאיזו קשת לוע נוצרת הארכובה (stapes)?", o: ["השנייה", "הראשונה", "השלישית", "הרביעית"], a: 0,
+        e: "פטיש וסדן מהקשת הראשונה; ארכובה מהשנייה. לכן שריר הארכובה מעוצבב בעצב הפנים.", c: [{ s: "EMB", p: 409, q: "The malleus and incus are derived from cartilage of the" }] },
+      { sec: "האוזן התיכונה", q: "מה מקור חצוצרת השמע?", o: ["החלק הקרוב של כיס הלוע הראשון", "סדק הלוע הראשון", "קשת הלוע השנייה", "שלפוחית האוזן"], a: 0,
+        e: "החלק הרחוק של הכיס הופך לחלל התוף, והקרוב נשאר צר כחצוצרה.", c: [{ s: "EMB", p: 407, q: "the auditory tube (eustachian tube" }] },
+      { sec: "האוזן החיצונית", q: "מה עלול לקרות אם פקק התעלה החיצונית נשאר עד הלידה?", o: ["חירשות מולדת", "מום באפרכסת", "דלקת אוזן", "אין השפעה"], a: 0,
+        e: "בדרך כלל הפקק מתמוסס בחודש השביעי.", c: [{ s: "EMB", p: 409, q: "Occasionally the meatal plug persists until birth" }] },
+      { sec: "חירשות מולדת ומומי האפרכסת", q: "למה מום באפרכסת מחייב בדיקה זהירה של היילוד?", o: ["מומי אוזן חיצונית קשורים לעיתים קרובות למומים אחרים", "הם תמיד גורמים לחירשות", "הם מעידים על זיהום", "הם נעלמים מעצמם"], a: 0,
+        e: "לפי הספר הם רמז לבדוק את התינוק היטב, ויש להם קשר לתסמונות כרומוזומליות.", c: [{ s: "EMB", p: 411, q: "Thus, they serve as clues to" }] }
+    ]
+  },
+  {
     id: "eye", unit: 1, src: "EMB", draft: 1, title: "העין", pages: "EMB 415–426",
     concept: {
       what: "העין נוצרת משלושה מקורות: בליטה של המוח הקדמי (גביע העין, שיוצר את הרשתית), האקטודרם של פני השטח (העדשה ושכבת הקרנית החיצונית) והמזנכים שמסביב (הדמית, הלובן ורוב הקרנית).",
@@ -2532,6 +2589,8 @@ const MODULES = [
    guess  – shown before the rule as an unscored warm-up: { k: "guess", sit, o, a, why, c }
    worked – shown after the rule: { k: "worked", sit, steps, c } */
 const EX = {
+  "ear|חירשות מולדת ומומי האפרכסת": {"k": "guess", "sit": "בבדיקת יילוד רואים תוספת עור קטנה לפני האוזן. מה הצעד ההגיוני לפי הפרק?", "o": ["לבדוק את התינוק היטב למומים נוספים", "להתעלם, זה תמיד קוסמטי", "לחשוד בזיהום"], "a": 0, "why": "מומי אוזן חיצונית, כולל תוספות וגומות לפני האוזן, קשורים לעיתים קרובות למומים אחרים.", "c": [{"s": "EMB", "p": 411, "q": "Thus, they serve as clues to"}, {"s": "EMB", "p": 413, "q": "Preauricular appendages and pits"}]},
+  "ear|האוזן התיכונה": {"k": "worked", "sit": "למה שני שרירים זעירים באוזן התיכונה מעוצבבים בשני עצבים שונים?", "steps": ["הפטיש נוצר מהקשת הראשונה, ועצב הקשת הראשונה הוא העצב התלת־ראשי.", "לכן שריר הפטיש מעוצבב בענף הלסת התחתונה של העצב התלת־ראשי.", "הארכובה נוצרת מהקשת השנייה, ועצב הקשת השנייה הוא עצב הפנים: הוא מעצבב את שריר הארכובה."], "c": [{"s": "EMB", "p": 409, "q": "tensor tympani, is innervated by the mandibular branch of the trigeminal"}]},
   "eye|מומי עין": {"k": "guess", "sit": "בבדיקת יילוד רואים סדקים בחלק התחתון של שתי הקשתיות. מה הבסיס העוברי?", "o": ["סדק הדמית לא נסגר בשבוע השביעי (קולובומה)", "זיהום באדמת", "היעדר עדשה"], "a": 0, "why": "סדק הדמית נמצא בדופן התחתונה של גביע העין. כשהוא לא נסגר נשאר סדק, לרוב בקשתית בלבד.", "c": [{"s": "EMB", "p": 424, "q": "Coloboma may occur if the choroid"}]},
   "eye|גביע העין ושלפוחית העדשה": {"k": "worked", "sit": "איך שני מקורות שונים יוצרים יחד עין אחת?", "steps": ["יום 22: חריצים בצדי המוח הקדמי הופכים לשלפוחיות העין.", "השלפוחית נוגעת באקטודרם ומשרה בו את פלקודת העדשה.", "השלפוחית שוקעת לגביע בעל שתי שכבות (הרשתית), והפלקודה שוקעת לשלפוחית העדשה.", "שבוע 7: סדק הדמית נסגר, ופי הגביע הופך לאישון."], "c": [{"s": "EMB", "p": 415, "q": "The developing eye appears in the 22-day"}, {"s": "EMB", "p": 415, "q": "Invagination is not restricted to the central portion of the cup"}]},
   "skin|בלוטות החלב ומומיהן": {"k": "guess", "sit": "לאישה בהיריון יש פטמה קטנה נוספת בבית השחי ועוד אחת בבטן. מה ההסבר העוברי?", "o": ["שרידים של קו החלב, שעובר מבסיס היד עד אזור הרגל", "גידול עור", "תאים שנדדו מהשד"], "a": 0, "why": "פטמות נוספות הן שרידים של קו החלב, ולכן הן מופיעות לאורך הקו: בדרך כלל בבית השחי, אבל גם בבטן.", "c": [{"s": "EMB", "p": 431, "q": "the mammary line or mammary ridge"}, {"s": "EMB", "p": 432, "q": "Accessory nipples may develop anywhere along the original mammary line"}]},
