@@ -1615,6 +1615,207 @@ const MODULES = [
       { sec: "תסמונת מצוקה נשימתית ומומי ריאה", q: "מה גורם ל־RDS בפג?", o: ["חוסר סורפקטנט, ולכן הנאדיות קורסות בנשיפה", "עודף סורפקטנט", "פיסטולה בין הקנה לוושט", "חוסר בתאי נאדיות מסוג I בלבד"], a: 0,
         e: "בלי מספיק סורפקטנט מתח הפנים גבוה והנאדיות קורסות.", c: [{ s: "EMB", p: 283, q: "respiratory distress syndrome (RDS) develops" }] }
     ]
+  },
+  {
+    id: "kidney", unit: 1, src: "EMB", draft: 1, title: "מערכת השתן: כליות, שלפוחית ושופכה", pages: "EMB 321–337",
+    concept: {
+      what: "שלוש מערכות כליה נוצרות זו אחר זו מהראש לזנב. רק השלישית, המטנפרוס, נשארת ככליה הקבועה. השלפוחית והשופכה נוצרות מהסינוס האורוגניטלי.",
+      why: "הכליות של העובר מייצרות שתן שהופך למי שפיר. לכן מומי כליה מתגלים כמיעוט מי שפיר, ומיילדת צריכה להבין את הקשר.",
+      c: [{ s: "EMB", p: 321, q: "Three slightly overlapping kidney systems" }, { s: "EMB", p: 333, q: "Urine is passed into the amniotic cavity" }]
+    },
+    lesson: [
+      { h: "שלוש מערכות הכליה", fig: "kidneys3", covers: ["Urogenital System", "Urinary System", "KIDNEY SYSTEMS", "Pronephros", "Mesonephros"], pts: [
+        { t: "מערכת השתן ומערכת המין שונות בתפקודן, אבל קשורות בהתפתחותן. שתיהן נוצרות ממזודרם הביניים (intermediate mesoderm) בדופן הבטן האחורית, ובהתחלה צינורות שתיהן נכנסים לחלל משותף, הקלואקה (cloaca).", c: [{ s: "EMB", p: 321, q: "mesodermal ridge (intermediate mesoderm) along" }] },
+        { t: "שלוש מערכות כליה נוצרות מהראש לזנב: פרונפרוס (pronephros), מזונפרוס (mesonephros) ומטנפרוס (metanephros). הראשונה שרידית ואינה מתפקדת, השנייה עשויה לתפקד זמן קצר בתחילת התקופה הפטלית, והשלישית היא הכליה הקבועה.", c: [{ s: "EMB", p: 321, q: "Three slightly overlapping kidney systems" }, { s: "EMB", p: 322, fig: "14.1" }] },
+        { t: "הפרונפרוס: בתחילת השבוע הרביעי 7 עד 10 קבוצות תאים באזור הצוואר. עד סוף השבוע הרביעי הוא נעלם.", c: [{ s: "EMB", p: 321, q: "all indications of the pronephric system have disappeared" }] },
+        { t: "המזונפרוס: בתחילת השבוע הרביעי מופיעים צינוריות הפרשה. כל צינורית מקבלת פקעת נימים (glomerulus) ויוצרת סביבו את קופסית באומן (Bowman's capsule). הצינוריות נכנסות לצינור המזונפרי, הוא הצינור של וולף (wolffian duct).", c: [{ s: "EMB", p: 322, q: "known as the mesonephric or wolffian duct" }] },
+        { t: "באמצע החודש השני המזונפרוס הוא איבר גדול. יחד עם הגונדה שלצידו הוא יוצר את הרכס האורוגניטלי (urogenital ridge). עד סוף החודש השני רוב הצינוריות נעלמות. בזכרים חלק מהצינוריות והצינור המזונפרי נשארים כחלק ממערכת המין; בנקבות הם נעלמים.", c: [{ s: "EMB", p: 322, q: "the ridge formed by both organs is known as the uro" }, { s: "EMB", p: 322, q: "by the end of the second month the majority have disappeared" }] }
+      ] },
+      { h: "המטנפרוס: הכליה הקבועה", covers: ["Metanephros: The Definitive Kidney", "MOLECULAR REGULATION OF KIDNEY DEVELOPMENT"], pts: [
+        { t: "המטנפרוס מופיע בשבוע החמישי. יחידות ההפרשה שלו נוצרות מהמזודרם המטנפרי, ומערכת האיסוף נוצרת אחרת.", c: [{ s: "EMB", p: 323, q: "appears in the fifth week" }] },
+        { t: "מערכת האיסוף נוצרת מניצן השופכן (ureteric bud), בליטה של הצינור המזונפרי ליד הקלואקה. הניצן חודר לרקמה המטנפרית ומתפצל: אגן הכליה, הגביעים הגדולים והקטנים, ו־1 עד 3 מיליון צינוריות איסוף.", c: [{ s: "EMB", p: 323, q: "Collecting ducts of the permanent kidney develop from the" }, { s: "EMB", p: 325, q: "1 million to 3 million collecting tubules" }, { s: "EMB", p: 325, fig: "14.5" }] },
+        { t: "מערכת ההפרשה: כל צינורית איסוף משרה בכיפת הרקמה שמעליה שלפוחיות כליה, שהופכות לצינוריות בצורת S. נימים חודרים לקצה אחד ויוצרים פקעת. יחד הן הנפרונים (nephrons). הקצה הרחוק מתחבר לצינורית איסוף.", c: [{ s: "EMB", p: 326, q: "form nephrons, or excretory units" }, { s: "EMB", p: 326, fig: "14.6" }] },
+        { t: "הצינורית מתארכת ויוצרת את הצינורית המפותלת הקרובה, לולאת הנלה והצינורית המפותלת הרחוקה. הכליה נוצרת אפוא משני מקורות: המזודרם המטנפרי (יחידות ההפרשה) וניצן השופכן (מערכת האיסוף).", c: [{ s: "EMB", p: 326, q: "Hence, the kid" }] },
+        { t: "נפרונים נוצרים עד הלידה; אז יש כמיליון בכל כליה. ייצור השתן מתחיל מוקדם, זמן קצר אחרי שנימי הפקעות מתחילים להיווצר בשבוע 10. בלידה הכליות אונתיות, והאונות נעלמות בינקות בלי עלייה במספר הנפרונים.", c: [{ s: "EMB", p: 326, q: "start to form by the" }] },
+        { t: "בקרה מולקולרית: המזנכים מבטאים WT1, שמאפשר להם להגיב לניצן. הם מייצרים GDNF ו־HGF, שמגרים את גדילת הניצן דרך הקולטנים RET ו־MET. הניצן משרה את המזנכים דרך FGF-2 ו־BMP-7, ו־PAX2 ו־WNT4 הופכים אותם לאפיתל.", c: [{ s: "EMB", p: 327, q: "The mesenchyme expresses WT1" }, { s: "EMB", p: 327, fig: "14.7" }] }
+      ] },
+      { h: "מומי כליה ומיקום הכליה", covers: ["Renal Tumors and Defects", "POSITION OF THE KIDNEY", "Abnormal Location of the Kidneys", "FUNCTION OF THE KIDNEY"], pts: [
+        { t: "גידול וילמס (Wilms' tumor): סרטן כליה בילדים, בדרך כלל עד גיל 5, ולעתים גם בעובר. נגרם ממוטציות ב־WT1 (11p13).", c: [{ s: "EMB", p: 328, q: "Wilms' tumor is a cancer of the kidneys" }] },
+        { t: "דיספלזיה והיעדר כליות (renal agenesis) הם המחלות העיקריות שמחייבות דיאליזה והשתלה בשנים הראשונות. בכליה רב־ציסטית דיספלסטית הנפרונים אינם מתפתחים והניצן אינו מתפצל.", c: [{ s: "EMB", p: 328, q: "Multicystic dysplastic kidney" }] },
+        { t: "היעדר כליות דו־צדדי: 1 ל־10,000 לידות, ואי־ספיקת כליות. התינוק מציג רצף פוטר (Potter sequence): אין שתן (anuria), מיעוט מי שפיר, וריאות קטנות בגלל מיעוט מי השפיר. ב־85% יש מומים קשים נוספים.", c: [{ s: "EMB", p: 328, q: "Potter sequence" }] },
+        { t: "כליה פוליציסטית מולדת: בצורה הרצסיבית (1 ל־5,000) הציסטות מצינורות האיסוף, הכליות גדולות מאוד, ואי־ספיקה בינקות או בילדות. בצורה הדומיננטית (1 ל־500 עד 1,000) הציסטות מכל חלקי הנפרון, ואי־ספיקה בדרך כלל רק בבגרות.", c: [{ s: "EMB", p: 328, q: "Autosomal recessive polycystic kidney dis" }, { s: "EMB", p: 328, q: "The autosomal dominant disease is more" }] },
+        { t: "שופכן כפול: פיצול מוקדם של ניצן השופכן. לעתים רחוקות שופכן אחד נפתח בשלפוחית והשני במקום חריג: נרתיק, שופכה או פרוזדור הנרתיק (vestibule).", c: [{ s: "EMB", p: 329, q: "Duplication of the ureter results from early splitting" }, { s: "EMB", p: 330, fig: "14.9" }] },
+        { t: "הכליה נמצאת תחילה באגן, ועולה לבטן. בדרך היא מקבלת עורקים מאבי העורקים בגבהים עולים; התחתונים בדרך כלל נעלמים. עורקי כליה נוספים (accessory renal arteries) שכיחים.", c: [{ s: "EMB", p: 330, q: "This ascent of the kidney is caused by" }, { s: "EMB", p: 333, q: "Accessory renal arteries are common" }] },
+        { t: "כליה אגנית (pelvic kidney): כליה שלא עברה בין עורקי הטבור ונשארה באגן. כליית פרסה (horseshoe kidney): הקטבים התחתונים מתאחים, ועליית הכליה נעצרת בעורק המזנטרי התחתון. שכיחות: 1 ל־600.", c: [{ s: "EMB", p: 333, q: "Horseshoe kidney is found in 1/600 people" }, { s: "EMB", p: 332, fig: "14.11" }] },
+        { t: "הכליה הקבועה מתחילה לתפקד סביב שבוע 12. השתן עובר למי השפיר, העובר בולע אותם, והם חוזרים דרך הכליות. בחיים העובריים הכליות אינן מפנות פסולת; השליה עושה זאת.", c: [{ s: "EMB", p: 333, q: "becomes functional near" }] }
+      ] },
+      { h: "השלפוחית והשופכה", covers: ["BLADDER AND URETHRA", "URETHRA", "Bladder Defects"], pts: [
+        { t: "בשבועות 4 עד 7 הקלואקה מתחלקת לסינוס האורוגניטלי (urogenital sinus) מלפנים ולתעלת פי הטבעת מאחור. ביניהם המחיצה השתנית־חלחולתית (urorectal septum), שקצה שלה יוצר את גוף החיץ (perineal body).", c: [{ s: "EMB", p: 333, q: "the cloaca divides into" }, { s: "EMB", p: 334, q: "The tip of the septum will form" }] },
+        { t: "לסינוס שלושה חלקים: העליון, השלפוחית; החלק האגני, שבזכר יוצר את השופכה הערמונית והקרומית; והחלק הפאלי, שמתפתח אחרת בכל מין.", c: [{ s: "EMB", p: 334, q: "The upper and largest part is the urinary bladder" }] },
+        { t: "השלפוחית רציפה בהתחלה עם האלנטואיס. כשחלל האלנטואיס נסגר נשאר חבל סיבי, האוראכוס (urachus), בין קודקוד השלפוחית לטבור. במבוגר: רצועת הטבור החציונית (median umbilical ligament).", c: [{ s: "EMB", p: 334, q: "a thick fibrous cord, the urachus, remains" }] },
+        { t: "הקצוות של הצינורות המזונפריים נבלעים בדופן השלפוחית, ולכן השופכנים נכנסים אליה בנפרד. המשולש (trigone) נוצר מהם, ולכן היה מזודרמי, אבל עם הזמן הוא מצופה באנדודרם כמו שאר השלפוחית.", c: [{ s: "EMB", p: 334, q: "the trigone of the bladder" }, { s: "EMB", p: 335, fig: "14.14" }] },
+        { t: "אפיתל השופכה בשני המינים מהאנדודרם; הרקמה סביבו מהמזודרם הספלנכני. בסוף החודש השלישי ניצנים מהשופכה הערמונית יוצרים בזכר את הערמונית (prostate), ובנקבה את בלוטות השופכה והבלוטות שליד השופכה.", c: [{ s: "EMB", p: 335, q: "these buds form the prostate gland" }, { s: "EMB", p: 335, q: "gives rise to the urethral" }] },
+        { t: "מומי אוראכוס: פיסטולה (שתן מטפטף מהטבור), ציסטה, או סינוס.", c: [{ s: "EMB", p: 335, q: "a urachal fistula may cause urine to drain from the umbilicus" }] },
+        { t: "אקסטרופיה של השלפוחית (exstrophy of the bladder): פגם בדופן הבטן הגחונית, ורירית השלפוחית חשופה. תמיד עם אפיספדיאס. כנראה ממחסור בנדידת מזודרם בין הטבור לפקעת המין. 2 ל־100,000.", c: [{ s: "EMB", p: 335, q: "Exstrophy of the bladder" }] },
+        { t: "אקסטרופיה של הקלואקה: פגם חמור יותר, עם אקסטרופיה של השלפוחית, פגמים בעמוד השדרה, פי טבעת אטום ובדרך כלל אומפלוצלה. 1 ל־30,000; קשורה לקרע מוקדם של השפיר.", c: [{ s: "EMB", p: 336, q: "Occurrence is rare (1/30,000)" }] }
+      ] }
+    ],
+    quiz: [
+      { sec: "שלוש מערכות הכליה", q: "איזו ממערכות הכליה היא הכליה הקבועה?", o: ["מטנפרוס", "פרונפרוס", "מזונפרוס", "שלושתן יחד"], a: 0,
+        e: "הפרונפרוס שרידי, המזונפרוס מתפקד זמן קצר, והמטנפרוס הוא הכליה הקבועה.", c: [{ s: "EMB", p: 321, q: "Three slightly overlapping kidney systems" }] },
+      { sec: "המטנפרוס: הכליה הקבועה", q: "מה נוצר מניצן השופכן?", o: ["השופכן, אגן הכליה, הגביעים וצינוריות האיסוף", "הנפרונים", "השלפוחית", "הצינור המזונפרי"], a: 0,
+        e: "ניצן השופכן יוצר את מערכת האיסוף. הנפרונים נוצרים מהמזודרם המטנפרי.", c: [{ s: "EMB", p: 325, q: "1 million to 3 million collecting tubules" }] },
+      { sec: "מומי כליה ומיקום הכליה", q: "מה מאפיין רצף פוטר (Potter sequence)?", o: ["אין שתן, מיעוט מי שפיר וריאות קטנות", "ריבוי מי שפיר ואטרזיה של הוושט", "כליית פרסה", "שופכן כפול"], a: 0,
+        e: "בהיעדר כליות דו־צדדי אין שתן, מי השפיר מעטים, והריאות לא מתפתחות.", c: [{ s: "EMB", p: 328, q: "Potter sequence" }] },
+      { sec: "מומי כליה ומיקום הכליה", q: "מתי הכליה הקבועה מתחילה לתפקד?", o: ["סביב שבוע 12", "בשבוע 5", "רק אחרי הלידה", "בשבוע 30"], a: 0,
+        e: "הכליה מתחילה לתפקד סביב שבוע 12, והשתן עובר למי השפיר.", c: [{ s: "EMB", p: 333, q: "becomes functional near" }] },
+      { sec: "השלפוחית והשופכה", q: "שתן מטפטף מטבור של יילוד. איזה מום סביר?", o: ["פיסטולה של האוראכוס", "אקסטרופיה של הקלואקה", "שופכן כפול", "כליה אגנית"], a: 0,
+        e: "כשחלל האלנטואיס בתוך העובר נשאר פתוח, שתן מטפטף מהטבור.", c: [{ s: "EMB", p: 335, q: "a urachal fistula may cause urine to drain from the umbilicus" }] }
+    ]
+  },
+  {
+    id: "gonads", unit: 1, src: "EMB", draft: 1, title: "הגונדות וצינורות המין", pages: "EMB 337–349",
+    concept: {
+      what: "המין הגנטי נקבע בהפריה, אבל הגונדות וצינורות המין עוברים שלב \"אדיש\" שזהה בשני המינים. הגן SRY על כרומוזום Y מכוון להתפתחות אשך; בהיעדרו מתפתחת שחלה.",
+      why: "מיילדת צריכה להבין מאיפה הרחם, החצוצרות והנרתיק נוצרים, ומה גורם למומי רחם שעלולים להשפיע על פוריות והיריון.",
+      c: [{ s: "EMB", p: 337, q: "The SRY protein is the testis-determining factor" }, { s: "EMB", p: 348, q: "Duplications of the uterus result from lack of fusion" }]
+    },
+    lesson: [
+      { h: "הגונדה האדישה", fig: "sexdiff", covers: ["Genital System", "GONADS"], pts: [
+        { t: "המפתח להבדל בין המינים הוא כרומוזום Y, שעליו הגן SRY (sex-determining region on Y). החלבון שלו, גורם קובע האשך (testis-determining factor), מפעיל שרשרת גנים. בנוכחותו מתפתח זכר; בהיעדרו מתפתחת נקבה.", c: [{ s: "EMB", p: 337, q: "The SRY protein is the testis-determining factor" }] },
+        { t: "המין נקבע גנטית בהפריה, אבל לגונדות אין מאפיינים זכריים או נקביים עד השבוע השביעי להתפתחות.", c: [{ s: "EMB", p: 337, q: "do not acquire male or female morphological characteristics" }] },
+        { t: "הגונדות מופיעות כזוג רכסים, רכסי המין (genital ridges). תאי נבט מגיעים אליהם רק בשבוע השישי.", c: [{ s: "EMB", p: 337, q: "Germ cells do not appear in" }, { s: "EMB", p: 338, fig: "14.17" }] },
+        { t: "תאי הנבט הראשוניים מופיעים בדופן שק החלמון ליד האלנטואיס, נודדים לאורך המזנטריום של המעי האחורי, מגיעים בתחילת השבוע החמישי ופולשים לרכסים בשבוע השישי. אם אינם מגיעים, הגונדות אינן מתפתחות.", c: [{ s: "EMB", p: 337, q: "If they fail" }, { s: "EMB", p: 339, fig: "14.18" }] },
+        { t: "אפיתל הרכס חודר למזנכים ויוצר את חבלי המין הראשוניים (primitive sex cords). בשלב זה אי אפשר להבחין בין גונדה זכרית לנקבית: הגונדה האדישה (indifferent gonad).", c: [{ s: "EMB", p: 337, q: "the primitive sex" }, { s: "EMB", p: 337, q: "the gonad is known as the indifferent" }] }
+      ] },
+      { h: "האשך והשחלה", covers: ["Testis", "Ovary"], pts: [
+        { t: "בזכר (XY), בהשפעת SRY, החבלים חודרים עמוק וממשיכים להתרבות: חבלי האשך (testis cords). ליד ההילוס הם יוצרים את רשת האשך (rete testis). שכבה סיבית, הטוניקה אלבוגינאה (tunica albuginea), מפרידה אותם מאפיתל הפנים.", c: [{ s: "EMB", p: 337, q: "the primitive sex cords continue to" }, { s: "EMB", p: 340, fig: "14.20" }] },
+        { t: "בחודש הרביעי חבלי האשך בצורת פרסה, ובנויים מתאי נבט ומתאי סרטולי (Sertoli). תאי ליידיג (Leydig) שביניהם מתחילים לייצר טסטוסטרון עד השבוע השמיני להיריון.", c: [{ s: "EMB", p: 338, q: "Sertoli derived from the surface epithelium" }, { s: "EMB", p: 339, q: "Leydig cells begin production of testosterone" }] },
+        { t: "חבלי האשך מוצקים עד ההתבגרות, ואז נפתח בהם חלל: הצינוריות יוצרות הזרע. הן מתחברות לרשת האשך ולצינוריות המוליכות (ductuli efferentes), שאריות צינוריות המזונפרוס, שמתחברות לצינור המזונפרי. הוא הופך לצינור הזרע (ductus deferens).", c: [{ s: "EMB", p: 339, q: "Testis cords remain solid until puberty" }] },
+        { t: "בנקבה (XX), החבלים הראשוניים מתפרקים ונעלמים, ובמקומם נוצרת ליבת השחלה (medulla). אפיתל הפנים ממשיך להתרבות, ובשבוע השביעי יוצר דור שני של חבלים: חבלי הקליפה (cortical cords).", c: [{ s: "EMB", p: 340, q: "primitive sex cords dissociate into irregular cell clusters" }, { s: "EMB", p: 340, q: "cortical cords" }] },
+        { t: "בחודש הרביעי חבלי הקליפה מתפרקים לאשכולות, שכל אחד מקיף תא נבט אחד או יותר. תאי הנבט הופכים לאווגוניה, והתאים סביבם לתאי זקיק.", c: [{ s: "EMB", p: 341, q: "In the fourth month, these cords split into" }, { s: "EMB", p: 341, fig: "14.22" }] },
+        { t: "בקיצור: ב־XX חבלי הליבה נסוגים ונוצרים חבלי קליפה. ב־XY חבלי הליבה הופכים לחבלי אשך, וחבלי קליפה אינם נוצרים.", c: [{ s: "EMB", p: 341, q: "medullary cords of the gonad regress" }] }
+      ] },
+      { h: "צינורות המין ובקרתם ההורמונלית", covers: ["GENITAL DUCTS", "Indifferent Stage", "Molecular Regulation of Genital Duct Development"], pts: [
+        { t: "בהתחלה לשני המינים שני זוגות צינורות: הצינורות המזונפריים (של וולף, wolffian) והצינורות הפרה־מזונפריים (של מילר, müllerian).", c: [{ s: "EMB", p: 341, q: "Initially both male and female embryos have two pairs of genital ducts" }, { s: "EMB", p: 342, fig: "14.23" }] },
+        { t: "הצינור הפרה־מזונפרי נפתח למעלה לחלל הבטן במשפך. למטה הוא חוצה את הצינור המזונפרי ונפגש באמצע עם הצינור מהצד השני. השניים מתאחים לתעלת הרחם (uterine canal), וקצם יוצר בליטה בסינוס האורוגניטלי: הפקעת של מילר (müllerian tubercle).", c: [{ s: "EMB", p: 341, q: "The paramesonephric duct arises as a longitudinal invagination" }, { s: "EMB", p: 343, q: "müllerian tubercle" }] },
+        { t: "SRY משרה את האשך, וגם גורם לצינוריות מזונפריות לחדור לרכס; בלעדיהן האשך לא מתפתח. SRY מפעיל את SF1, שפועל דרך SOX9 להתמיינות תאי סרטולי וליידיג.", c: [{ s: "EMB", p: 343, q: "without penetration by these tubules, differentiation" }, { s: "EMB", p: 343, q: "SRY also upregulates steroidogenesis factor 1 (SF1)" }] },
+        { t: "תאי סרטולי מייצרים חומר מעכב מילר (MIS, müllerian inhibiting substance, נקרא גם AMH, antimüllerian hormone), שגורם לנסיגת הצינורות הפרה־מזונפריים.", c: [{ s: "EMB", p: 343, q: "that causes regression" }] },
+        { t: "תאי ליידיג מייצרים טסטוסטרון. האנזים 5α רדוקטאז הופך אותו לדיהידרוטסטוסטרון (DHT). טסטוסטרון מכוון את התפתחות הצינורות המזונפריים, ו־DHT את איברי המין החיצוניים בזכר.", c: [{ s: "EMB", p: 343, q: "converted to di" }, { s: "EMB", p: 343, q: "Testosterone" }, { s: "EMB", p: 343, fig: "14.25" }] },
+        { t: "התפתחות נקבית אינה רק \"ברירת מחדל\": DAX1 על כרומוזום X מעכב את SF1, ו־WNT4 תורם להתמיינות השחלה. בלי MIS, אסטרוגנים מגרים את הצינורות הפרה־מזונפריים ליצור חצוצרות, רחם, צוואר רחם וחלק עליון של הנרתיק. אסטרוגנים יוצרים גם את השפתיים, הדגדגן והחלק התחתון של הנרתיק.", c: [{ s: "EMB", p: 343, q: "once thought to be a default mecha" }, { s: "EMB", p: 344, q: "ducts are stimulated by estrogens to form the uterine tubes" }] }
+      ] },
+      { h: "צינורות המין בזכר ובנקבה", fig: "ducts", covers: ["Genital Ducts in the Male", "Genital Ducts in the Female"], pts: [
+        { t: "בזכר כמה צינוריות מזונפריות מתחברות לרשת האשך ויוצרות את הצינוריות המוליכות. שאריות צינוריות זנביות הן הפרדידימיס (paradidymis).", c: [{ s: "EMB", p: 345, q: "Their vestiges are collectively known as the paradidymis" }, { s: "EMB", p: 345, fig: "14.27" }] },
+        { t: "הצינור המזונפרי יוצר את האפידידימיס (epididymis), את צינור הזרע (ductus deferens) ואת צינור השפיכה. החלק העליון ביותר נשאר כתוספתן האפידידימיס. הצינור הפרה־מזונפרי נעלם, פרט לתוספתן האשך (appendix testis).", c: [{ s: "EMB", p: 345, q: "The region of the ducts beyond the seminal vesicles is the ejaculatory duct" }, { s: "EMB", p: 345, q: "the appendix testis" }] },
+        { t: "בנקבה הצינורות הפרה־מזונפריים הם צינורות המין העיקריים. שני החלקים העליונים של כל צינור יוצרים את החצוצרה (uterine tube), והחלקים התחתונים מתאחים לתעלת הרחם.", c: [{ s: "EMB", p: 345, q: "the first two parts develop into the uterine tube" }] },
+        { t: "אחרי האיחוי נוצר קפל רוחבי באגן: הרצועה הרחבה של הרחם (broad ligament). החצוצרה בשפתה העליונה והשחלה על פניה האחוריים. הרחם והרצועות מחלקים את האגן לכיס הרחמי־חלחולתי ולכיס הרחמי־שלפוחיתי.", c: [{ s: "EMB", p: 346, q: "is the broad ligament of the uterus" }, { s: "EMB", p: 346, fig: "14.28" }] },
+        { t: "הצינורות המאוחים יוצרים את גוף הרחם ואת צוואר הרחם. המזנכים סביבם יוצרים את שריר הרחם (myometrium) ואת הכיסוי הצפקי שלו.", c: [{ s: "EMB", p: 346, q: "give rise to the corpus and cervix of the uterus" }] }
+      ] },
+      { h: "הנרתיק ומומי רחם ונרתיק", covers: ["VAGINA", "Uterine and Vaginal Defects"], pts: [
+        { t: "כשקצה הצינורות המאוחים מגיע לסינוס האורוגניטלי, צומחות מהסינוס שתי בליטות מוצקות, הבולבוסים הסינו־וגינליים (sinovaginal bulbs), ויוצרות את לוחית הנרתיק (vaginal plate). עד החודש החמישי הנרתיק נפתח לגמרי.", c: [{ s: "EMB", p: 346, q: "the sinovaginal bulbs" }, { s: "EMB", p: 346, q: "By the fifth month, the vaginal outgrowth is" }] },
+        { t: "לנרתיק מקור כפול: החלק העליון ומרתפי הנרתיק (vaginal fornices) מתעלת הרחם (פרה־מזונפרי), והחלק התחתון מהסינוס האורוגניטלי.", c: [{ s: "EMB", p: 346, q: "Thus, the vagina has a dual origin" }, { s: "EMB", p: 347, fig: "14.29" }] },
+        { t: "לוחית דקה, קרום הבתולים (hymen), מפרידה בין חלל הנרתיק לסינוס. בדרך כלל נוצר בה פתח קטן בתקופה הסב־לידתית.", c: [{ s: "EMB", p: 347, q: "the hymen" }] },
+        { t: "בנקבה עשויות להישאר שאריות של צינוריות מזונפריות במזוואריום: האפואופורון והפרואופורון. משארית קטנה של הצינור המזונפרי בדופן הרחם או הנרתיק עלולה להיווצר ציסטת גרטנר (Gartner's cyst).", c: [{ s: "EMB", p: 348, q: "Gartner's cyst" }] },
+        { t: "כפילות הרחם נובעת מאיחוי חסר של הצינורות הפרה־מזונפריים. הצורה הקיצונית: רחם כפול (uterus didelphys). הקלה: רחם קשתי (uterus arcuatus), שקע קל באמצע. שכיח יחסית: רחם דו־קרני (uterus bicornis), שתי קרניים ונרתיק משותף.", c: [{ s: "EMB", p: 348, q: "uterus didelphys" }, { s: "EMB", p: 348, q: "One of the relatively common anomalies is the uterus bicornis" }, { s: "EMB", p: 348, fig: "14.31" }] },
+        { t: "באטרזיה של צינור אחד, הקרן השרידית צמודה לצד המפותח. חללה בדרך כלל אינו מחובר לנרתיק, ולכן סיבוכים שכיחים. באטרזיה דו־צדדית: אטרזיה של צוואר הרחם.", c: [{ s: "EMB", p: 348, q: "complica" }] },
+        { t: "אם הבולבוסים הסינו־וגינליים אינם מתאחים נוצר נרתיק כפול; אם אינם מתפתחים, אטרזיה של הנרתיק, ואז בדרך כלל כיס נרתיקי קטן מהצינורות הפרה־מזונפריים מקיף את פתח הצוואר.", c: [{ s: "EMB", p: 348, q: "a double vagina or atresia of the vagina" }] }
+      ] }
+    ],
+    quiz: [
+      { sec: "הגונדה האדישה", q: "עד איזה שבוע אי אפשר להבחין בגונדה בין זכר לנקבה?", o: ["השבוע השביעי", "השבוע השני", "השבוע ה־12", "החודש החמישי"], a: 0,
+        e: "המין נקבע בהפריה, אבל לגונדות אין מאפייני מין עד השבוע השביעי.", c: [{ s: "EMB", p: 337, q: "do not acquire male or female morphological characteristics" }] },
+      { sec: "הגונדה האדישה", q: "מה קורה אם תאי הנבט הראשוניים אינם מגיעים לרכסי המין?", o: ["הגונדות אינן מתפתחות", "מתפתח אשך", "מתפתחת שחלה תקינה", "הגונדות מתפתחות רגיל"], a: 0,
+        e: "לתאי הנבט השפעה משרה. בלעדיהם הגונדות אינן מתפתחות.", c: [{ s: "EMB", p: 337, q: "If they fail" }] },
+      { sec: "צינורות המין ובקרתם ההורמונלית", q: "מה גורם לנסיגת הצינורות הפרה־מזונפריים בזכר?", o: ["MIS (AMH) מתאי סרטולי", "טסטוסטרון מתאי ליידיג", "אסטרוגן מהשליה", "DHT"], a: 0,
+        e: "תאי סרטולי מייצרים MIS, שגורם לנסיגת צינורות מילר.", c: [{ s: "EMB", p: 343, q: "that causes regression" }] },
+      { sec: "צינורות המין בזכר ובנקבה", q: "מה נוצר מהצינורות הפרה־מזונפריים המאוחים?", o: ["גוף הרחם וצוואר הרחם", "השחלות", "החלק התחתון של הנרתיק", "השלפוחית"], a: 0,
+        e: "החלקים העליונים יוצרים את החצוצרות, והחלקים התחתונים המאוחים את גוף הרחם והצוואר.", c: [{ s: "EMB", p: 346, q: "give rise to the corpus and cervix of the uterus" }] },
+      { sec: "הנרתיק ומומי רחם ונרתיק", q: "מאיזה מקור נוצר החלק התחתון של הנרתיק?", o: ["הסינוס האורוגניטלי (הבולבוסים הסינו־וגינליים)", "הצינורות הפרה־מזונפריים", "הצינורות המזונפריים", "האלנטואיס"], a: 0,
+        e: "לנרתיק מקור כפול: עליון מתעלת הרחם, ותחתון מהסינוס האורוגניטלי.", c: [{ s: "EMB", p: 346, q: "Thus, the vagina has a dual origin" }] },
+      { sec: "הנרתיק ומומי רחם ונרתיק", q: "מה גורם לרחם דו־קרני?", o: ["איחוי חסר של הצינורות הפרה־מזונפריים", "עודף MIS", "כשל בבולבוסים הסינו־וגינליים", "היעדר כליה"], a: 0,
+        e: "כפילויות הרחם נובעות מאיחוי חסר של הצינורות הפרה־מזונפריים.", c: [{ s: "EMB", p: 348, q: "Duplications of the uterus result from lack of fusion" }] }
+    ]
+  },
+  {
+    id: "genitalia", unit: 1, src: "EMB", draft: 1, title: "איברי המין החיצוניים וירידת האשכים", pages: "EMB 349–361",
+    concept: {
+      what: "גם איברי המין החיצוניים מתחילים בשלב אדיש. הורמונים מהעובר קובעים אם יתפתחו פין ושק אשכים או דגדגן ושפתיים. אחר כך האשכים יורדים מהבטן אל שק האשכים.",
+      why: "מיילדת בודקת את איברי המין של היילוד ואת מיקום האשכים. היא צריכה לזהות היפוספדיאס, אשך טמיר, בקע מפשעתי ואיברי מין לא חד־משמעיים, ולהבין מאין הם נובעים.",
+      c: [{ s: "EMB", p: 349, q: "it is impossible to distinguish between the two sexes" }, { s: "EMB", p: 359, q: "In 97% of male newborns" }]
+    },
+    lesson: [
+      { h: "השלב האדיש של איברי המין החיצוניים", fig: "homolog", covers: ["EXTERNAL GENITALIA", "Indifferent Stage"], pts: [
+        { t: "בשבוע השלישי להתפתחות, תאי מזנכים מאזור הפס הקדמון נודדים סביב קרום הקלואקה (cloacal membrane) ויוצרים זוג קפלים מורמים: קפלי הקלואקה (cloacal folds).", c: [{ s: "EMB", p: 349, q: "to form a pair of slightly elevated cloacal folds" }] },
+        { t: "מקדימה לקרום הקפלים מתאחדים ויוצרים את פקעת המין (genital tubercle). מאחור הם מתחלקים לקפלי השופכה (urethral folds) מקדימה ולקפלי פי הטבעת (anal folds) מאחור.", c: [{ s: "EMB", p: 349, q: "the folds unite to form the genital tubercle" }, { s: "EMB", p: 349, fig: "14.32" }] },
+        { t: "בצדי קפלי השופכה מופיע זוג בליטות נוסף: נפיחויות המין (genital swellings). בזכר הן יהיו נפיחויות שק האשכים, ובנקבה השפתיים הגדולות.", c: [{ s: "EMB", p: 349, q: "These swellings later form the scrotal swellings in the male" }] },
+        { t: "בסוף השבוע השישי אי אפשר עדיין להבחין בין המינים לפי איברי המין החיצוניים.", c: [{ s: "EMB", p: 349, q: "it is impossible to distinguish between the two sexes" }] }
+      ] },
+      { h: "איברי המין החיצוניים בזכר ומומיהם", covers: ["External Genitalia in the Male", "Defects in the Male Genitalia"], pts: [
+        { t: "בזכר האנדרוגנים מהאשכים העובריים גורמים להתארכות מהירה של פקעת המין, שנקראת עכשיו הפאלוס (phallus). הוא מושך קדימה את קפלי השופכה, והם הופכים לדפנות של חריץ השופכה (urethral groove).", c: [{ s: "EMB", p: 350, q: "is characterized by rapid elongation of the genital tubercle" }] },
+        { t: "בסוף החודש השלישי שני קפלי השופכה נסגרים מעל לוחית השופכה ויוצרים את שופכת הפין (penile urethra). החלק הקיצוני, עד קצה העטרה (glans), נוצר בחודש הרביעי מחבל תאי אקטודרם שחודר פנימה ונפתח לפתח השופכה החיצוני.", c: [{ s: "EMB", p: 351, q: "At the end of the third month the two urethral folds close" }, { s: "EMB", p: 351, q: "This most distal portion of the urethra is formed during the fourth month" }, { s: "EMB", p: 350, fig: "14.33" }] },
+        { t: "נפיחויות שק האשכים מופיעות באזור המפשעה, נעות כלפי מטה, וכל אחת יוצרת חצי שק אשכים. מחיצת שק האשכים (scrotal septum) מפרידה ביניהן.", c: [{ s: "EMB", p: 351, q: "each swelling then makes up half of the scrotum" }] },
+        { t: "בהיפוספדיאס (hypospadias) איחוי קפלי השופכה חסר, ופתח השופכה נמצא בצד התחתון של הפין: ליד העטרה, לאורך הגבעול או ליד בסיס הפין. במקרים נדירים לאורך תפר שק האשכים. אם האיחוי נכשל לגמרי, יש חריץ לכל אורך הפין ושק האשכים, ונפיחויות שק האשכים דומות לשפתיים גדולות.", c: [{ s: "EMB", p: 351, q: "In hypospadias fusion of the urethral folds is incomplete" }, { s: "EMB", p: 352, fig: "14.35" }] },
+        { t: "שכיחות היפוספדיאס: 3 עד 5 לכל 1000 לידות, פי שניים לעומת 15 עד 20 שנה קודם (לפי הספר). הסיבה אינה ידועה. השערה אחת: עלייה באסטרוגנים סביבתיים (משבשי מערכת האנדוקרינית, endocrine disruptors).", c: [{ s: "EMB", p: 351, q: "this rate represents a doubling over the past 15 to 20 years" }] },
+        { t: "באפיספדיאס (epispadias), מום נדיר (1 ל־30,000 לידות), פתח השופכה נמצא בגב הפין. בדרך כלל הוא מלווה בשלפוחית פתוחה החוצה (exstrophy of the bladder).", c: [{ s: "EMB", p: 351, q: "Epispadias is a rare abnormality" }, { s: "EMB", p: 351, q: "it is most often associated with exstrophy of the bladder" }] },
+        { t: "מיקרופניס (micropenis) נגרם מגירוי אנדרוגני לא מספיק, בדרך כלל בגלל היפוגונדיזם ראשוני או הפרעה בהיפותלמוס או בבלוטת יותרת המוח. ההגדרה: אורך הפין נמוך ב־2.5 סטיות תקן מהממוצע.", c: [{ s: "EMB", p: 351, q: "Micropenis occurs when there is insufficient androgen stimulation" }] }
+      ] },
+      { h: "איברי המין החיצוניים בנקבה", covers: ["External Genitalia in the Female"], pts: [
+        { t: "בנקבה אסטרוגנים מגרים את התפתחות איברי המין החיצוניים. פקעת המין מתארכת מעט ויוצרת את הדגדגן (clitoris).", c: [{ s: "EMB", p: 352, q: "Estrogens stimulate development of the external genitalia of the female" }, { s: "EMB", p: 353, fig: "14.36" }] },
+        { t: "קפלי השופכה אינם מתאחים, ויוצרים את השפתיים הקטנות (labia minora). נפיחויות המין גדלות ויוצרות את השפתיים הגדולות (labia majora). חריץ השופכה־מין נשאר פתוח ויוצר את פרוזדור הנרתיק (vestibule).", c: [{ s: "EMB", p: 353, q: "urethral folds do not fuse, as in the male, but develop into the labia minora" }] },
+        { t: "בשלבים המוקדמים פקעת המין בנקבה גדולה יותר מאשר בזכר. לכן זיהוי המין לפי אורך הפקעת באולטרסאונד הוביל לטעויות בחודשים השלישי והרביעי להיריון.", c: [{ s: "EMB", p: 353, q: "has resulted in mistakes in identification of the sexes" }] }
+      ] },
+      { h: "הפרעות בהתמיינות המין", covers: ["Defects in Sex Differentiation"], pts: [
+        { t: "תסמונת קליינפלטר (Klinefelter syndrome), קריוטיפ 47,XXY או וריאנטים אחרים, היא ההפרעה העיקרית השכיחה ביותר בהתמיינות המין: 1 ל־500 זכרים. מאפיינים: אי־פוריות, גינקומסטיה, הבשלה מינית חלקית. הסיבה השכיחה: אי־היפרדות (nondisjunction) של כרומוזומי X.", c: [{ s: "EMB", p: 353, q: "is the most common major abnormality of sexual differentiation" }] },
+        { t: "בדיסגנזיס של הגונדות (gonadal dysgenesis) אין ביציות, והשחלות הן גונדות פס (streak gonads). המראה נקבי. תסמונת סוויר (Swyer syndrome), דיסגנזיס XY, נגרמת ממוטציות או חסרים ב־SRY: מראה נקבי תקין, בלי וסת ובלי סימני מין משניים בגיל ההתבגרות.", c: [{ s: "EMB", p: 353, q: "XY female gonadal dysgenesis (Swyer syndrome)" }] },
+        { t: "בתסמונת טרנר (Turner syndrome), קריוטיפ 45,X, יש דיסגנזיס של הגונדות, קומה נמוכה, חך גבוה, צוואר רחב עם קפלי עור (webbed neck), חזה רחב, מומי לב וכליות ופטמות שקועות. היעדר הביציות נובע מאובדן מוגבר שלהן, לא מפגם בתאי הנבט.", c: [{ s: "EMB", p: 353, q: "Patients with Turner syndrome also have gonadal dysgenesis" }, { s: "EMB", p: 354, q: "Absence of oocytes in 45,X cases is due to increased oocyte loss" }, { s: "EMB", p: 354, fig: "14.37" }] },
+        { t: "הספר משתמש במונחים \"הרמפרודיט אמיתי\" (true hermaphrodite) ו\"פסאודו־הרמפרודיט\" (pseudohermaphrodite). בהרמפרודיטיות אמיתית יש גם רקמת אשך וגם רקמת שחלה, בדרך כלל באוֹבוֹטֶסטיס (ovotestis). ב־70% מהמקרים הקריוטיפ 46,XX ויש בדרך כלל רחם.", c: [{ s: "EMB", p: 354, q: "True hermaphrodites have both testicular and ovarian tissue" }] },
+        { t: "בפסאודו־הרמפרודיטיות נקבית (46,XX, עם שחלות) הסיבה השכיחה היא היפרפלזיה מולדת של יותרת הכליה (CAH, congenital adrenal hyperplasia). לרוב חסר פעילות 21־הידרוקסילאז: 17־הידרוקסיפרוגסטרון (17-OHP) מצטבר, ACTH עולה ויש עודף אנדרוגנים. התוצאה: הגדלת הדגדגן ועד איברי מין כמעט זכריים, איחוי חלקי של השפתיים הגדולות.", c: [{ s: "EMB", p: 355, q: "Female pseudohermaphroditism is most commonly caused by congenital adrenal hyperplasia" }, { s: "EMB", p: 355, q: "17-hydroxyprogesterone (17-OHP)" }, { s: "EMB", p: 355, fig: "14.38" }] },
+        { t: "בפסאודו־הרמפרודיטיות זכרית (46,XY) ייצור מופחת של אנדרוגנים ושל MIS גורם למראה משתנה של איברי המין.", c: [{ s: "EMB", p: 356, q: "Reduced production of androgenic hormones and MIS" }] },
+        { t: "בתסמונת חוסר רגישות לאנדרוגנים (androgen insensitivity syndrome), 46,XY, המראה נקבי. חסרים קולטני אנדרוגן או שהרקמות אינן מגיבות. יש אשכים, לרוב באזור המפשעה או השפתיים, בלי ייצור זרע. MIS קיים, ולכן אין רחם וחצוצרות. הנרתיק קצר ועיוור. 33% מפתחות ממאירות לפני גיל 50. תורשה רצסיבית בתאחיזה ל־X, 1 ל־20,000 לידות חי.", c: [{ s: "EMB", p: 356, q: "Androgen insensitivity syndrome (formerly testicular feminization)" }, { s: "EMB", p: 356, q: "develop malignancies prior to age 50" }] }
+      ] },
+      { h: "ירידת האשכים", fig: "tdescent", covers: ["DESCENT OF THE TESTES"], pts: [
+        { t: "בסוף החודש השני מזנטריום אורוגניטלי מחבר את האשך והמזונפרוס לדופן הבטן האחורית. מהקוטב התחתון של האשך יוצא עיבוי מזנכימלי, הגוברנקולום (gubernaculum), שמגיע לאזור המפשעה.", c: [{ s: "EMB", p: 357, q: "the gubernaculum" }] },
+        { t: "הגורמים לירידה אינם ברורים לגמרי. נראה שגדילת החלק החוץ־בטני של הגוברנקולום מושכת את האשך בתוך הבטן, עליית הלחץ התוך־בטני דוחפת אותו בתעלת המפשעה, ונסיגת הגוברנקולום משלימה את הירידה לשק האשכים.", c: [{ s: "EMB", p: 357, q: "Factors controlling descent of the testis are not entirely clear" }] },
+        { t: "לוח זמנים (בשבועות היריון, כפי שהספר כותב): האשכים מגיעים לאזור המפשעה בערך בשבוע 12, עוברים בתעלת המפשעה עד שבוע 28, ומגיעים לשק האשכים עד שבוע 33. אנדרוגנים ו־MIS משפיעים על התהליך.", c: [{ s: "EMB", p: 357, q: "the testes reach the inguinal region by approximately 12 weeks gestation" }, { s: "EMB", p: 358, fig: "14.40" }] },
+        { t: "אספקת הדם מאבי העורקים נשמרת, וכלי האשך מתארכים ממקומם המותני עד שק האשכים.", c: [{ s: "EMB", p: 357, q: "blood supply to the testis from the aorta is retained" }] },
+        { t: "בנפרד, הצפק יוצר שקע בדופן הבטן הקדמית: התהליך הנרתיקי (processus vaginalis). הוא עוקב אחרי הגוברנקולום אל שק האשכים ויחד עם שכבות דופן הבטן יוצר את תעלת המפשעה (inguinal canal).", c: [{ s: "EMB", p: 357, q: "This evagination, the processus vaginalis" }] },
+        { t: "שכבת הצפק שמכסה את האשך היא השכבה הקרבית של הטוניקה וגינליס (tunica vaginalis); שאר השק הוא השכבה הקירית. התעלה הצרה בין התהליך הנרתיקי לחלל הבטן נסגרת בלידה או מעט אחריה.", c: [{ s: "EMB", p: 357, q: "The narrow canal connecting the lumen of the vaginal process" }] },
+        { t: "האשך מקבל גם עטיפות מדופן הבטן: הפסציה הרוחבית יוצרת את הפסציה הזרעית הפנימית, השריר האלכסוני הפנימי יוצר את פסציית ושריר הקרמסטר, והשריר האלכסוני החיצוני יוצר את הפסציה הזרעית החיצונית.", c: [{ s: "EMB", p: 357, q: "the transversalis fascia forms the internal spermatic fascia" }, { s: "EMB", p: 359, fig: "14.41" }] }
+      ] },
+      { h: "בקע, אשך טמיר וירידת השחלות", covers: ["Hernias and Cryptorchism", "DESCENT OF THE OVARIES"], pts: [
+        { t: "החיבור בין חלל הבטן לתהליך הנרתיקי בשק האשכים נסגר בדרך כלל בשנה הראשונה אחרי הלידה. אם הוא נשאר פתוח, לולאות מעי עלולות לרדת לשק האשכים: בקע מפשעתי מולד (congenital inguinal hernia).", c: [{ s: "EMB", p: 359, q: "normally closes in the first year after birth" }] },
+        { t: "אם הסגירה לא אחידה נשארות ציסטות קטנות לאורך התעלה. הן עלולות להפריש נוזל וליצור הידרוצלה (hydrocele) של האשך או של חבל הזרע.", c: [{ s: "EMB", p: 359, q: "forming a hydrocele of the testis" }] },
+        { t: "ב־97% מהיילודים הזכרים האשכים בשק האשכים לפני הלידה. ברוב השאר הירידה מסתיימת בשלושת החודשים הראשונים אחרי הלידה. בפחות מ־1% אשך אחד או שניים אינם יורדים: אשך טמיר (cryptorchidism).", c: [{ s: "EMB", p: 359, q: "In 97% of male newborns" }, { s: "EMB", p: 359, q: "in less than 1% of infants" }] },
+        { t: "אשך טמיר עשוי לנבוע מייצור מופחת של אנדרוגנים (טסטוסטרון). אשך שלא ירד אינו מייצר זרע בשל. הספר כותב שהמצב קשור ב\"שכיחות של 3% עד 5% של מומי כליה\".", c: [{ s: "EMB", p: 359, q: "The undescended testes fail to produce mature spermatozoa" }] },
+        { t: "בנקבה ירידת הגונדות קטנה בהרבה: השחלות מתמקמות מעט מתחת לשפת האגן האמיתי (true pelvis).", c: [{ s: "EMB", p: 359, q: "the ovaries finally settle just below the rim of the true pelvis" }] },
+        { t: "הרצועה הגניטלית העליונה הופכת לרצועה המשעה של השחלה (suspensory ligament of the ovary). הרצועה הגניטלית התחתונה הופכת לרצועת השחלה העצמית (ligament of the ovary proper) ולרצועה העגולה של הרחם (round ligament), שנמשכת אל השפתיים הגדולות.", c: [{ s: "EMB", p: 360, q: "caudal genital ligament forms the ligament of the ovary proper" }] }
+      ] },
+      { h: "סיכום פרק 14 ושאלות לתרגול", covers: ["Summary", "Problems to Solve"], pts: [
+        { t: "מערכת השתן ומערכת המין מתפתחות שתיהן מהמזודרם. שלוש מערכות כליה מתפתחות זו אחר זו מלמעלה למטה: פרונפרוס (שרידי), מזונפרוס (מתפקד לזמן קצר; צינוריו נשארים בזכר כדרכי הזרע) ומטנפרוס, הכליה הקבועה.", c: [{ s: "EMB", p: 360, q: "Three urinary systems develop in a temporal sequence" }] },
+        { t: "מערכת המין כוללת גונדות, צינורות ואיברי מין חיצוניים. שלושתם עוברים שלב אדיש. SRY מכוון להתפתחות זכרית; בהיעדרו, DAX1 ו־WNT4 מובילים ליצירת שחלה.", c: [{ s: "EMB", p: 360, q: "All three components go through an indifferent stage" }] },
+        { t: "טסטוסטרון מכוון את הצינורות המזונפריים; MIS גורם לנסיגת הצינורות הפרה־מזונפריים; DHT מכוון את איברי המין החיצוניים. אסטרוגנים משפיעים על החצוצרות, הרחם, צוואר הרחם והחלק העליון של הנרתיק.", c: [{ s: "EMB", p: 361, q: "Dihydrotestosterone stimulates development of the external genitalia" }] },
+        { t: "שאלות לתרגול מהספר: שלוש מערכות הכליה ומה נשאר מהן; תינוק בלי אשכים בשק האשכים; ההומולוגיות בין איברי המין החיצוניים בזכר ובנקבה; ואישה עם רחם דו־קרני שמתקשה להרות.", c: [{ s: "EMB", p: 361, q: "It is said that male and female external genitalia have homologies" }] },
+        { t: "התשובות אינן בעותק הספר. רמזים מהפרק: מערכות הכליה בעמוד 321; אשך טמיר בעמוד 359; השלב האדיש בעמוד 349; רחם דו־קרני בעמוד 348.", c: [{ s: "EMB", p: 321, q: "Three slightly overlapping kidney systems" }, { s: "EMB", p: 359, q: "in less than 1% of infants" }, { s: "EMB", p: 349, q: "to form a pair of slightly elevated cloacal folds" }, { s: "EMB", p: 348, q: "One of the relatively common anomalies is the uterus bicornis" }] }
+      ] }
+    ],
+    quiz: [
+      { sec: "השלב האדיש של איברי המין החיצוניים", q: "מה נוצר מנפיחויות המין בנקבה?", o: ["השפתיים הגדולות", "השפתיים הקטנות", "הדגדגן", "קרום הבתולים"], a: 0,
+        e: "נפיחויות המין הופכות לשק האשכים בזכר ולשפתיים הגדולות בנקבה.", c: [{ s: "EMB", p: 349, q: "These swellings later form the scrotal swellings in the male" }] },
+      { sec: "איברי המין החיצוניים בזכר ומומיהם", q: "מה קורה בהיפוספדיאס?", o: ["איחוי חסר של קפלי השופכה; פתח השופכה בצד התחתון של הפין", "פתח השופכה בגב הפין", "אשך שלא ירד", "פין קצר מ־2.5 סטיות תקן"], a: 0,
+        e: "בהיפוספדיאס קפלי השופכה אינם מתאחים לגמרי. פתח בגב הפין הוא אפיספדיאס.", c: [{ s: "EMB", p: 351, q: "In hypospadias fusion of the urethral folds is incomplete" }] },
+      { sec: "איברי המין החיצוניים בנקבה", q: "מה נוצר מקפלי השופכה בנקבה?", o: ["השפתיים הקטנות", "השפתיים הגדולות", "הדגדגן", "צוואר הרחם"], a: 0,
+        e: "בנקבה קפלי השופכה אינם מתאחים ויוצרים את השפתיים הקטנות.", c: [{ s: "EMB", p: 353, q: "urethral folds do not fuse, as in the male, but develop into the labia minora" }] },
+      { sec: "הפרעות בהתמיינות המין", q: "מה הסיבה השכיחה ביותר לאיברי מין חיצוניים מוזכרים אצל יילודה 46,XX עם שחלות?", o: ["היפרפלזיה מולדת של יותרת הכליה (CAH)", "תסמונת טרנר", "תסמונת סוויר", "חוסר רגישות לאנדרוגנים"], a: 0,
+        e: "לרוב חסר 21־הידרוקסילאז, ACTH עולה ויש עודף אנדרוגנים.", c: [{ s: "EMB", p: 355, q: "Female pseudohermaphroditism is most commonly caused by congenital adrenal hyperplasia" }] },
+      { sec: "הפרעות בהתמיינות המין", q: "מה הקריוטיפ בתסמונת קליינפלטר?", o: ["47,XXY", "45,X", "46,XY עם מוטציה ב־SRY", "47,XXX"], a: 0,
+        e: "קליינפלטר: 47,XXY (או וריאנטים), 1 ל־500 זכרים.", c: [{ s: "EMB", p: 353, q: "is the most common major abnormality of sexual differentiation" }] },
+      { sec: "ירידת האשכים", q: "עד איזה שבוע היריון האשכים מגיעים בדרך כלל לשק האשכים, לפי הספר?", o: ["שבוע 33", "שבוע 12", "שבוע 20", "שבוע 40"], a: 0,
+        e: "מפשעה בערך בשבוע 12, תעלת המפשעה עד שבוע 28, שק האשכים עד שבוע 33.", c: [{ s: "EMB", p: 357, q: "the testes reach the inguinal region by approximately 12 weeks gestation" }] },
+      { sec: "בקע, אשך טמיר וירידת השחלות", q: "בכמה אחוזים מהיילודים הזכרים האשכים כבר בשק האשכים לפני הלידה?", o: ["97%", "50%", "75%", "פחות מ־1%"], a: 0,
+        e: "97%. ברוב השאר הירידה מסתיימת בשלושת החודשים הראשונים; אשך טמיר בפחות מ־1%.", c: [{ s: "EMB", p: 359, q: "In 97% of male newborns" }] },
+      { sec: "בקע, אשך טמיר וירידת השחלות", q: "מה גורם לבקע מפשעתי מולד?", o: ["התהליך הנרתיקי נשאר פתוח לחלל הבטן", "ירידה מוקדמת של האשך", "עודף טסטוסטרון", "רצועה עגולה קצרה"], a: 0,
+        e: "אם החיבור בין חלל הבטן לתהליך הנרתיקי לא נסגר, לולאות מעי יכולות לרדת לשק האשכים.", c: [{ s: "EMB", p: 359, q: "normally closes in the first year after birth" }] }
+    ]
   }
 ];
 
@@ -1622,6 +1823,26 @@ const MODULES = [
    guess  – shown before the rule as an unscored warm-up: { k: "guess", sit, o, a, why, c }
    worked – shown after the rule: { k: "worked", sit, steps, c } */
 const EX = {
+  "genitalia|בקע, אשך טמיר וירידת השחלות": {
+    k: "guess",
+    sit: "בבדיקת יילוד בן יומו, אשך שמאל אינו נמוש בשק האשכים. לפי הספר, מה סביר שיקרה?",
+    o: ["ברוב המקרים הירידה תסתיים בשלושת החודשים הראשונים", "האשך לעולם לא ירד", "זה תמיד סימן לתסמונת קליינפלטר"], a: 0,
+    why: "ב־97% מהיילודים האשכים בשק האשכים, וברוב השאר הירידה מסתיימת בשלושת החודשים הראשונים. אשך טמיר נשאר בפחות מ־1%.",
+    c: [{ s: "EMB", p: 359, q: "In 97% of male newborns" }]
+  },
+  "gonads|צינורות המין ובקרתם ההורמונלית": {
+    k: "guess",
+    sit: "עובר 46,XY שהאשכים שלו מייצרים טסטוסטרון, אבל תאי סרטולי אינם מייצרים MIS. מה צפוי להתפתח?",
+    o: ["צינורות זכריים, וגם רחם וחצוצרות", "רק צינורות זכריים", "רק רחם וחצוצרות"], a: 0,
+    why: "טסטוסטרון מכוון את הצינורות המזונפריים. בלי MIS הצינורות הפרה־מזונפריים אינם נסוגים.",
+    c: [{ s: "EMB", p: 343, q: "that causes regression" }, { s: "EMB", p: 343, q: "Testosterone" }]
+  },
+  "kidney|שלוש מערכות הכליה": {
+    k: "worked",
+    sit: "שאלה מהספר: אילו שלוש מערכות כליה נוצרות, ומה נשאר מכל אחת ביילוד?",
+    steps: ["פרונפרוס: נעלם עד סוף השבוע הרביעי. לא נשאר ממנו דבר.", "מזונפרוס: רוב הצינוריות נעלמות. בזכר צינוריות וצינור מזונפרי נשארים כדרכי הזרע; בנקבה רק שאריות.", "מטנפרוס: הכליה הקבועה. ניצן השופכן יוצר את מערכת האיסוף."],
+    c: [{ s: "EMB", p: 321, q: "Three slightly overlapping kidney systems" }, { s: "EMB", p: 360, q: "Three urinary systems develop in a temporal sequence" }]
+  },
   "lungs|הבשלת הריאות וסורפקטנט": {
     k: "guess",
     sit: "פג נולד בשבוע 25 ומתקשה לנשום. לפי שלבי הבשלת הריאות, מה סביר שחסר לו?",

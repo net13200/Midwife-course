@@ -45,3 +45,10 @@ Questions that came up while writing. Until each is answered, the app uses the c
 
 19. **Mature alveoli before birth?** p. 282 says "mature alveoli are not present before birth"; Table 12.1 (p. 281) starts the alveolar period at 8 months. *Both shown, each cited.*
 20. **Survival at 5.5 months (p. 283).** The book says surfactant and glucocorticoids allowed survival "as young as 5.5 months of gestation". This is 2004 data. *Quoted as the book's statement; see question 1 about current guidance.*
+
+## Chapter 14 (urogenital system)
+
+21. **Outdated terms for sex-differentiation disorders.** The book (pp. 354–356) uses "true hermaphrodite", "male/female pseudohermaphrodite" and "testicular feminization" (the last marked "formerly" by the book itself). The app writes the Hebrew with the book's term in parentheses and says these are the book's terms. Newer terms aren't in the approved sources. *Keep as is, or may I add newer terminology (needs a source you approve)?*
+22. **Cryptorchidism and renal anomalies (p. 359).** The book says cryptorchidism "is associated with a 3% to 5% incidence of renal anomalies". The app quotes it as written. *OK?*
+23. **Clock for testis descent (p. 357).** The book gives 12, 28 and 33 weeks "gestation". The app quotes these as weeks of pregnancy, as the book writes them, without converting. *Correct reading?*
+24. **Hypospadias trend (p. 351).** "A doubling over the past 15 to 20 years" refers to the years before the 2004 edition. The app adds "according to the book". *OK?*
