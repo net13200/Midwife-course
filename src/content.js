@@ -1816,6 +1816,196 @@ const MODULES = [
       { sec: "בקע, אשך טמיר וירידת השחלות", q: "מה גורם לבקע מפשעתי מולד?", o: ["התהליך הנרתיקי נשאר פתוח לחלל הבטן", "ירידה מוקדמת של האשך", "עודף טסטוסטרון", "רצועה עגולה קצרה"], a: 0,
         e: "אם החיבור בין חלל הבטן לתהליך הנרתיקי לא נסגר, לולאות מעי יכולות לרדת לשק האשכים.", c: [{ s: "EMB", p: 359, q: "normally closes in the first year after birth" }] }
     ]
+  },
+  {
+    id: "spinal", unit: 1, src: "EMB", draft: 1, title: "מערכת העצבים המרכזית: הצינור העצבי וחוט השדרה", pages: "EMB 433–448",
+    concept: {
+      what: "מערכת העצבים המרכזית מתחילה כלוחית עבה של אקטודרם, שמתקפלת לצינור. מהקצה הרחב נוצר המוח, ומהחלק הארוך חוט השדרה.",
+      why: "מומי הצינור העצבי, כמו שדרה שסועה ואננצפליה, הם מהמומים החמורים והשכיחים. אפשר לאבחן אותם לפני הלידה ולמנוע את רובם בחומצה פולית: זה תפקיד ישיר של מיילדת בייעוץ לפני היריון ובמהלכו.",
+      c: [{ s: "EMB", p: 433, q: "a slipper-shaped plate of thickened ectoderm" }, { s: "EMB", p: 447, q: "folic acid (folate) reduces the incidence of NTDs" }]
+    },
+    lesson: [
+      { h: "מלוחית לצינור: הצינור העצבי ושלפוחיות המוח", fig: "vesicles", covers: ["Central Nervous System"], pts: [
+        { t: "מערכת העצבים המרכזית (CNS, central nervous system) מופיעה בתחילת השבוע השלישי כלוחית אקטודרם מעובה בצורת נעל בית: לוחית העצבים (neural plate), מקדימה לקשר הקדמון.", c: [{ s: "EMB", p: 433, q: "a slipper-shaped plate of thickened ectoderm" }] },
+        { t: "שולי הלוחית מתרוממים לקפלי העצבים (neural folds), מתקרבים זה לזה ומתאחים לצינור העצבי (neural tube). האיחוי מתחיל באזור הצוואר וממשיך לכיוון הראש ולכיוון הזנב.", c: [{ s: "EMB", p: 433, q: "Fusion begins in the cervical region" }, { s: "EMB", p: 434, fig: "19.1" }] },
+        { t: "הקצוות הפתוחים הם הנקבוביות העצביות (neuropores), הקדמית והאחורית, והן פתוחות לחלל מי השפיר. הנקבובית הקדמית נסגרת בשלב 18 עד 20 סומיטים (יום 25 להתפתחות), והאחורית כיומיים אחר כך.", c: [{ s: "EMB", p: 433, q: "Final closure of the cranial neuropore occurs" }, { s: "EMB", p: 436, fig: "19.3" }] },
+        { t: "בקצה הראשי יש שלוש הרחבות, שלפוחיות המוח הראשוניות: המוח הקדמי (prosencephalon), המוח התיכון (mesencephalon) והמוח האחורי (rhombencephalon). נוצרים גם שני כיפופים: כיפוף הצוואר וכיפוף הראש.", c: [{ s: "EMB", p: 433, q: "the primary brain vesicles" }] },
+        { t: "בשבוע החמישי המוח הקדמי מתחלק לטלנצפלון (telencephalon), עם שתי ההמיספרות הראשוניות, ולדיאנצפלון (diencephalon), שממנו בולטות שלפוחיות העין. המוח האחורי מתחלק למטנצפלון (metencephalon), שיוצר את הגשר והמוחון, ולמיאלנצפלון (myelencephalon).", c: [{ s: "EMB", p: 434, q: "When the embryo is 5 weeks old, the prosencephalon consists of two parts" }, { s: "EMB", p: 437, fig: "19.5" }] },
+        { t: "חלל חוט השדרה, התעלה המרכזית (central canal), ממשיך לחללי המוח: החדר הרביעי במוח האחורי, החדר השלישי בדיאנצפלון והחדרים הצדדיים בהמיספרות. במוח התיכון החלל צר: אמת המים של סילביוס (aqueduct of Sylvius). החדרים הצדדיים מחוברים לשלישי דרך נקבי מונרו (foramina of Monro).", c: [{ s: "EMB", p: 434, q: "The cavity of the rhombencephalon is the fourth ventricle" }, { s: "EMB", p: 434, q: "aqueduct of Sylvius" }] }
+      ] },
+      { h: "שכבות חוט השדרה והלוחות", covers: ["Spinal Cord", "NEUROEPITHELIAL, MANTLE, AND MARGINAL LAYERS", "BASAL, ALAR, ROOF, AND FLOOR PLATES"], pts: [
+        { t: "דופן הצינור העצבי שזה עתה נסגר בנויה מתאי נוירואפיתל (neuroepithelial cells), שמתחלקים מהר. הם יוצרים את שכבת הנוירואפיתל.", c: [{ s: "EMB", p: 436, q: "The wall of a recently closed neural tube consists of neuroepithelial cells" }] },
+        { t: "אחרי סגירת הצינור, תאי הנוירואפיתל יוצרים נוירובלסטים (neuroblasts), תאי עצב ראשוניים. הם יוצרים את שכבת המעטפת (mantle layer), שתהיה החומר האפור של חוט השדרה.", c: [{ s: "EMB", p: 436, q: "These are the primitive nerve cells, or neuroblasts" }, { s: "EMB", p: 436, q: "The mantle layer later forms the gray matter" }] },
+        { t: "השכבה החיצונית, השכבה השולית (marginal layer), מכילה סיבי עצב. בגלל המיאלין היא נראית לבנה: החומר הלבן.", c: [{ s: "EMB", p: 436, q: "is called the white matter of the spinal cord" }] },
+        { t: "בכל צד יש עיבוי קדמי ועיבוי אחורי. הלוחות הבסיסיים (basal plates) מקדימה הם אזורי התנועה (הקרניים הקדמיות); הלוחות הכנפיים (alar plates) מאחור הם אזורי התחושה. חריץ, הסולקוס לימיטנס (sulcus limitans), מפריד ביניהם.", c: [{ s: "EMB", p: 439, q: "The ventral thickenings, the basal plates" }, { s: "EMB", p: 440, fig: "19.8" }] },
+        { t: "לוחית הגג ולוחית הרצפה (roof and floor plates) באמצע הגב והבטן אינן מכילות נוירובלסטים. הן משמשות מעבר לסיבים מצד לצד.", c: [{ s: "EMB", p: 439, q: "do not contain neuroblasts" }] },
+        { t: "בין הקרניים נוצרת קרן ביניים (intermediate horn) עם תאי העצב של המערכת הסימפתטית. היא קיימת רק בגובה T1 עד T12 ובגובה המותני העליון (L2 או L3).", c: [{ s: "EMB", p: 440, q: "is present only at thoracic (T1–T12) and upper lumbar levels" }] }
+      ] },
+      { h: "תאי עצב, תאי גליה, ציצת העצבים ומיאלין", covers: ["HISTOLOGICAL DIFFERENTIATION", "Nerve Cells", "Glial Cells", "Neural Crest Cells", "Spinal Nerves", "Myelination"], pts: [
+        { t: "נוירובלסטים נוצרים רק מחלוקת תאי נוירואפיתל. הם עוברים משלב עגול, לדו־קוטבי ולרב־קוטבי, עם אקסון ראשוני ודנדריטים ראשוניים. אחרי שנוצרו הם מאבדים את היכולת להתחלק.", c: [{ s: "EMB", p: 440, q: "arise exclusively by division of the neuroepithelial cells" }, { s: "EMB", p: 441, q: "Once neuroblasts form, they lose their ability to divide" }] },
+        { t: "האקסונים מהלוח הבסיסי יוצאים בצד הקדמי של החוט: השורש הקדמי התנועתי (ventral motor root), שמוליך דחפים לשרירים.", c: [{ s: "EMB", p: 441, q: "Known collectively as the ventral motor root of the spinal nerve" }] },
+        { t: "רוב תאי התמיכה, הגליובלסטים (gliablasts), נוצרים אחרי שייצור הנוירובלסטים נפסק. מהם אסטרוציטים, וכנראה גם אוליגודנדרוגליה (oligodendroglia), שיוצרת מיאלין בתוך חוט השדרה. המיקרוגליה (microglia), תאים בולעניים, מגיעה מהמזנכים במחצית השנייה של ההתפתחות. בסוף, תאי הנוירואפיתל הופכים לתאי אפנדימה שמצפים את התעלה המרכזית.", c: [{ s: "EMB", p: 442, q: "The majority of primitive supporting cells, the gliablasts" }, { s: "EMB", p: 442, q: "This highly phagocytic cell type is derived from mesenchyme" }, { s: "EMB", p: 442, fig: "19.11" }] },
+        { t: "תאי ציצת העצבים (neural crest), ממקור אקטודרמי, נודדים הצידה ויוצרים את גנגליוני השורש האחורי. השלוחות המרכזיות שלהם הן השורש האחורי התחושתי, והשלוחות ההיקפיות מצטרפות לעצב השדרה. מהציצה נוצרים גם נוירובלסטים סימפתטיים, תאי שוואן (Schwann), תאי פיגמנט, אודונטובלסטים, קרומי המוח ומזנכים של קשתות הלוע.", c: [{ s: "EMB", p: 443, q: "give rise to sensory ganglia (dorsal root ganglia)" }, { s: "EMB", p: 443, q: "cells of the neural crest differentiate into sympathetic neuroblasts" }] },
+        { t: "סיבי התנועה מופיעים בשבוע הרביעי. השורש הקדמי והאחורי מתחברים לעצב שדרה, שמתפצל מיד לענף אחורי (שרירי הגב, מפרקי החוליות ועור הגב) ולענף קדמי (הגפיים ודופן הגוף הקדמית, והמקלעות הגדולים).", c: [{ s: "EMB", p: 443, q: "Motor nerve fibers begin to appear in the fourth week" }, { s: "EMB", p: 443, q: "Almost immediately, spinal nerves divide into dorsal and ventral primary rami" }] },
+        { t: "תאי שוואן, מציצת העצבים, יוצרים מיאלין סביב העצבים ההיקפיים. בחוט השדרה המיאלין נוצר מאוליגודנדרוגליה. היווצרות המיאלין מתחילה בחודש הרביעי; חלק מסיבי התנועה היורדים מהמוח מקבלים מיאלין רק בשנה הראשונה אחרי הלידה. מסלולים מקבלים מיאלין בערך כשהם מתחילים לתפקד.", c: [{ s: "EMB", p: 443, q: "Schwann cells myelinate the peripheral nerves" }, { s: "EMB", p: 443, q: "do not become myelinated until the first year of postnatal life" }, { s: "EMB", p: 444, fig: "19.12" }] }
+      ] },
+      { h: "מיקום חוט השדרה ובקרתו המולקולרית", fig: "cordlevel", covers: ["POSITIONAL CHANGES OF THE CORD", "Molecular Regulation of Spinal Cord Development"], pts: [
+        { t: "בחודש השלישי חוט השדרה לאורך כל העובר. עמוד השדרה והדורה (dura) מתארכים מהר יותר, ולכן קצה החוט עולה. בלידה הוא בגובה החוליה המותנית השלישית (L3).", c: [{ s: "EMB", p: 444, q: "At birth, this end is at the level of the third lumbar vertebra" }, { s: "EMB", p: 445, fig: "19.13" }] },
+        { t: "במבוגר החוט מסתיים בגובה L2 עד L3, ושק הדורה והחלל התת־עכבישי נמשכים עד S2. מתחת לקצה: חוט הקצה (filum terminale) וזנב הסוס (cauda equina). לכן בניקור מותני (lumbar puncture) מחדירים את המחט בגובה מותני נמוך, מתחת לקצה החוט.", c: [{ s: "EMB", p: 444, q: "In the adult, the spinal cord terminates at the level of L2 to L3" }, { s: "EMB", p: 444, q: "the needle is inserted at the lower lumbar level" }] },
+        { t: "בקרה מולקולרית: SHH (sonic hedgehog) מהמיתר הופך את הצד הקדמי של הצינור ל\"בטני\" ומשרה את לוחית הרצפה ותאי התנועה בלוח הבסיסי. BMP4 ו־BMP7 מהאקטודרם שליד הלוחית שומרים על PAX3 ו־PAX7 בחצי האחורי, שם ייווצרו תאי התחושה. PAX3 ו־PAX7 נדרשים ליצירת ציצת העצבים.", c: [{ s: "EMB", p: 444, q: "Thus, SHH ventralizes the neural tube" }, { s: "EMB", p: 445, q: "These two genes are required for formation of neural crest cells" }, { s: "EMB", p: 446, fig: "19.14" }] }
+      ] },
+      { h: "מומי הצינור העצבי", fig: "ntd", covers: ["Neural Tube Defects"], pts: [
+        { t: "רוב מומי חוט השדרה נובעים מסגירה לא תקינה של קפלי העצבים בשבועות השלישי והרביעי להתפתחות. מומי הצינור העצבי (NTDs, neural tube defects) יכולים לערב את קרומי המוח, החוליות, השרירים והעור.", c: [{ s: "EMB", p: 445, q: "Most defects of the spinal cord result from abnormal closure of the neural folds" }] },
+        { t: "מומים חמורים מופיעים בכ־1 ל־1000 לידות. השכיחות משתנה בין אוכלוסיות, ועד 1 ל־100 באזורים כמו צפון סין.", c: [{ s: "EMB", p: 446, q: "occur in approximately 1 in 1000 births" }] },
+        { t: "שדרה שסועה (spina bifida) היא שם כללי למומים באזור עמוד השדרה: פיצול קשתות החוליות, עם או בלי מעורבות של רקמת עצב.", c: [{ s: "EMB", p: 446, q: "Spina bifida is a general term for NTDs affecting the spinal region" }] },
+        { t: "שדרה שסועה סמויה (spina bifida occulta): פגם בקשתות החוליות, מכוסה בעור, בדרך כלל בלי רקמת עצב. באזור L4 עד S1, ולרוב מסומן בכתם שיער. נמצא בכ־10% מאנשים בריאים.", c: [{ s: "EMB", p: 446, q: "Spina bifida occulta is a defect in the vertebral arches that is covered by skin" }, { s: "EMB", p: 446, q: "affects about 10% of otherwise normal people" }] },
+        { t: "שדרה שסועה ציסטית (spina bifida cystica): רקמת עצב או קרומים בולטים דרך החוליות והעור בשק. רובם באזור המותני־עצה וגורמים לחסר נוירולוגי, אבל בדרך כלל לא למוגבלות שכלית. מנינגוצלה (meningocele): רק קרומים ונוזל. מנינגומיאלוצלה (meningomyelocele): גם רקמת עצב. רקיסכיזיס (rachischisis): הקפלים לא התרוממו כלל.", c: [{ s: "EMB", p: 446, q: "Spina bifida cystica is a severe NTD" }, { s: "EMB", p: 447, q: "spina bifida with meningomyelocele" }, { s: "EMB", p: 447, fig: "19.15" }] },
+        { t: "כמעט בכל מקרה של שדרה שסועה ציסטית מתפתח הידרוצפלוס (hydrocephalus): החוט קשור לעמוד השדרה, וכשהעמוד מתארך הוא מושך את המוחון לתוך הנקב הגדול ועוצר את זרימת נוזל המוח והשדרה.", c: [{ s: "EMB", p: 447, q: "Hydrocephaly develops in virtually every case of spina bifida cystica" }] },
+        { t: "אבחון לפני הלידה: אולטרסאונד ו־AFP (alpha-fetoprotein) בדם האם ובמי השפיר. לפי הספר, החוליה נראית עד שבוע 12 להיריון. הספר מתאר ניתוח ברחם בשבוע 28 בערך, עם תוצאות ראשוניות טובות (נתוני 2004).", c: [{ s: "EMB", p: 447, q: "Spina bifida cystica can be diagnosed prenatally by ultrasound" }, { s: "EMB", p: 447, q: "A new treatment for the defect is to perform surgery in utero" }] },
+        { t: "גורמים: היפרתרמיה, חומצה ולפרואית (valproic acid), עודף ויטמין A ועוד טרטוגנים רבים. רוב המומים רב־גורמיים, והסיכון עולה משמעותית אחרי ילד פגוע אחד.", c: [{ s: "EMB", p: 447, q: "Hyperthermia, valproic acid, and hypervitaminosis A produce NTDs" }] },
+        { t: "מניעה: חומצה פולית (folate) מפחיתה מומי צינור עצבי עד 70%, אם נוטלים 400 מיקרוגרם ביום מחודשיים לפני ההתעברות ולאורך כל ההיריון.", c: [{ s: "EMB", p: 447, q: "folic acid (folate) reduces the incidence of NTDs" }] }
+      ] }
+    ],
+    quiz: [
+      { sec: "מלוחית לצינור: הצינור העצבי ושלפוחיות המוח", q: "מתי נסגרת הנקבובית העצבית הקדמית?", o: ["ביום 25 להתפתחות (18 עד 20 סומיטים)", "ביום 14", "בשבוע השמיני", "בחודש הרביעי"], a: 0,
+        e: "הנקבובית הקדמית נסגרת ביום 25, והאחורית כיומיים אחר כך.", c: [{ s: "EMB", p: 433, q: "Final closure of the cranial neuropore occurs" }] },
+      { sec: "שכבות חוט השדרה והלוחות", q: "איזה לוח בחוט השדרה מכיל את תאי התנועה?", o: ["הלוח הבסיסי", "הלוח הכנפי", "לוחית הגג", "לוחית הרצפה"], a: 0,
+        e: "הלוחות הבסיסיים מקדימה הם אזורי התנועה; הלוחות הכנפיים מאחור הם אזורי התחושה.", c: [{ s: "EMB", p: 439, q: "The ventral thickenings, the basal plates" }] },
+      { sec: "תאי עצב, תאי גליה, ציצת העצבים ומיאלין", q: "מי יוצר מיאלין סביב עצבים היקפיים?", o: ["תאי שוואן", "אוליגודנדרוגליה", "מיקרוגליה", "תאי אפנדימה"], a: 0,
+        e: "תאי שוואן, מציצת העצבים, יוצרים מיאלין בעצבים ההיקפיים. בחוט השדרה: אוליגודנדרוגליה.", c: [{ s: "EMB", p: 443, q: "Schwann cells myelinate the peripheral nerves" }] },
+      { sec: "מיקום חוט השדרה ובקרתו המולקולרית", q: "באיזה גובה נמצא קצה חוט השדרה בלידה?", o: ["החוליה המותנית השלישית (L3)", "החוליה החזית הראשונה", "עצם העצה S2", "עצם הזנב"], a: 0,
+        e: "בגלל שעמוד השדרה גדל מהר יותר, קצה החוט עולה. בלידה הוא ב־L3, ובמבוגר ב־L2 עד L3.", c: [{ s: "EMB", p: 444, q: "At birth, this end is at the level of the third lumbar vertebra" }] },
+      { sec: "מומי הצינור העצבי", q: "לפי הספר, כמה חומצה פולית מומלץ ליטול, וממתי?", o: ["400 מיקרוגרם ביום, מחודשיים לפני ההתעברות ולאורך ההיריון", "4 מיקרוגרם ביום מהשבוע ה־20", "400 מיקרוגרם רק בשליש השלישי", "אין השפעה מוכחת"], a: 0,
+        e: "400 מיקרוגרם ביום מחודשיים לפני ההתעברות מפחיתים מומי צינור עצבי עד 70%.", c: [{ s: "EMB", p: 447, q: "folic acid (folate) reduces the incidence of NTDs" }] },
+      { sec: "מומי הצינור העצבי", q: "מה מאפיין שדרה שסועה סמויה?", o: ["פגם בקשתות החוליות מכוסה בעור, לרוב עם כתם שיער", "שק עם רקמת עצב חשופה", "היעדר כיפת הגולגולת", "הידרוצפלוס תמיד"], a: 0,
+        e: "בשדרה שסועה סמויה הפגם מכוסה בעור ובדרך כלל אין מעורבות של רקמת עצב. נמצא בכ־10% מהאנשים.", c: [{ s: "EMB", p: 446, q: "Spina bifida occulta is a defect in the vertebral arches that is covered by skin" }] },
+      { sec: "מומי הצינור העצבי", q: "למה כמעט כל מקרה של שדרה שסועה ציסטית מלווה בהידרוצפלוס?", o: ["החוט הקשור מושך את המוחון לנקב הגדול וחוסם את זרימת הנוזל", "עודף ייצור נוזל במקלעת", "זיהום", "היעדר החדר הרביעי"], a: 0,
+        e: "עמוד השדרה מתארך, החוט הקשור מושך את המוחון לנקב הגדול, וזרימת נוזל המוח והשדרה נחסמת.", c: [{ s: "EMB", p: 447, q: "Hydrocephaly develops in virtually every case of spina bifida cystica" }] }
+    ]
+  },
+  {
+    id: "brain", unit: 1, src: "EMB", draft: 1, title: "התפתחות המוח", pages: "EMB 448–466",
+    concept: {
+      what: "שלוש שלפוחיות המוח הופכות לחמישה אזורים: המוח האחורי (גזע המוח התחתון, הגשר והמוחון), המוח התיכון, והמוח הקדמי (התלמוס, ההיפותלמוס, בלוטת יותרת המוח וההמיספרות).",
+      why: "הבנת המבנה עוזרת להבין מומי מוח שמתגלים באולטרסאונד, ולמה ההמיספרות, הקמטים והמוחון ממשיכים להתפתח עד הלידה ואחריה.",
+      c: [{ s: "EMB", p: 448, q: "Distinct basal and alar plates" }, { s: "EMB", p: 460, q: "During the final part of fetal life" }]
+    },
+    lesson: [
+      { h: "המוח האחורי והמוחון", covers: ["Brain", "RHOMBENCEPHALON: HINDBRAIN", "Myelencephalon", "Metencephalon", "Cerebellum"], pts: [
+        { t: "במוח האחורי ובמוח התיכון יש לוחות בסיסיים (תנועה) ולוחות כנפיים (תחושה), כמו בחוט השדרה. במוח הקדמי הלוחות הכנפיים מודגשים והבסיסיים נסוגים.", c: [{ s: "EMB", p: 448, q: "Distinct basal and alar plates" }] },
+        { t: "המיאלנצפלון יוצר את המוח המוארך (medulla oblongata). הלוח הבסיסי שלו מכיל גרעיני תנועה, למשל של העצב ההיפוגלוסי (XII) לשרירי הלשון ושל עצבים IX, X ו־XI לשרירי קשתות הלוע. הלוח הכנפי מכיל גרעיני תחושה, למשל לטעם.", c: [{ s: "EMB", p: 448, q: "The myelencephalon is a brain vesicle that gives rise to the medulla oblongata" }, { s: "EMB", p: 449, q: "it includes neurons of the hypoglossal nerve" }, { s: "EMB", p: 450, fig: "19.18" }] },
+        { t: "לוחית הגג של המיאלנצפלון היא שכבת אפנדימה מכוסה במזנכים עשירי כלי דם (הפיה, pia mater). יחד הן הטלה כורואידאה (tela choroidea), וממנה בולטת המקלעת הכורואידית (choroid plexus), שמייצרת את נוזל המוח והשדרה.", c: [{ s: "EMB", p: 451, q: "These tuftlike invaginations form the choroid plexus" }] },
+        { t: "במטנצפלון נוצרים שני מבנים חדשים: המוחון (cerebellum), מרכז תיאום של יציבה ותנועה, והגשר (pons), מסלול הסיבים בין חוט השדרה לקליפת המוח ולקליפת המוחון. בלוח הבסיסי שלו גרעיני העצבים VI, V ו־VII.", c: [{ s: "EMB", p: 451, q: "a coordination center for posture and movement" }, { s: "EMB", p: 452, q: "Hence this portion of the metencephalon is known as the pons" }] },
+        { t: "החלקים הצדדיים־אחוריים של הלוחות הכנפיים יוצרים את השפתיים הרומבואידיות (rhombic lips), שנדחסות ללוחית המוחון. בשבוע 12 רואים בה ורמיס (vermis) באמצע ושתי המיספרות.", c: [{ s: "EMB", p: 452, q: "In a 12-week embryo, this plate shows a small midline portion, the vermis" }, { s: "EMB", p: 451, fig: "19.20" }] },
+        { t: "תאים מהנוירואפיתל נודדים לפני המוחון ויוצרים את השכבה הגרגירית החיצונית, שממשיכה להתחלק. בחודש השישי היא יוצרת תאים שנודדים פנימה אל תאי פורקינייה (Purkinje) והופכים לתאי גרגיר. קליפת המוחון מגיעה לגודלה הסופי אחרי הלידה; הגרעינים העמוקים מגיעים למקומם לפני הלידה.", c: [{ s: "EMB", p: 452, q: "In the sixth month of development, the external granular layer" }, { s: "EMB", p: 452, q: "reaches its definitive size after birth" }, { s: "EMB", p: 453, fig: "19.21" }] }
+      ] },
+      { h: "המוח התיכון", covers: ["MESENCEPHALON: MIDBRAIN"], pts: [
+        { t: "בלוח הבסיסי של המוח התיכון גרעיני העצבים III ו־IV, לשרירי העין, וגרעין אדינגר־וסטפאל (Edinger-Westphal), לשריר מכווץ האישון.", c: [{ s: "EMB", p: 454, q: "which innervates the sphincter pupillary muscle" }, { s: "EMB", p: 454, fig: "19.23" }] },
+        { t: "השכבה השולית של הלוח הבסיסי יוצרת את רגלי המוח (crus cerebri), מסלול הסיבים היורדים מקליפת המוח.", c: [{ s: "EMB", p: 454, q: "forms the crus cerebri" }] },
+        { t: "הלוחות הכנפיים יוצרים גבעות קדמיות ואחוריות (colliculi). האחוריות: תחנות ממסר לרפלקסים של שמיעה. הקדמיות: מרכזי רפלקס של ראייה.", c: [{ s: "EMB", p: 454, q: "The posterior colliculi serve as synaptic relay stations for auditory reflexes" }] }
+      ] },
+      { h: "הדיאנצפלון ובלוטת יותרת המוח", fig: "pituitary", covers: ["PROSENCEPHALON: FOREBRAIN", "Diencephalon", "Hypophyseal Defects"], pts: [
+        { t: "המוח הקדמי כולל את הטלנצפלון, שיוצר את ההמיספרות, ואת הדיאנצפלון, שיוצר את גביע העין וגבעולה, את בלוטת יותרת המוח, התלמוס, ההיפותלמוס והאפיפיזה.", c: [{ s: "EMB", p: 454, q: "which forms the optic cup and stalk, pituitary, thalamus, hypothalamus, and epiphysis" }] },
+        { t: "לוחית הגג של הדיאנצפלון יוצרת את המקלעת הכורואידית של החדר השלישי. החלק האחורי שלה הופך לגוף האצטרובל (pineal body, epiphysis), שמתחיל לבלוט בשבוע השביעי. דרכו אור וחושך משפיעים על מקצבים הורמונליים והתנהגותיים.", c: [{ s: "EMB", p: 455, q: "The most caudal part of the roof plate develops into the pineal body" }, { s: "EMB", p: 455, q: "serves as a channel through which light and darkness affect" }] },
+        { t: "חריץ ההיפותלמוס מחלק את הלוח הכנפי לתלמוס (thalamus) למעלה ולהיפותלמוס (hypothalamus) למטה. ההיפותלמוס מווסת תפקודים כמו שינה, עיכול, חום גוף והתנהגות רגשית.", c: [{ s: "EMB", p: 455, q: "divides the plate into a dorsal and a ventral region, the thalamus and hypothalamus" }, { s: "EMB", p: 455, q: "regulate the visceral functions, including sleep, digestion" }] },
+        { t: "בלוטת יותרת המוח (hypophysis, pituitary gland) נוצרת משני מקורות שונים: כיס רטקה (Rathke's pouch), בליטה אקטודרמית מתקרת חלל הפה, והאינפונדיבולום (infundibulum), שלוחה כלפי מטה של הדיאנצפלון.", c: [{ s: "EMB", p: 455, q: "develops from two completely different parts" }, { s: "EMB", p: 457, fig: "19.26" }] },
+        { t: "כיס רטקה מופיע בשבוע השלישי בערך, ועד סוף החודש השני מאבד את הקשר לחלל הפה. הדופן הקדמית שלו יוצרת את האונה הקדמית (adenohypophysis) ואת ה־pars tuberalis; הדופן האחורית את ה־pars intermedia. האינפונדיבולום יוצר את הגבעול ואת האונה האחורית (neurohypophysis), עם תאי גליה וסיבים מההיפותלמוס.", c: [{ s: "EMB", p: 456, q: "By the end of the second month it loses its connection with the oral cavity" }, { s: "EMB", p: 457, q: "The infundibulum gives rise to the stalk and the pars nervosa" }] },
+        { t: "מומים: שארית של כיס רטקה בתקרת הלוע: יותרת מוח לועית (pharyngeal hypophysis). קרניופרינגיומה (craniopharyngioma) מתפתחת משאריות כיס רטקה, בדרך כלל מעל הסלה טורקיקה, ועלולה לגרום להידרוצפלוס ולהפרעה בתפקוד יותרת המוח (למשל סוכרת תפלה, עיכוב גדילה).", c: [{ s: "EMB", p: 458, q: "Craniopharyngiomas arise from remnants of Rathke's pouch" }] }
+      ] },
+      { h: "הטלנצפלון: ההמיספרות וקליפת המוח", covers: ["Telencephalon"], pts: [
+        { t: "הטלנצפלון כולל שתי המיספרות ואת הלמינה טרמינליס (lamina terminalis) באמצע. ההמיספרות מופיעות בתחילת השבוע החמישי.", c: [{ s: "EMB", p: 458, q: "The cerebral hemispheres arise at the beginning of the fifth week" }] },
+        { t: "באמצע החודש השני בסיס ההמיספרה גדל ובולט לחדר הצדדי: הגוף המפוספס (corpus striatum). סיבים מהקליפה ואליה עוברים דרכו ומחלקים אותו לגרעין הזנבי ולגרעין העדשתי. צרור הסיבים הוא הקופסית הפנימית (internal capsule).", c: [{ s: "EMB", p: 458, q: "is therefore known as the corpus striatum" }, { s: "EMB", p: 458, q: "The fiber bundle thus formed is known as the internal capsule" }] },
+        { t: "במקום שבו דופן ההמיספרה מחוברת לגג הדיאנצפלון היא נשארת דקה ויוצרת מקלעת כורואידית. מעליה הדופן מתעבה להיפוקמפוס (hippocampus).", c: [{ s: "EMB", p: 458, q: "forming the hippocampus" }] },
+        { t: "ההמיספרות גדלות קדימה, למעלה ולמטה ויוצרות את אונות המצח, הרקה והעורף. האזור ביניהן שוקע, האינסולה (insula), ובלידה כמעט מכוסה. בסוף ההיריון פני ההמיספרות גדלים מהר ונוצרים קפלים (gyri) וחריצים (sulci).", c: [{ s: "EMB", p: 459, q: "results in the formation of frontal, temporal, and occipital lobes" }, { s: "EMB", p: 460, q: "During the final part of fetal life" }, { s: "EMB", p: 460, fig: "19.28" }] },
+        { t: "בקליפה החדשה (neopallium) נוירובלסטים נודדים בגלים אל מתחת לפיה. כל גל חדש עובר דרך השכבות הקודמות, ולכן התאים המוקדמים עמוקים והמאוחרים שטחיים. בלידה לקליפה מראה שכבתי.", c: [{ s: "EMB", p: 460, q: "Hence the early-formed neuroblasts obtain a deep position in the cortex" }] },
+        { t: "מערכת הריח: יחסי גומלין בין תאי ציצת העצבים לאקטודרם יוצרים את הפלקודות של האף, ובין אותם תאים לרצפת הטלנצפלון את בולבוסי הריח. עד השבוע השביעי הקשרים ביניהם מבוססים.", c: [{ s: "EMB", p: 460, q: "By the seventh week, these contacts are well established" }] },
+        { t: "קומיסורות (commissures) מחברות בין ההמיספרות, רובן דרך הלמינה טרמינליס: הקומיסורה הקדמית, קומיסורת ההיפוקמפוס, והחשובה ביותר, הגוף המיוזע (corpus callosum), שמופיע בשבוע העשירי. עוד שלוש: הקומיסורה האחורית, קומיסורת ההבנולה, ומצלבת הראייה (optic chiasma).", c: [{ s: "EMB", p: 461, q: "The most important commissure is the corpus callosum" }, { s: "EMB", p: 462, fig: "19.30" }] }
+      ] },
+      { h: "בקרה מולקולרית של התפתחות המוח", covers: ["Molecular Regulation of Brain Development"], pts: [
+        { t: "המוח האחורי מחולק לשמונה מקטעים, רומבומרים (rhombomeres). גני HOX, שמתבטאים בדגמים חופפים, קובעים את זהות כל רומבומר.", c: [{ s: "EMB", p: 462, q: "The hindbrain has eight segments, the rhombomeres" }, { s: "EMB", p: 463, fig: "19.31" }] },
+        { t: "חומצה רטינואית (retinoic acid) מווסתת את ביטוי HOX. עודף מזיז את הביטוי קדימה, ורומבומרים קדמיים מתמיינים כאחוריים. חסר גורם למוח אחורי קטן.", c: [{ s: "EMB", p: 463, q: "excess retinoic acid shifts HOX gene expression anteriorly" }] },
+        { t: "במוח הקדמי והתיכון פועלים גנים אחרים: LIM1 ו־OTX2 מסמנים את האזורים, ואחר כך OTX1, EMX1 ו־EMX2.", c: [{ s: "EMB", p: 464, q: "LIM1, expressed in the prechordal plate, and OTX2" }] },
+        { t: "שני מרכזי ארגון מפרישים FGF-8: הרכס העצבי הקדמי (ANR, anterior neural ridge), שמשרה BF1 לוויסות הטלנצפלון, והאיסתמוס (isthmus) בין המוח התיכון לאחורי, שמשרה EN1 ו־EN2 ו־WNT1 להתפתחות המוחון וגג המוח התיכון.", c: [{ s: "EMB", p: 464, q: "fibroblast growth factor-8 (FGF-8) is the key signaling molecule" }, { s: "EMB", p: 464, q: "EN2 is involved only in cerebellar development" }] },
+        { t: "גם במוח SHH מכוון את הצד הבטני ומשרה NKX2.1 להתפתחות ההיפותלמוס. האות של SHH דורש קשירה של כולסטרול. BMP4 ו־BMP7 מכוונים את הצד הגבי.", c: [{ s: "EMB", p: 466, q: "its association with cholesterol assists in its distribution" }, { s: "EMB", p: 466, q: "Dorsal (lateral) patterning of the neural tube is controlled by" }] }
+      ] }
+    ],
+    quiz: [
+      { sec: "המוח האחורי והמוחון", q: "מה מייצר את נוזל המוח והשדרה?", o: ["המקלעת הכורואידית", "תאי פורקינייה", "גוף האצטרובל", "הגוף המפוספס"], a: 0,
+        e: "המקלעת הכורואידית, שבולטת לחדרים מלוחית הגג, מייצרת את נוזל המוח והשדרה.", c: [{ s: "EMB", p: 451, q: "These tuftlike invaginations form the choroid plexus" }] },
+      { sec: "המוח האחורי והמוחון", q: "מתי קליפת המוחון מגיעה לגודלה הסופי?", o: ["אחרי הלידה", "בשבוע 12", "בחודש השישי", "בשבוע 33"], a: 0,
+        e: "השכבה הגרגירית החיצונית ממשיכה לייצר תאים, וקליפת המוחון מגיעה לגודלה הסופי אחרי הלידה.", c: [{ s: "EMB", p: 452, q: "reaches its definitive size after birth" }] },
+      { sec: "הדיאנצפלון ובלוטת יותרת המוח", q: "מאילו שני מקורות נוצרת בלוטת יותרת המוח?", o: ["כיס רטקה מחלל הפה והאינפונדיבולום מהדיאנצפלון", "המוח התיכון והמוחון", "ציצת העצבים והמיתר", "הטלנצפלון והלוע"], a: 0,
+        e: "כיס רטקה יוצר את האונה הקדמית; האינפונדיבולום את הגבעול והאונה האחורית.", c: [{ s: "EMB", p: 455, q: "develops from two completely different parts" }] },
+      { sec: "הטלנצפלון: ההמיספרות וקליפת המוח", q: "מתי מופיע הגוף המיוזע?", o: ["בשבוע העשירי", "בשבוע הרביעי", "בחודש השביעי", "אחרי הלידה"], a: 0,
+        e: "הגוף המיוזע, הקומיסורה החשובה ביותר, מופיע בשבוע העשירי.", c: [{ s: "EMB", p: 461, q: "The most important commissure is the corpus callosum" }] },
+      { sec: "הטלנצפלון: ההמיספרות וקליפת המוח", q: "איפה נמצאים תאי הקליפה שנוצרו ראשונים?", o: ["בשכבות העמוקות", "בשכבה השטחית", "במוחון", "בחדרים"], a: 0,
+        e: "כל גל של נוירובלסטים עובר דרך השכבות הקודמות, ולכן הראשונים נשארים עמוק.", c: [{ s: "EMB", p: 460, q: "Hence the early-formed neuroblasts obtain a deep position in the cortex" }] },
+      { sec: "בקרה מולקולרית של התפתחות המוח", q: "מה קורה בעודף חומצה רטינואית?", o: ["ביטוי HOX זז קדימה, ורומבומרים קדמיים מתמיינים כאחוריים", "המוח האחורי קטן", "אין השפעה", "ההמיספרות גדלות"], a: 0,
+        e: "עודף מזיז את הביטוי קדימה; חסר גורם למוח אחורי קטן.", c: [{ s: "EMB", p: 463, q: "excess retinoic acid shifts HOX gene expression anteriorly" }] }
+    ]
+  },
+  {
+    id: "cnsdef", unit: 1, src: "EMB", draft: 1, title: "מומי מוח, עצבי הגולגולת והמערכת האוטונומית", pages: "EMB 466–480",
+    concept: {
+      what: "מומים בגולגולת ובמוח: מאננצפליה והידרוצפלוס ועד מיקרוצפליה. אחר כך מקורם של עצבי הגולגולת, המערכת הסימפתטית והפאראסימפתטית, ובלוטת יותרת הכליה.",
+      why: "חלק מהמומים מתגלים באולטרסאונד (למשל אננצפליה וריבוי מי שפיר, הידרוצפלוס), וחלקם קשורים לגורמים שמיילדת עוסקת בהם: חומצה פולית, אלכוהול, זיהומים וחום גבוה. מחלת הירשפרונג מתבטאת ביילוד.",
+      c: [{ s: "EMB", p: 468, q: "the last 2 months of pregnancy are characterized by hydramnios" }, { s: "EMB", p: 471, q: "The leading cause of mental retardation is, however, maternal alcohol abuse" }]
+    },
+    lesson: [
+      { h: "מומי מוח וגולגולת", fig: "cranialdef", covers: ["Cranial Defects"], pts: [
+        { t: "הולופרוזנצפליה (HPE, holoprosencephaly): אובדן מבני קו האמצע גורם למומי מוח ופנים. במקרה החמור החדרים הצדדיים מתאחדים לשלפוחית אחת, העיניים מאוחות ויש חלל אף אחד. במקרה הקל ביותר הסימן היחיד עשוי להיות חותכת מרכזית אחת.", c: [{ s: "EMB", p: 466, q: "Holoprosencephaly (HPE) refers to a spectrum of abnormalities" }, { s: "EMB", p: 467, q: "the presence of a single central incisor" }, { s: "EMB", p: 467, fig: "19.35" }] },
+        { t: "HPE מופיעה ב־1 ל־15,000 לידות חי, אבל ב־1 ל־250 הריונות שמסתיימים בהפלה מוקדמת. גורמים: מוטציות ב־SHH, תסמונת סמית־למלי־אופיץ (Smith-Lemli-Opitz) עקב פגם בייצור כולסטרול (5% מהילדים עם HPE), מוטציות נוספות, ושימוש לרעה באלכוהול, שהורג תאי קו אמצע בשלבים מוקדמים.", c: [{ s: "EMB", p: 467, q: "HPE occurs in 1 in 15,000 live births" }, { s: "EMB", p: 467, q: "Yet another cause of holoprosencephaly is alcohol abuse" }] },
+        { t: "סכיזנצפליה (schizencephaly), הפרעה נדירה: סדקים גדולים בהמיספרות. חלק מהמקרים קשורים למוטציות ב־EMX2.", c: [{ s: "EMB", p: 468, q: "Schizencephaly is a rare disorder" }] },
+        { t: "מנינגוצלה (meningocele), מנינגואנצפלוצלה ומנינגוהידרואנצפלוצלה נגרמות מפגם בהתגרמות עצמות הגולגולת, לרוב בעצם העורף. בפתח קטן בולטים רק הקרומים; בפתח גדול גם חלק מהמוח ואפילו מהחדר. שכיחות: 1 ל־2000 לידות.", c: [{ s: "EMB", p: 468, q: "are all caused by an ossification defect in the bones of the skull" }, { s: "EMB", p: 468, q: "These defects occur in 1/2000 births" }, { s: "EMB", p: 469, fig: "19.37" }] },
+        { t: "באקסנצפליה (exencephaly) החלק הראשי של הצינור העצבי לא נסגר, כיפת הגולגולת לא נוצרת והמוח חשוף ומתנוון. זו אננצפליה (anencephaly), אף שגזע המוח נשאר. העובר אינו בולע, ולכן בחודשיים האחרונים יש ריבוי מי שפיר (hydramnios).", c: [{ s: "EMB", p: 468, q: "Exencephaly is characterized by failure of the cephalic part of the neural tube to close" }, { s: "EMB", p: 468, q: "the last 2 months of pregnancy are characterized by hydramnios" }, { s: "EMB", p: 470, fig: "19.38" }] },
+        { t: "אננצפליה שכיחה (1 ל־1500), פי 4 יותר בבנות. כמו בשדרה שסועה, עד 70% מהמקרים ניתנים למניעה ב־400 מיקרוגרם חומצה פולית ביום לפני ההיריון ובמהלכו.", c: [{ s: "EMB", p: 468, q: "Anencephaly is a common abnormality (1/1500)" }] },
+        { t: "הידרוצפלוס (hydrocephalus): הצטברות לא תקינה של נוזל המוח והשדרה בחדרים. ביילוד לרוב בגלל חסימה של אמת המים של סילביוס (aqueductal stenosis). הנוזל מצטבר בחדרים הצדדיים, ומכיוון שתפרי הגולגולת עוד לא התאחו, הראש מתרחב.", c: [{ s: "EMB", p: 468, q: "Hydrocephalus is characterized by an abnormal accumulation of cerebrospinal fluid" }, { s: "EMB", p: 469, q: "Since the cranial sutures have not yet fused" }] },
+        { t: "מום ארנולד־קיארי (Arnold-Chiari malformation): תזוזה של מבני המוחון כלפי מטה דרך הנקב הגדול. מופיע כמעט בכל מקרה של שדרה שסועה ציסטית, לרוב עם הידרוצפלוס.", c: [{ s: "EMB", p: 469, q: "The Arnold-Chiari malformation is caudal displacement" }] },
+        { t: "מיקרוצפליה (microcephaly): כיפת גולגולת קטנה מהרגיל, כי גודלה תלוי בגדילת המוח. הסיבות: גנטיות (רצסיבית) או פגיעה לפני הלידה (זיהום, תרופות, טרטוגנים). התפתחות שכלית לקויה ביותר ממחצית המקרים.", c: [{ s: "EMB", p: 469, q: "Microcephaly describes a cranial vault that is smaller than normal" }, { s: "EMB", p: 471, q: "Impaired mental development occurs in more than half of cases" }] },
+        { t: "גורמים נוספים: טוקסופלסמוזיס (toxoplasmosis) בעובר עלול לגרום להסתיידויות במוח, מוגבלות שכלית, הידרוצפלוס או מיקרוצפליה. קרינה בשלבים מוקדמים עלולה לגרום למיקרוצפליה. היפרתרמיה מזיהום של האם או מסאונה עלולה לגרום לשדרה שסועה ולאקסנצפליה.", c: [{ s: "EMB", p: 471, q: "Fetal infection by toxoplasmosis may result in cerebral calcification" }, { s: "EMB", p: 471, q: "Hyperthermia produced by maternal infection or by sauna baths" }] },
+        { t: "מומים רבים כמעט אינם נראים מבחוץ: היעדר הגוף המיוזע או המוחון עלול לגרום רק להפרעה קלה. מוגבלות שכלית חמורה עשויה להופיע בלי מום נראה. סיבות: גנטיות (תסמונת דאון, קליינפלטר) או טרטוגנים, כולל זיהומים (אדמת, CMV, טוקסופלסמוזיס). לפי הספר, הסיבה המובילה היא שימוש לרעה באלכוהול אצל האם.", c: [{ s: "EMB", p: 471, q: "the corpus callosum may be partially or completely absent" }, { s: "EMB", p: 471, q: "The leading cause of mental retardation is, however, maternal alcohol abuse" }] }
+      ] },
+      { h: "עצבי הגולגולת", covers: ["Cranial Nerves"], pts: [
+        { t: "עד השבוע הרביעי קיימים גרעינים לכל 12 עצבי הגולגולת. כולם פרט לעצב הריח (I) ועצב הראייה (II) יוצאים מגזע המוח, ומהם רק עצב III יוצא מחוץ לאזור המוח האחורי.", c: [{ s: "EMB", p: 472, q: "By the fourth week of development, nuclei for all 12 cranial nerves are present" }] },
+        { t: "הרומבומרים יוצרים את גרעיני התנועה של העצבים IV, V, VI, VII, IX, X, XI ו־XII. גרעיני התנועה בתוך גזע המוח והגנגליונים התחושתיים מחוצה לו, כמו בעצבי השדרה.", c: [{ s: "EMB", p: 472, q: "These rhombomeres give rise to motor nuclei of cranial nerves" }, { s: "EMB", p: 472, fig: "19.41" }] },
+        { t: "הגנגליונים התחושתיים נוצרים מפלקודות אקטודרמיות (האף, האוזן וארבע פלקודות אפיברנכיאליות) ומתאי ציצת העצבים. הגנגליונים הפאראסימפתטיים מציצת העצבים, והסיבים שלהם עוברים בעצבים III, VII, IX ו־X.", c: [{ s: "EMB", p: 472, q: "Cranial nerve sensory ganglia originate from ectodermal placodes and neural crest cells" }, { s: "EMB", p: 473, tab: "19.1" }, { s: "EMB", p: 475, tab: "19.2" }] }
+      ] },
+      { h: "המערכת הסימפתטית ובלוטת יותרת הכליה", fig: "adrenal", covers: ["Autonomic Nervous System", "SYMPATHETIC NERVOUS SYSTEM", "to Ganglia of the Cranial Nerves", "Suprarenal Gland"], pts: [
+        { t: "המערכת האוטונומית מתחלקת לסימפתטית, באזור החזה והמותניים, ולפאראסימפתטית, באזור הראש והעצה.", c: [{ s: "EMB", p: 474, q: "a sympathetic portion in the thoracolumbar region" }] },
+        { t: "בשבוע החמישי תאי ציצת העצבים מאזור החזה נודדים לאחורי אבי העורקים ויוצרים שרשרת גנגליונים סימפתטיים בכל צד של עמוד השדרה. מחלקם נוצרים גנגליונים לפני אבי העורקים (כמו הצליאקי והמזנטרי), ומחלקם מקלעות בלב, בריאות ובמערכת העיכול.", c: [{ s: "EMB", p: 474, q: "In the fifth week, cells originating in the neural crest of the thoracic region" }, { s: "EMB", p: 474, q: "Some sympathetic neuroblasts migrate in front of the aorta" }, { s: "EMB", p: 476, fig: "19.42" }] },
+        { t: "סיבים טרום־גנגליוניים מקרן הביניים, עם מיאלין, נכנסים לגנגליונים: הענפים המקשרים הלבנים (white communicating rami). הם נמצאים רק בגובה קרן הביניים. הספר כותב באותו עמוד גם T1 עד L1–2 וגם \"מהחוליה החזית הראשונה עד המותנית השנייה או השלישית\". הסיבים הבתר־גנגליוניים בלי מיאלין. הענפים המקשרים האפורים חוזרים לעצבי השדרה ונמצאים בכל הגבהים.", c: [{ s: "EMB", p: 475, q: "they form the white communicating rami" }, { s: "EMB", p: 476, q: "Gray communicating rami are found at all levels of the spinal cord" }, { s: "EMB", p: 477, fig: "19.43" }] },
+        { t: "בלוטת יותרת הכליה (suprarenal gland) נוצרת משני מקורות: קליפה ממזודרם ולשד מאקטודרם (ציצת העצבים).", c: [{ s: "EMB", p: 476, q: "The suprarenal gland develops from two components" }] },
+        { t: "בשבוע החמישי תאי מזותל חודרים למזנכים והופכים לתאים גדולים: הקליפה העוברית (fetal cortex). גל שני של תאים קטנים יותר יוצר את הקליפה הסופית. אחרי הלידה הקליפה העוברית נסוגה מהר, פרט לשכבה החיצונית שהופכת לאזור הרשתי. המבנה הבוגר מושג רק בגיל ההתבגרות.", c: [{ s: "EMB", p: 476, q: "After birth the fetal cortex regresses rapidly" }, { s: "EMB", p: 476, q: "The adult structure of the cortex is not achieved until puberty" }] },
+        { t: "תאים מהמערכת הסימפתטית (ציצת העצבים) חודרים לצד הפנימי ויוצרים את הלשד. הם נצבעים במלחי כרום ונקראים תאים כרומפיניים (chromaffin cells). בעובר הם מפוזרים בכל הגוף; במבוגר נשארים רק בלשד.", c: [{ s: "EMB", p: 476, q: "These cells give rise to the medulla of the suprarenal gland" }, { s: "EMB", p: 477, q: "the only persisting group is in the medulla of the adrenal glands" }, { s: "EMB", p: 478, fig: "19.44" }] }
+      ] },
+      { h: "המערכת הפאראסימפתטית ומחלת הירשפרונג", covers: ["PARASYMPATHETIC NERVOUS SYSTEM", "Congenital Megacolon (Hirschsprung Disease)"], pts: [
+        { t: "תאי עצב בגזע המוח ובאזור העצה של חוט השדרה יוצרים את הסיבים הפאראסימפתטיים הטרום־גנגליוניים. מגזע המוח הם עוברים בעצבים III, VII, IX ו־X. הסיבים הבתר־גנגליוניים יוצאים מגנגליונים שנוצרו מציצת העצבים.", c: [{ s: "EMB", p: 477, q: "Neurons in the brainstem and the sacral region of the spinal cord" }] },
+        { t: "מגה־קולון מולד, מחלת הירשפרונג (Hirschsprung disease): גנגליונים פאראסימפתטיים אינם נוצרים בדופן חלק מהמעי הגס והחלחולת או בכולם, כי תאי ציצת העצבים לא נדדו.", c: [{ s: "EMB", p: 478, q: "results from a failure of parasympathetic ganglia to form" }] },
+        { t: "רוב המקרים המשפחתיים נובעים ממוטציות בגן RET (על 10q11), קולטן שנדרש לנדידת תאי הציצה. הליגנד שלו, GDNF, מופרש מהמזנכים.", c: [{ s: "EMB", p: 478, q: "Most familial cases of Hirschsprung disease are due to mutations in the RET gene" }] },
+        { t: "החלחולת מעורבת כמעט תמיד; החלחולת והסיגמואיד ב־80%; המעי הרוחבי והעולה רק ב־10 עד 20%. המעי מעל האזור הפגוע מורחב, והאזור הפגוע צר בגלל התכווצות קבועה של שריר בלי עצבוב.", c: [{ s: "EMB", p: 478, q: "the rectum and sigmoid are involved in 80% of affected infants" }, { s: "EMB", p: 478, q: "The colon is dilated above the affected region" }] }
+      ] },
+      { h: "סיכום פרק 19 ושאלות לתרגול", covers: ["Summary", "Problems to Solve"], pts: [
+        { t: "מערכת העצבים המרכזית נוצרת מהאקטודרם, כלוחית עצבים באמצע השבוע השלישי. הקצה הראשי של הצינור נסגר ביום 25 בערך, והזנבי ביום 27. כשל בסגירה גורם לשדרה שסועה ולאננצפליה, שאפשר למנוע בחומצה פולית.", c: [{ s: "EMB", p: 478, q: "The CNS originates in the ectoderm" }, { s: "EMB", p: 479, q: "defects that can be prevented by folic acid" }] },
+        { t: "בחוט השדרה: לוח בסיסי לתנועה, לוח כנפי לתחושה, ולוחיות גג ורצפה. SHH מכוון את הצד הבטני; BMP4 ו־BMP7 את הצד הגבי.", c: [{ s: "EMB", p: 479, q: "SHH ventralizes the neural tube in the spinal cord region" }] },
+        { t: "מערכת החדרים מכילה את נוזל המוח והשדרה, שמיוצר במקלעות הכורואידיות. חסימה בזרימה עלולה לגרום להידרוצפלוס.", c: [{ s: "EMB", p: 480, q: "Cerebrospinal fluid is produced in the choroid plexus" }] },
+        { t: "שאלות לתרגול מהספר: במה דומים עצבי הגולגולת לעצבי השדרה ובמה הם שונים; באיזה גובה עושים ניקור מותני ולמה זה אפשרי; מה הבסיס העוברי של מומי הצינור העצבי, האם אפשר לאבחן אותם לפני הלידה ולמנוע אותם; ועובר עם ראש מוגדל וחדרים צדדיים מורחבים באולטרסאונד.", c: [{ s: "EMB", p: 480, q: "How are cranial nerves and spinal nerves similar" }] },
+        { t: "התשובות אינן בעותק הספר. רמזים מהפרק: עצבי הגולגולת בעמוד 472; מיקום חוט השדרה בעמוד 444; מומי הצינור העצבי בעמודים 445 עד 447; הידרוצפלוס בעמוד 468.", c: [{ s: "EMB", p: 472, q: "Thus the organization of cranial nerves is homologous to that of spinal nerves" }, { s: "EMB", p: 444, q: "the needle is inserted at the lower lumbar level" }, { s: "EMB", p: 445, q: "Most defects of the spinal cord result from abnormal closure of the neural folds" }, { s: "EMB", p: 468, q: "Hydrocephalus is characterized by an abnormal accumulation of cerebrospinal fluid" }] }
+      ] }
+    ],
+    quiz: [
+      { sec: "מומי מוח וגולגולת", q: "למה באננצפליה יש ריבוי מי שפיר בחודשיים האחרונים?", o: ["העובר אינו בולע", "הכליות מייצרות יותר שתן", "השליה גדולה", "אין קשר"], a: 0,
+        e: "לעובר עם אננצפליה אין מנגנון בליעה, ולכן מי השפיר מצטברים.", c: [{ s: "EMB", p: 468, q: "the last 2 months of pregnancy are characterized by hydramnios" }] },
+      { sec: "מומי מוח וגולגולת", q: "מה הסיבה השכיחה להידרוצפלוס ביילוד, לפי הספר?", o: ["חסימה של אמת המים של סילביוס", "עודף מקלעות כורואידיות", "גולגולת קטנה", "מום ארנולד־קיארי בלבד"], a: 0,
+        e: "לרוב חסימה של אמת המים (aqueductal stenosis), והנוזל מצטבר בחדרים הצדדיים והשלישי.", c: [{ s: "EMB", p: 468, q: "Hydrocephalus is characterized by an abnormal accumulation of cerebrospinal fluid" }] },
+      { sec: "מומי מוח וגולגולת", q: "לפי הספר, מה הסיבה המובילה למוגבלות שכלית?", o: ["שימוש לרעה באלכוהול אצל האם", "תסמונת דאון", "אדמת", "קרינה"], a: 0,
+        e: "גנטיקה וזיהומים הם סיבות, אבל לפי הספר הסיבה המובילה היא אלכוהול.", c: [{ s: "EMB", p: 471, q: "The leading cause of mental retardation is, however, maternal alcohol abuse" }] },
+      { sec: "עצבי הגולגולת", q: "עד מתי קיימים גרעינים לכל 12 עצבי הגולגולת?", o: ["השבוע הרביעי", "השבוע השמיני", "החודש הרביעי", "הלידה"], a: 0,
+        e: "עד השבוע הרביעי להתפתחות קיימים גרעינים לכל 12 העצבים.", c: [{ s: "EMB", p: 472, q: "By the fourth week of development, nuclei for all 12 cranial nerves are present" }] },
+      { sec: "המערכת הסימפתטית ובלוטת יותרת הכליה", q: "ממה נוצר לשד בלוטת יותרת הכליה?", o: ["תאי ציצת העצבים (תאים כרומפיניים)", "מזותל", "אנדודרם", "המזונפרוס"], a: 0,
+        e: "הקליפה מהמזודרם (מזותל), והלשד מתאי ציצת העצבים.", c: [{ s: "EMB", p: 476, q: "These cells give rise to the medulla of the suprarenal gland" }] },
+      { sec: "המערכת הפאראסימפתטית ומחלת הירשפרונג", q: "מה גורם למחלת הירשפרונג?", o: ["תאי ציצת העצבים לא נודדים, ואין גנגליונים פאראסימפתטיים בדופן המעי", "עודף גנגליונים", "חסימה מכנית מלידה", "זיהום"], a: 0,
+        e: "בלי נדידת תאי הציצה לא נוצרים גנגליונים, והאזור הפגוע מכווץ וצר.", c: [{ s: "EMB", p: 478, q: "results from a failure of parasympathetic ganglia to form" }] }
+    ]
   }
 ];
 
@@ -1823,6 +2013,26 @@ const MODULES = [
    guess  – shown before the rule as an unscored warm-up: { k: "guess", sit, o, a, why, c }
    worked – shown after the rule: { k: "worked", sit, steps, c } */
 const EX = {
+  "spinal|מומי הצינור העצבי": {
+    k: "guess",
+    sit: "אישה מתכננת היריון ושואלת מתי להתחיל חומצה פולית. לפי הספר, מה נכון?",
+    o: ["מחודשיים לפני ההתעברות ולאורך ההיריון, 400 מיקרוגרם ביום", "רק אחרי בדיקת היריון חיובית", "רק בשליש השני"], a: 0,
+    why: "הצינור העצבי נסגר עד יום 27 בערך, לפני שרוב הנשים יודעות שהן בהיריון. לכן הספר מציין התחלה חודשיים לפני ההתעברות.",
+    c: [{ s: "EMB", p: 447, q: "folic acid (folate) reduces the incidence of NTDs" }, { s: "EMB", p: 479, q: "and the caudal end closes at day 27" }]
+  },
+  "cnsdef|מומי מוח וגולגולת": {
+    k: "guess",
+    sit: "באולטרסאונד בשליש השלישי יש ריבוי מי שפיר. איזה מום במוח עשוי להסביר זאת?",
+    o: ["אננצפליה, כי העובר אינו בולע", "מיקרוצפליה", "שדרה שסועה סמויה"], a: 0,
+    why: "באננצפליה לעובר אין מנגנון בליעה, ובחודשיים האחרונים מי השפיר מצטברים.",
+    c: [{ s: "EMB", p: 468, q: "the last 2 months of pregnancy are characterized by hydramnios" }]
+  },
+  "brain|הדיאנצפלון ובלוטת יותרת המוח": {
+    k: "worked",
+    sit: "מאיפה מגיעים שני חלקי בלוטת יותרת המוח?",
+    steps: ["שבוע 3 בערך: כיס רטקה בולט מתקרת חלל הפה ועולה לכיוון האינפונדיבולום.", "סוף החודש השני: הכיס מתנתק מחלל הפה ונצמד לאינפונדיבולום.", "הדופן הקדמית של הכיס הופכת לאונה הקדמית. האינפונדיבולום, מהדיאנצפלון, הופך לגבעול ולאונה האחורית."],
+    c: [{ s: "EMB", p: 456, q: "By the end of the second month it loses its connection with the oral cavity" }, { s: "EMB", p: 457, q: "The infundibulum gives rise to the stalk and the pars nervosa" }]
+  },
   "genitalia|בקע, אשך טמיר וירידת השחלות": {
     k: "guess",
     sit: "בבדיקת יילוד בן יומו, אשך שמאל אינו נמוש בשק האשכים. לפי הספר, מה סביר שיקרה?",

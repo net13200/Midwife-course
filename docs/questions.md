@@ -52,3 +52,10 @@ Questions that came up while writing. Until each is answered, the app uses the c
 22. **Cryptorchidism and renal anomalies (p. 359).** The book says cryptorchidism "is associated with a 3% to 5% incidence of renal anomalies". The app quotes it as written. *OK?*
 23. **Clock for testis descent (p. 357).** The book gives 12, 28 and 33 weeks "gestation". The app quotes these as weeks of pregnancy, as the book writes them, without converting. *Correct reading?*
 24. **Hypospadias trend (p. 351).** "A doubling over the past 15 to 20 years" refers to the years before the 2004 edition. The app adds "according to the book". *OK?*
+
+## Chapter 19 (central nervous system)
+
+25. **Sympathetic levels (p. 475).** The same page gives the visceroefferent column as "T1–L1,2" and, a few lines later, as "first thoracic to the second or third lumbar segment" (p. 440 also says L2 or L3). *The app shows both.*
+26. **Fetal surgery for spina bifida (p. 447).** The book calls surgery in utero at about 28 weeks "a new treatment" with "preliminary results" (2004 edition). *Quoted as the book's statement, marked as 2004 data; see question 1.*
+27. **"Leading cause of mental retardation is maternal alcohol abuse" (p. 471).** Quoted as the book's statement ("לפי הספר"), with the book term as in question 13. *OK?*
+28. **Fetal adrenal cortex (p. 476).** The book says mesothelial cells "differentiate into large acidophilic organs" (probably "cells"). The app writes "large cells" (תאים גדולים). *Correct reading?*
