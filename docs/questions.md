@@ -35,3 +35,8 @@ Questions that came up while writing. Until each is answered, the app uses the c
 14. **CRL window differs between chapters.** p. 123: CRL is accurate in weeks 7–14; p. 161: CRL is used in weeks 5–10 "of gestation". *Both shown, each cited.*
 15. **Fever in °F.** Problem 5 (p. 166) gives 104°F. Following the SI rule, the app writes 40°C and notes the book's 104°F. *OK?*
 16. **"Third to eighth weeks of gestation" (p. 151).** Read as weeks of development, as in question 7. *Correct?*
+
+## Chapter 11 (cardiovascular system)
+
+17. **Five or six lymph sacs?** p. 270 says "six primary lymph sacs" and lists six; the summary (p. 273) says "five sacs" but lists the same six. *The app shows both and points out the mismatch.*
+18. **Order of chapters.** I wrote chapter 11 before chapters 8–10 because fetal circulation matters most for midwives. Chapters 8–10 are still to come. *Tell me if you want a different order.*
