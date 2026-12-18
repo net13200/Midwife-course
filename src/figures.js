@@ -176,6 +176,53 @@ const FIG = {
       `<div class="pr"><b>${a}</b><span>${b}</span><span>${c}</span></div>`).join("")}</div>
       <p class="cap">על פי ${cite([{ s: "EMB", p: 163, q: "not usually performed before 14 weeks gestation" }, { s: "EMB", p: 164, q: "twofold greater than with amniocentesis" }])}</p></figure>`;
   },
+  /* heart tube segments and what they become */
+  hsegs() {
+    return timeline("חלקי צינור הלב ומה הם יוצרים", [
+      ["טרונקוס (truncus arteriosus)", "שורשי אבי העורקים ועורק הריאה"], ["קונוס (conus cordis)", "דרכי היציאה של שני החדרים"],
+      ["השליש הקרוב של הבולבוס", "החלק המרושת של חדר ימין"], ["החדר הראשוני", "חדר שמאל"], ["הפרוזדור המשותף", "הפרוזדורים"],
+      ["הסינוס הוורידי (קרן ימין)", "החלק החלק של הפרוזדור הימני"]
+    ], [{ s: "EMB", p: 227, q: "This portion will form the trabeculated part of the right" }, { s: "EMB", p: 233, q: "to form the smooth-walled part of the right atrium" }]);
+  },
+  /* atrial septation */
+  atrsep() {
+    return timeline("כך נוצרת המחיצה בין הפרוזדורים", [
+      ["סוף שבוע 4", "המחיצה הראשונה יורדת מהתקרה. מתחתיה הפתח הראשון."],
+      ["אחר כך", "הכריות סוגרות את הפתח הראשון. מות תאים פותח את הפתח השני."],
+      ["המחיצה השנייה", "קפל שאינו שלם. הפתח שהוא משאיר: הנקב הסגלגל."],
+      ["אחרי הלידה", "הלחץ בפרוזדור השמאלי עולה, והמחיצות נצמדות. איחוי בתוך כשנה."]
+    ], [{ s: "EMB", p: 238, fig: "11.14" }]);
+  },
+  /* tetralogy of Fallot */
+  fallot() {
+    return timeline("טטרלוגיה של פאלו: ארבעה רכיבים", [
+      ["1", "היצרות דרך היציאה של חדר ימין"], ["2", "פגם גדול במחיצה בין החדרים"], ["3", "אבי עורקים רוכב מעל הפגם"], ["4", "עיבוי דופן חדר ימין"]
+    ], [{ s: "EMB", p: 252, fig: "11.29" }]);
+  },
+  /* aortic arch derivatives */
+  arches() {
+    return timeline("מה נשאר מקשתות אבי העורקים", [
+      ["I", "העורק המקסילרי (חלק קטן)"], ["II", "עורקי ההיואיד והסטפדיוס"], ["III", "עורק התרדמה המשותף וראשית הפנימי"],
+      ["IV", "משמאל: קשת אבי העורקים. מימין: ראשית העורק התת־בריחי"], ["V", "לא נוצרת או נסוגה"],
+      ["VI", "עורקי הריאה. משמאל גם צינור העורקים"]
+    ], [{ s: "EMB", p: 257, fig: "11.35" }]);
+  },
+  /* fetal circulation path */
+  fcircpath() {
+    return timeline("דרכו של הדם בעובר", [
+      ["וריד הטבור", "מהשליה, כ־80% רוויון חמצן"], ["צינור הוורידים", "עוקף את הכבד"], ["הווריד הנבוב התחתון", "ערבוב עם דם מהגפיים התחתונות"],
+      ["הנקב הסגלגל", "מהפרוזדור הימני לשמאלי"], ["אבי העורקים העולה", "ללב ולמוח"],
+      ["צינור העורקים", "דם מעורק הריאה לאבי העורקים היורד"], ["עורקי הטבור", "חזרה לשליה, כ־58%"]
+    ], [{ s: "EMB", p: 268, fig: "11.47" }]);
+  },
+  /* fetal structures and their adult remnants */
+  remnants() {
+    return timeline("מה נשאר מקיצורי הדרך אחרי הלידה", [
+      ["וריד הטבור", "ליגמנטום טרס (ligamentum teres hepatis)"], ["צינור הוורידים", "ליגמנטום ונוזום (ligamentum venosum)"],
+      ["צינור העורקים", "ליגמנטום ארטריוזום (ligamentum arteriosum)"], ["הנקב הסגלגל", "נסגר; ב־20% נשאר פתוח לבדיקה"],
+      ["עורקי הטבור", "רצועות הטבור המדיאליות; החלק הקרוב: העורקים הוסיקליים העליונים"]
+    ], [{ s: "EMB", p: 270, fig: "11.48" }]);
+  },
   /* one primary germ cell through meiosis I and II: the woman keeps one oocyte (plus three polar bodies),
      the man gets four sperm. Numbers are chromosomes per cell. */
   meiosis() {

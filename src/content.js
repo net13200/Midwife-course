@@ -1294,6 +1294,258 @@ const MODULES = [
       { sec: "טיפול בעובר", q: "איך מבצעים עירוי דם לעובר?", o: ["מחט לווריד חבל הטבור בהנחיית אולטרסאונד", "עירוי לאם בלבד", "דרך מי השפיר", "רק אחרי הלידה"], a: 0,
         e: "בהנחיית אולטרסאונד מחדירים מחט לווריד חבל הטבור ומעבירים דם ישירות לעובר.", c: [{ s: "EMB", p: 164, q: "insertion of a needle into the umbilical cord vein" }] }
     ]
+  },
+  {
+    id: "heart", unit: 1, src: "EMB", draft: 1, title: "הלב: מצינור ללב מקופל", pages: "EMB 223–235",
+    concept: {
+      what: "מערכת הדם מופיעה באמצע השבוע השלישי, כשדיפוזיה כבר אינה מספיקה לעובר. שני צינורות לב מתאחים לצינור אחד, והוא מתקפל ללולאה שממנה ייווצרו חדרי הלב.",
+      why: "הלב הוא האיבר הראשון שפועל בעובר. הבנת היווצרותו מסבירה מומי לב, שהם הקבוצה הגדולה ביותר של מומים מולדים.",
+      c: [{ s: "EMB", p: 223, q: "The vascular system appears in the middle of the" }, { s: "EMB", p: 242, q: "Heart and vascular abnormalities make up the largest category" }]
+    },
+    lesson: [
+      { h: "השדה הלבבי וצינור הלב", fig: "hsegs", covers: ["Cardiovascular System", "Establishment of the Cardiogenic Field", "Formation and Position of the Heart Tube"], pts: [
+        { t: "מערכת כלי הדם מופיעה באמצע השבוע השלישי, כשהעובר כבר אינו יכול לספק את צרכיו התזונתיים בדיפוזיה בלבד.", c: [{ s: "EMB", p: 223, q: "The vascular system appears in the middle of the" }] },
+        { t: "תאי אב של הלב נמצאים באפיבלסט, ליד הפס הראשוני, ונודדים דרכו. קודם נודדים תאי מוצא הלב (outflow tract), ואחריהם לפי הסדר: חדר ימין, חדר שמאל והסינוס הוורידי (sinus venosus).", c: [{ s: "EMB", p: 223, q: "Cardiac progenitor cells lie in the epiblast" }] },
+        { t: "התאים מתמקמים לפני הקרום הלועי־פומי (buccopharyngeal membrane) ובשכבה הספלנכנית של המזודרם הצדדי. האנדודרם של הלוע משרה אותם להפוך לתאי שריר לב (cardiac myoblasts).", c: [{ s: "EMB", p: 223, q: "by the underlying pharyngeal endoderm to form cardiac myoblasts" }] },
+        { t: "איי דם (blood islands) יוצרים תאי דם וכלי דם בווסקולוגנזה. האיים מתאחדים לצינור בצורת פרסה, מצופה אנדותל ומוקף תאי שריר: השדה הלבבי (cardiogenic field). החלל שמעליו יהיה חלל קרום הלב (pericardial cavity).", c: [{ s: "EMB", p: 223, q: "This region is known as the cardiogenic field" }] },
+        { t: "איי דם נוספים, משני צדי קו האמצע, יוצרים זוג כלי דם אורכיים: אבי העורקים הגביים (dorsal aortae).", c: [{ s: "EMB", p: 223, q: "These islands form a pair of longitudinal vessels, the dorsal aortae" }] },
+        { t: "המוח גדל מהר מעל אזור הלב, והעובר מתקפל בכיוון הראש. לכן הלב וחלל קרום הלב עוברים קודם לאזור הצוואר ואחר כך לחזה.", c: [{ s: "EMB", p: 225, q: "move first to the cervical region" }, { s: "EMB", p: 226, fig: "11.2" }] },
+        { t: "גם קיפול צדדי מתרחש. החלקים הזנביים של שני צינורות הלב מתאחים, פרט לקצותיהם. הלב נעשה צינור אחד: ציפוי אנדותל פנימי ושכבת שריר (myocardium) חיצונית.", c: [{ s: "EMB", p: 225, q: "the caudal regions of the paired cardiac primordia merge" }, { s: "EMB", p: 227, fig: "11.3" }] },
+        { t: "הצינור מקבל דם ורידי בקוטב הזנבי, ומתחיל לשאוב דם בקוטב הראשי אל קשת אבי העורקים הראשונה ואל אבי העורקים הגבי.", c: [{ s: "EMB", p: 225, q: "begins to pump blood out of the first aortic arch" }] },
+        { t: "בהתחלה הצינור מחובר לדופן הגבית של חלל קרום הלב בקפל, המזוקרדיום הגבי (dorsal mesocardium). מזוקרדיום גחוני לא נוצר. כשהגבי נעלם נוצר הסינוס הרוחבי של קרום הלב (transverse pericardial sinus).", c: [{ s: "EMB", p: 225, q: "No ventral mesocardium is ever formed" }] },
+        { t: "לצינור הלב שלוש שכבות: אנדוקרדיום (endocardium), ציפוי פנימי; מיוקרדיום, דופן השריר; ואפיקרדיום (epicardium), הכיסוי החיצוני. האפיקרדיום יוצר את העורקים הכליליים (coronary arteries).", c: [{ s: "EMB", p: 225, q: "Thus the heart tube consists of three layers" }, { s: "EMB", p: 225, q: "This outer layer is responsible for formation of the coronary arteries" }] }
+      ] },
+      { h: "הלולאה הלבבית", covers: ["Formation of the Cardiac Loop"], pts: [
+        { t: "ביום 23 צינור הלב ממשיך להתארך ומתכופף. החלק הראשי מתכופף קדימה, למטה וימינה, והחלק הפרוזדורי (הזנבי) זז אחורה, למעלה ושמאלה. כך נוצרת הלולאה הלבבית (cardiac loop), שמסתיימת ביום 28.", c: [{ s: "EMB", p: 225, q: "The heart tube continues to elongate and bend on day 23" }, { s: "EMB", p: 225, q: "It is complete by day 28" }, { s: "EMB", p: 230, fig: "11.6" }] },
+        { t: "החלק הפרוזדורי יוצר פרוזדור משותף (common atrium). המעבר בין הפרוזדור לחדר נשאר צר: התעלה הפרוזדורית־חדרית (atrioventricular canal).", c: [{ s: "EMB", p: 227, q: "forms the atrioventricular canal" }] },
+        { t: "הבולבוס (bulbus cordis): השליש הקרוב יוצר את החלק המרושת (trabeculated) של חדר ימין; החלק האמצעי, הקונוס (conus cordis), יוצר את דרכי היציאה של שני החדרים; החלק הרחוק, הטרונקוס (truncus arteriosus), יוצר את שורשי אבי העורקים ועורק הריאה.", c: [{ s: "EMB", p: 227, q: "This portion will form the trabeculated part of the right" }, { s: "EMB", p: 227, q: "the truncus arteriosus, will form the roots" }, { s: "EMB", p: 231, fig: "11.7" }] },
+        { t: "המעבר בין החדר לבולבוס נשאר צר: הנקב הבין־חדרי הראשוני (primary interventricular foramen).", c: [{ s: "EMB", p: 227, q: "It is called the primary interventricular foramen" }] },
+        { t: "הצינור מאורגן מהראש לזנב: קונוטרונקוס, חדר ימין, חדר שמאל ואזור הפרוזדורים. ככל הנראה גני הומאובוקס מווסתים את הסדר הזה.", c: [{ s: "EMB", p: 227, q: "regulated by homeobox genes in a manner similar" }] },
+        { t: "בסוף יצירת הלולאה נוצרים רשתות שריר (trabeculae) משני צדי הנקב הבין־חדרי. החדר הראשוני המרושת נקרא חדר שמאל ראשוני, והשליש המרושת של הבולבוס נקרא חדר ימין ראשוני.", c: [{ s: "EMB", p: 229, q: "is called the" }, { s: "EMB", p: 232, fig: "11.8" }] },
+        { t: "הקונוטרונקוס, שהיה בצד ימין, זז בהדרגה לאמצע, כי שתי הרחבות של הפרוזדור בולטות משני צדי הבולבוס.", c: [{ s: "EMB", p: 229, q: "shifts gradually to a more medial position" }] }
+      ] },
+      { h: "מומי היפוך והבקרה המולקולרית", covers: ["Abnormalities of Cardiac Looping", "Molecular Regulation of Cardiac Development"], pts: [
+        { t: "דקסטרוקרדיה (dextrocardia): הלב בצד ימין של החזה, כי הלולאה התקפלה שמאלה במקום ימינה. היא יכולה להופיע עם היפוך איברים מלא (situs inversus).", c: [{ s: "EMB", p: 229, q: "Dextrocardia, in which the heart lies on the right side" }] },
+        { t: "היפוך איברים מלא מופיע ב־1 מכל 7000 אנשים. התפקוד בדרך כלל תקין, עם סיכון קל למומי לב.", c: [{ s: "EMB", p: 229, q: "which occurs in 1/7000 individuals" }] },
+        { t: "הטרוטקסיה (heterotaxy): הצדדיות אקראית, וחלק מהאיברים הפוכים. אצל אנשים אלה שני הצדדים \"שמאליים\" או \"ימניים\". בשמאליות דו־צדדית יש טחולים מרובים (polysplenia); בימניות דו־צדדית אין טחול או שהוא קטן (asplenia). יש להם גם יותר מומים, בעיקר מומי לב.", c: [{ s: "EMB", p: 229, q: "this is heterotaxy" }, { s: "EMB", p: 231, q: "those with left-sided bilaterality have polysplenia" }] },
+        { t: "אותות מהאנדודרם הקדמי משרים אזור יצירת לב במזודרם הספלנכני, בהפעלת גורם השעתוק NKX2.5. לשם כך נדרשים BMP 2 ו־4 ועיכוב גני WNT.", c: [{ s: "EMB", p: 231, q: "by turning on the transcription factor NKX2.5" }, { s: "EMB", p: 232, q: "bone morphogenetic proteins (BMPs) 2 and 4" }, { s: "EMB", p: 233, fig: "11.9" }] },
+        { t: "NKX2.5 מגדיר את השדה הלבבי, ובהמשך משתתף ביצירת המחיצות ומערכת ההולכה. TBX5, שמתבטא מאוחר יותר, משתתף ביצירת המחיצות.", c: [{ s: "EMB", p: 232, q: "plays a role in septation and in development of the conduction system" }, { s: "EMB", p: 232, q: "TBX5 is another transcription" }] }
+      ] },
+      { h: "הסינוס הוורידי", covers: ["Development of the Sinus Venosus"], pts: [
+        { t: "באמצע השבוע הרביעי הסינוס הוורידי מקבל דם משתי קרניים, ימנית ושמאלית. כל קרן מקבלת דם משלושה ורידים: וריד החלמון (vitelline vein), וריד הטבור (umbilical vein) והווריד הקרדינלי המשותף (common cardinal vein).", c: [{ s: "EMB", p: 232, q: "the sinus venosus receives venous blood" }, { s: "EMB", p: 233, q: "from three important veins" }, { s: "EMB", p: 234, fig: "11.10" }] },
+        { t: "פתח הסינוס זז ימינה, בעיקר בגלל זרימת דם משמאל לימין במערכת הוורידים בשבועות 4 ו־5.", c: [{ s: "EMB", p: 233, q: "left-to-right shunts of blood" }] },
+        { t: "בשבוע 5 נסגרים וריד הטבור הימני ווריד החלמון השמאלי, והקרן השמאלית מאבדת מחשיבותה. כשהווריד הקרדינלי המשותף השמאלי נסגר בשבוע 10, נשארים ממנה רק הווריד האלכסוני של הפרוזדור השמאלי והסינוס הכלילי (coronary sinus).", c: [{ s: "EMB", p: 233, q: "When the left common cardinal vein is obliterated at 10 weeks" }] },
+        { t: "הקרן הימנית גדלה מאוד ונכללת בפרוזדור הימני, כחלקו החלק (smooth-walled). פתחה מוקף שני מסתמים ורידיים.", c: [{ s: "EMB", p: 233, q: "to form the smooth-walled part of the right atrium" }] },
+        { t: "המסתם הוורידי השמאלי והספטום ספוריום (septum spurium) מתאחים עם המחיצה הבין־פרוזדורית. מהמסתם הימני נוצרים מסתם הווריד הנבוב התחתון ומסתם הסינוס הכלילי.", c: [{ s: "EMB", p: 233, q: "fuse with the developing" }, { s: "EMB", p: 235, q: "the inferior vena cava, and (b) the valve of the coronary sinus" }] },
+        { t: "ה־crista terminalis מפרידה בין החלק המרושת המקורי של הפרוזדור הימני לבין החלק החלק (sinus venarum), שמקורו בקרן הימנית.", c: [{ s: "EMB", p: 235, q: "The crista terminalis forms the dividing line" }, { s: "EMB", p: 235, fig: "11.12" }] }
+      ] }
+    ],
+    quiz: [
+      { sec: "השדה הלבבי וצינור הלב", q: "מתי מופיעה מערכת כלי הדם, ולמה?", o: ["באמצע השבוע השלישי, כשדיפוזיה כבר אינה מספיקה", "בשבוע השמיני, עם התקופה הפטלית", "בשבוע הראשון, עם ההשרשה", "בחודש השלישי"], a: 0,
+        e: "מערכת כלי הדם מופיעה באמצע השבוע השלישי, כשהעובר כבר אינו מסתפק בדיפוזיה.", c: [{ s: "EMB", p: 223, q: "The vascular system appears in the middle of the" }] },
+      { sec: "השדה הלבבי וצינור הלב", q: "מאיזו שכבה של צינור הלב נוצרים העורקים הכליליים?", o: ["האפיקרדיום", "האנדוקרדיום", "המיוקרדיום", "המזוקרדיום הגבי"], a: 0,
+        e: "האפיקרדיום, השכבה החיצונית, יוצר את העורקים הכליליים.", c: [{ s: "EMB", p: 225, q: "This outer layer is responsible for formation of the coronary arteries" }] },
+      { sec: "הלולאה הלבבית", q: "בין אילו ימים נוצרת הלולאה הלבבית?", o: ["יום 23 עד 28", "יום 14 עד 18", "יום 35 עד 42", "יום 7 עד 10"], a: 0,
+        e: "הצינור מתכופף ביום 23, והלולאה מסתיימת ביום 28.", c: [{ s: "EMB", p: 225, q: "It is complete by day 28" }] },
+      { sec: "מומי היפוך והבקרה המולקולרית", q: "מה גורם לדקסטרוקרדיה?", o: ["הלולאה הלבבית מתקפלת שמאלה במקום ימינה", "חוסר במחיצה הבין־חדרית", "סגירה מוקדמת של הנקב הסגלגל", "צינור עורקים פתוח"], a: 0,
+        e: "בדקסטרוקרדיה הלב בצד ימין, כי הלולאה התקפלה שמאלה.", c: [{ s: "EMB", p: 229, q: "Dextrocardia, in which the heart lies on the right side" }] },
+      { sec: "הסינוס הוורידי", q: "מה נשאר מהקרן השמאלית של הסינוס הוורידי?", o: ["הסינוס הכלילי והווריד האלכסוני של הפרוזדור השמאלי", "החלק החלק של הפרוזדור הימני", "הווריד הנבוב העליון", "ורידי הריאה"], a: 0,
+        e: "הקרן השמאלית מאבדת מחשיבותה; נשארים הסינוס הכלילי והווריד האלכסוני. הקרן הימנית הופכת לחלק החלק של הפרוזדור הימני.", c: [{ s: "EMB", p: 233, q: "When the left common cardinal vein is obliterated at 10 weeks" }] }
+    ]
+  },
+  {
+    id: "septa", unit: 1, src: "EMB", draft: 1, title: "מחיצות הלב, המסתמים ומומי לב", pages: "EMB 235–255",
+    concept: {
+      what: "בין הימים 27 ל־37 הלב מתחלק לארבעה חדרים, ודרך היציאה מתחלקת לאבי העורקים ולעורק הריאה. כריות אנדוקרדיאליות ותאי ציצת העצבים ממלאים בזה תפקיד מרכזי.",
+      why: "רוב מומי הלב נוצרים בשלב זה: פגם במחיצה בין הפרוזדורים או בין החדרים, טטרלוגיה של פאלו והיפוך העורקים הגדולים. מיילדת שמבינה את המנגנון מבינה גם את בדיקת הלב באולטרסאונד.",
+      c: [{ s: "EMB", p: 235, q: "The major septa of the heart are formed between the 27th and 37th days" }, { s: "EMB", p: 237, q: "Because of their key location" }]
+    },
+    lesson: [
+      { h: "איך נוצרת מחיצה: הכריות האנדוקרדיאליות", covers: ["Formation of the Cardiac Septa", "Endocardial Cushions and Heart Defects"], pts: [
+        { t: "מחיצות הלב העיקריות נוצרות בין יום 27 ליום 37 להתפתחות, כשאורך העובר גדל מ־5 מ\"מ לכ־16 עד 17 מ\"מ.", c: [{ s: "EMB", p: 235, q: "The major septa of the heart are formed between the 27th and 37th days" }] },
+        { t: "דרך אחת: שתי מסות רקמה גדלות זו לקראת זו ומתאחות, או מסה אחת גדלה עד הדופן הנגדית. המסות האלה הן הכריות האנדוקרדיאליות (endocardial cushions), באזור הפרוזדורי־חדרי ובאזור הקונוטרונקלי.", c: [{ s: "EMB", p: 236, q: "known as endocardial cushions" }, { s: "EMB", p: 236, fig: "11.13" }] },
+        { t: "הכריות עוזרות ליצירת המחיצות בין הפרוזדורים ובין החדרים (החלק הקרומי), התעלות והמסתמים הפרוזדוריים־חדריים, ותעלות אבי העורקים ועורק הריאה.", c: [{ s: "EMB", p: 236, q: "they assist in formation of the atrial and ventricular" }] },
+        { t: "דרך שנייה, בלי כריות: רצועה צרה בדופן אינה גדלה, והאזורים משני צדיה מתרחבים ויוצרים רכס. מחיצה כזו לעולם אינה מפרידה לגמרי, והפתח נסגר אחר כך ברקמה שכנה.", c: [{ s: "EMB", p: 236, q: "Such a septum never completely divides the original" }] },
+        { t: "בגלל מיקומן המרכזי, פגמים בכריות תורמים למומי לב רבים: פגמים במחיצות, היפוך העורקים הגדולים וטטרלוגיה של פאלו.", c: [{ s: "EMB", p: 237, q: "Because of their key location" }] },
+        { t: "בכריות הקונוטרונקליות יש תאי ציצת העצבים, שתורמים גם לראש ולצוואר. לכן פגיעה בתאים אלה גורמת לעתים קרובות למומי לב ולמומי פנים וגולגולת יחד.", c: [{ s: "EMB", p: 237, q: "often produce both heart and craniofacial defects" }] }
+      ] },
+      { h: "המחיצה בין הפרוזדורים והנקב הסגלגל", fig: "atrsep", covers: ["SEPTUM FORMATION IN THE COMMON ATRIUM", "Further Differentiation of the Atria"], pts: [
+        { t: "בסוף השבוע הרביעי רכס בצורת מגל גדל מתקרת הפרוזדור: המחיצה הראשונה (septum primum). הפתח בין שוליה התחתונים לכריות הוא הפתח הראשון (ostium primum).", c: [{ s: "EMB", p: 237, q: "This crest is the first portion of the septum" }, { s: "EMB", p: 238, fig: "11.14" }] },
+        { t: "הכריות גדלות לאורך שולי המחיצה וסוגרות את הפתח הראשון. לפני כן מות תאים יוצר נקבים בחלק העליון של המחיצה, והם מתאחדים לפתח השני (ostium secundum). כך הדם ממשיך לזרום מימין לשמאל.", c: [{ s: "EMB", p: 237, q: "Coalescence of these perforations forms the" }] },
+        { t: "אחר כך נוצר קפל חדש: המחיצה השנייה (septum secundum). היא לעולם אינה מחיצה שלמה, ושוליה מכסים את הפתח השני.", c: [{ s: "EMB", p: 237, q: "never forms a complete partition in the atrial" }] },
+        { t: "הפתח שהמחיצה השנייה משאירה הוא הנקב הסגלגל (foramen ovale). שארית המחיצה הראשונה היא המסתם שלו. דרך הסדק האלכסוני הדם זורם מהפרוזדור הימני לשמאלי.", c: [{ s: "EMB", p: 237, q: "The opening left by the septum secundum is called the oval foramen" }] },
+        { t: "אחרי הלידה, כשזרימת הריאות מתחילה והלחץ בפרוזדור השמאלי עולה, המסתם נלחץ אל המחיצה השנייה והנקב נסגר. בכ־20% האיחוי אינו שלם ונשאר סדק צר: נקב סגלגל פתוח לבדיקה (probe patency).", c: [{ s: "EMB", p: 237, q: "After birth, when lung circulation begins" }, { s: "EMB", p: 238, q: "probe patency of the oval foramen" }] },
+        { t: "בפרוזדור השמאלי צומח וריד ריאה אחד מהדופן האחורית. ענפיו נכללים בדופן, ובסוף נכנסים ארבעה ורידי ריאה. החלק החלק של הפרוזדור השמאלי מקורו בוורידי הריאה; הפרוזדור העוברי המקורי נשאר כאוזנית (atrial appendage) המרושתת.", c: [{ s: "EMB", p: 239, q: "ultimately four pulmonary veins enter" }, { s: "EMB", p: 239, fig: "11.15" }] },
+        { t: "בצד ימין הפרוזדור העוברי הופך לאוזנית הימנית עם שרירי המסרק (pectinate muscles), והחלק החלק בא מהקרן הימנית של הסינוס.", c: [{ s: "EMB", p: 239, q: "containing the pectinate muscles" }] }
+      ] },
+      { h: "התעלה הפרוזדורית־חדרית והמסתמים", covers: ["SEPTUM FORMATION IN THE ATRIOVENTRICULAR CANAL", "Atrioventricular Valves"], pts: [
+        { t: "בסוף השבוע הרביעי מופיעות שתי כריות, עליונה ותחתונה, בתעלה הפרוזדורית־חדרית. בהתחלה התעלה מובילה רק לחדר השמאלי הראשוני.", c: [{ s: "EMB", p: 239, q: "the atrioventricular endocardial cushions, appear" }] },
+        { t: "בסוף השבוע החמישי התעלה מתרחבת ימינה, והדם מגיע ישירות לשני החדרים. גם שתי כריות צדיות מופיעות.", c: [{ s: "EMB", p: 239, q: "now has direct access to the primitive left as well as the primitive right ventricle" }] },
+        { t: "הכריות העליונה והתחתונה מתאחות, ובסוף השבוע החמישי התעלה מתחלקת לפתח ימני ושמאלי.", c: [{ s: "EMB", p: 239, q: "resulting in a complete division of the" }, { s: "EMB", p: 240, fig: "11.16" }] },
+        { t: "סביב כל פתח רקמה מתרבה. זרם הדם מחלל אותה מצד החדר, ונוצרים מסתמים שמחוברים לדופן החדר בחוטי שריר. השריר מתנוון ומוחלף ברקמת חיבור צפופה.", c: [{ s: "EMB", p: 242, q: "When the bloodstream hollows out and thins tissue" }] },
+        { t: "המסתמים מחוברים לשרירים הפפילריים (papillary muscles) בגידים (chordae tendineae). משמאל נוצר המסתם הדו־צניפי (mitral), ומימין המסתם התלת־צניפי (tricuspid).", c: [{ s: "EMB", p: 242, q: "constituting the bicuspid, or" }, { s: "EMB", p: 242, fig: "11.18" }] }
+      ] },
+      { h: "מומי לב: גורמים ופגמים במחיצת הפרוזדורים", covers: ["Heart Defects"], pts: [
+        { t: "מומי לב וכלי דם הם הקבוצה הגדולה ביותר של מומים מולדים: 1% מהיילודים החיים, ופי 10 בלידות מת.", c: [{ s: "EMB", p: 242, q: "accounting for 1% of malformations among live-born infants" }] },
+        { t: "8% מהם גנטיים, 2% סביבתיים, והרוב רב־גורמיים. טרטוגנים: אדמת, תלידומיד, איזוטרטינואין ואלכוהול. גם סוכרת תלוית אינסולין ויתר לחץ דם של האם נקשרו למומי לב.", c: [{ s: "EMB", p: 242, q: "It is estimated that 8%" }, { s: "EMB", p: 242, q: "Maternal diseases, such as insulin-dependent diabetes" }] },
+        { t: "6% עד 10% מהיילודים עם מום לב סובלים מחריגה כרומוזומלית לא מאוזנת. 33% מהילדים עם חריגה כרומוזומלית סובלים ממום לב, וכמעט 100% בטריזומיה 18. מומי לב מופיעים גם בתסמונות דיג'ורג', גולדנהאר ודאון.", c: [{ s: "EMB", p: 242, q: "6 to 10% of newborns with cardiac defects" }, { s: "EMB", p: 243, q: "nearly 100% in children with trisomy 18" }] },
+        { t: "מוטציות ב־NKX2.5 גורמות לפגם במחיצת הפרוזדורים מסוג secundum ולעיכוב בהולכה. מוטציות ב־TBX5 גורמות לתסמונת הולט־אורם (Holt-Oram): מומים בצד הרדיאלי של היד ופגם במחיצת הפרוזדורים.", c: [{ s: "EMB", p: 243, q: "Mutations in the TBX5 gene result in" }] },
+        { t: "פגם במחיצה בין הפרוזדורים (ASD, atrial septal defect): 6.4 ל־10,000 לידות, פי 2 בבנות. החשוב: פגם ostium secundum, פתח גדול בין הפרוזדורים, ממות תאים מוגזמת במחיצה הראשונה או מהתפתחות חסרה של המחיצה השנייה.", c: [{ s: "EMB", p: 243, q: "with an incidence of 6.4/10,000 births" }, { s: "EMB", p: 244, fig: "11.19" }] },
+        { t: "החמור ביותר: היעדר מלא של המחיצה (common atrium), תמיד עם מומים קשים נוספים. סגירה מוקדמת של הנקב הסגלגל לפני הלידה גורמת להגדלה ניכרת של הלב הימני ולתת־פיתוח של השמאלי; המוות בדרך כלל זמן קצר אחרי הלידה.", c: [{ s: "EMB", p: 243, q: "premature closure of the oval foramen" }] },
+        { t: "באולטרסאונד האזור נראה כצלב: המחיצות הן העמוד, והכריות הן הקורה. שלמות הצלב סימן חשוב. כשהכריות אינן מתאחות נוצרת תעלה פרוזדורית־חדרית מתמשכת (persistent AV canal), עם פגם במחיצות.", c: [{ s: "EMB", p: 243, q: "The integrity of this cross is an important sign" }, { s: "EMB", p: 245, fig: "11.20" }] },
+        { t: "איחוי חלקי של הכריות: פגם ostium primum במחיצת הפרוזדורים, עם מחיצת חדרים סגורה, ובדרך כלל סדק בעלה הקדמי של המסתם התלת־צניפי.", c: [{ s: "EMB", p: 244, q: "the ostium primum defect" }] },
+        { t: "אטרזיה של המסתם התלת־צניפי (tricuspid atresia): הפתח הימני נסגר. תמיד עם נקב סגלגל פתוח, פגם במחיצת החדרים, חדר ימין קטן וחדר שמאל מוגדל.", c: [{ s: "EMB", p: 244, q: "Tricuspid atresia is always associated with" }] }
+      ] },
+      { h: "חלוקת דרך היציאה והמחיצה בין החדרים", covers: ["SEPTUM FORMATION IN THE TRUNCUS ARTERIOSUS AND CONUS CORDIS", "SEPTUM FORMATION IN THE VENTRICLES", "Semilunar Valves"], pts: [
+        { t: "בשבוע החמישי מופיעים בטרונקוס שני רכסים נגדיים. הם גדלים ומתפתלים זה סביב זה, ואחרי האיחוי יוצרים את המחיצה הספירלית בין אבי העורקים לעורק הריאה (aorticopulmonary septum).", c: [{ s: "EMB", p: 245, q: "the ridges form the aorticopulmonary septum" }, { s: "EMB", p: 247, fig: "11.22" }] },
+        { t: "גם בקונוס נוצרות כריות שמתאחות עם מחיצת הטרונקוס ומחלקות את הקונוס לדרך היציאה של חדר ימין ושל חדר שמאל.", c: [{ s: "EMB", p: 246, q: "the septum divides the conus into an anterolateral portion" }] },
+        { t: "תאי ציצת העצבים מאזור המוח האחורי תורמים לכריות הקונוס והטרונקוס. פגיעה בהם גורמת לטטרלוגיה של פאלו, היצרות עורק הריאה, היפוך העורקים הגדולים וטרונקוס מתמשך, ולעתים גם למומי פנים.", c: [{ s: "EMB", p: 246, q: "Neural crest cells, migrating from the edges of the neural folds" }] },
+        { t: "בסוף השבוע הרביעי החדרים מתרחבים. הדפנות הפנימיות שלהם נצמדות ומתאחות למחיצה השרירית בין החדרים (muscular interventricular septum).", c: [{ s: "EMB", p: 246, q: "forming the muscular interventricular septum" }] },
+        { t: "הנקב הבין־חדרי שמעל המחיצה השרירית נסגר ברקמה מהכרית התחתונה ומכריות הקונוס. כך נוצר החלק הקרומי (membranous) של המחיצה בין החדרים.", c: [{ s: "EMB", p: 248, q: "Complete closure of the interventricular foramen forms the membranous part" }, { s: "EMB", p: 250, fig: "11.25" }] },
+        { t: "המסתמים הסהרוניים (semilunar valves) מתחילים כפקעות קטנות על רכסי הטרונקוס, שלוש בכל תעלה. הן מתחללות מלמעלה ויוצרות את המסתמים. גם תאי ציצת העצבים תורמים להם.", c: [{ s: "EMB", p: 249, q: "forming the semilunar valves" }, { s: "EMB", p: 251, fig: "11.27" }] }
+      ] },
+      { h: "מומים בחדרים ובדרך היציאה, ומערכת ההולכה", fig: "fallot", covers: ["Formation of the Conducting System of the Heart"], pts: [
+        { t: "פגם במחיצה בין החדרים (VSD, ventricular septal defect) בחלק הקרומי הוא מום הלב השכיח ביותר: 12 ל־10,000 לידות כמום בודד. לעתים קרובות הוא מלווה בבעיות בחלוקת הקונוטרונקוס. לפעמים הפגם כולל גם את החלק השרירי.", c: [{ s: "EMB", p: 249, q: "is the most common congenital cardiac malformation" }, { s: "EMB", p: 250, q: "Occasionally the defect is not restricted to the membranous part" }] },
+        { t: "לפי גודל הפתח, עורק הריאה עשוי להוביל פי 1.2 עד 1.7 יותר דם מאבי העורקים.", c: [{ s: "EMB", p: 250, q: "1.2 to 1.7 times as abundant" }] },
+        { t: "טטרלוגיה של פאלו (tetralogy of Fallot), המום השכיח ביותר באזור הקונוטרונקלי: המחיצה זזה קדימה והקונוס מתחלק לא שווה. ארבעה שינויים: היצרות דרך היציאה של חדר ימין (pulmonary infundibular stenosis), פגם גדול במחיצת החדרים, אבי עורקים רוכב (overriding aorta) מעל הפגם, ועיבוי דופן חדר ימין. לא קטלני; 9.6 ל־10,000.", c: [{ s: "EMB", p: 250, q: "Tetralogy of Fallot, the most frequently occurring abnormality" }, { s: "EMB", p: 251, q: "which is" }, { s: "EMB", p: 252, fig: "11.29" }] },
+        { t: "טרונקוס מתמשך (persistent truncus arteriosus): הרכסים אינם מתאחים. 0.8 ל־10,000. תמיד עם פגם במחיצת החדרים; הטרונקוס רוכב על שני החדרים.", c: [{ s: "EMB", p: 251, q: "Persistent truncus arteriosus results when" }, { s: "EMB", p: 253, fig: "11.30" }] },
+        { t: "היפוך העורקים הגדולים (transposition of the great vessels): המחיצה יורדת ישר במקום בספירלה. אבי העורקים יוצא מחדר ימין ועורק הריאה מחדר שמאל. 4.8 ל־10,000. בדרך כלל עם צינור עורקים פתוח.", c: [{ s: "EMB", p: 251, q: "Transposition of the great vessels occurs when" }, { s: "EMB", p: 252, q: "It is usually accompanied by" }] },
+        { t: "היצרות מסתמית (valvular stenosis) של עורק הריאה או אבי העורקים: המסתמים הסהרוניים מאוחים. כ־3 עד 4 ל־10,000 לכל אחד. בהיצרות ריאתית הנקב הסגלגל הוא המוצא היחיד מהלב הימני, וצינור העורקים הוא הדרך היחידה לריאות.", c: [{ s: "EMB", p: 253, q: "Valvular stenosis of the pulmonary artery or aorta" }, { s: "EMB", p: 254, q: "The ductus arteriosus, always patent" }] },
+        { t: "באטרזיה של מסתם אבי העורקים אבי העורקים, חדר שמאל ופרוזדור שמאל לא מפותחים, וצינור העורקים מזרים דם לאבי העורקים. אקטופיה קורדיס (ectopia cordis): הלב על פני החזה, כי דופן הגוף הגחונית לא נסגרה.", c: [{ s: "EMB", p: 254, q: "aortic valvular" }, { s: "EMB", p: 254, q: "Ectopia cordis is a rare anomaly" }] },
+        { t: "מערכת ההולכה: קוצב הלב נמצא בהתחלה בחלק הזנבי של צינור הלב השמאלי, ואחר כך בסינוס הוורידי. כשהסינוס נכלל בפרוזדור הימני נוצרת קשרת הסינוס (sinuatrial node) ליד פתח הווריד הנבוב העליון.", c: [{ s: "EMB", p: 254, q: "Thus, the sinuatrial node is formed" }] },
+        { t: "הקשרת הפרוזדורית־חדרית וצרור היס (bundle of His) באים מתאים בדופן השמאלית של הסינוס הוורידי ומהתעלה הפרוזדורית־חדרית.", c: [{ s: "EMB", p: 254, q: "The atrioventricular node and bundle (bundle of His)" }] }
+      ] }
+    ],
+    quiz: [
+      { sec: "המחיצה בין הפרוזדורים והנקב הסגלגל", q: "מה יוצר את המסתם של הנקב הסגלגל?", o: ["שארית המחיצה הראשונה", "המחיצה השנייה", "הכרית האנדוקרדיאלית התחתונה", "מסתם הווריד הנבוב התחתון"], a: 0,
+        e: "החלק העליון של המחיצה הראשונה נעלם, והשארית הופכת למסתם הנקב הסגלגל.", c: [{ s: "EMB", p: 237, q: "The opening left by the septum secundum is called the oval foramen" }] },
+      { sec: "המחיצה בין הפרוזדורים והנקב הסגלגל", q: "באיזה אחוז מהאנשים נשאר נקב סגלגל פתוח לבדיקה (probe patency)?", o: ["כ־20%", "כ־1%", "כ־50%", "כ־80%"], a: 0,
+        e: "בכ־20% איחוי המחיצות אינו שלם ונשאר סדק צר.", c: [{ s: "EMB", p: 238, q: "probe patency of the oval foramen" }] },
+      { sec: "התעלה הפרוזדורית־חדרית והמסתמים", q: "כמה עלים במסתם הדו־צניפי (mitral), ובאיזה צד הוא?", o: ["שניים, בצד שמאל", "שלושה, בצד ימין", "שניים, בצד ימין", "שלושה, בצד שמאל"], a: 0,
+        e: "משמאל המסתם הדו־צניפי (שני עלים). מימין התלת־צניפי (שלושה).", c: [{ s: "EMB", p: 242, q: "constituting the bicuspid, or" }] },
+      { sec: "מומי לב: גורמים ופגמים במחיצת הפרוזדורים", q: "איזה אחוז מהיילודים החיים נולדים עם מומי לב וכלי דם, לפי הספר?", o: ["1%", "10%", "0.1%", "5%"], a: 0,
+        e: "1% מהיילודים החיים, ופי 10 בלידות מת.", c: [{ s: "EMB", p: 242, q: "accounting for 1% of malformations among live-born infants" }] },
+      { sec: "מומים בחדרים ובדרך היציאה, ומערכת ההולכה", q: "מהו מום הלב המולד השכיח ביותר לפי הספר?", o: ["פגם במחיצה בין החדרים (VSD)", "טטרלוגיה של פאלו", "היפוך העורקים הגדולים", "טרונקוס מתמשך"], a: 0,
+        e: "VSD בחלק הקרומי הוא השכיח ביותר: 12 ל־10,000 לידות כמום בודד.", c: [{ s: "EMB", p: 249, q: "is the most common congenital cardiac malformation" }] },
+      { sec: "מומים בחדרים ובדרך היציאה, ומערכת ההולכה", q: "איזה מהבאים אינו אחד מארבעת רכיבי טטרלוגיה של פאלו?", o: ["פגם במחיצה בין הפרוזדורים", "היצרות דרך היציאה של חדר ימין", "אבי עורקים רוכב", "עיבוי דופן חדר ימין"], a: 0,
+        e: "ארבעת הרכיבים: היצרות ריאתית, פגם גדול במחיצת החדרים, אבי עורקים רוכב ועיבוי חדר ימין.", c: [{ s: "EMB", p: 251, q: "which is" }] },
+      { sec: "חלוקת דרך היציאה והמחיצה בין החדרים", q: "פגיעה באילו תאים גורמת גם למומי דרך היציאה של הלב וגם למומי פנים?", o: ["תאי ציצת העצבים", "תאי האפיקרדיום", "תאי הסינוס הוורידי", "תאי האנדודרם"], a: 0,
+        e: "תאי ציצת העצבים תורמים לכריות הקונוטרונקליות ולראש ולפנים.", c: [{ s: "EMB", p: 246, q: "Neural crest cells, migrating from the edges of the neural folds" }] }
+    ]
+  },
+  {
+    id: "vessels", unit: 1, src: "EMB", draft: 1, title: "כלי הדם: עורקים, ורידים ולימפה", pages: "EMB 255–271",
+    concept: {
+      what: "קשתות אבי העורקים בצוואר העובר הופכות לעורקי הראש, לקשת אבי העורקים ולעורק הריאה. שלוש מערכות ורידים הופכות למערכת השער, לוורידים הנבובים ולוורידי הטבור.",
+      why: "מכאן מגיעים צינור העורקים (ductus arteriosus), כלי הטבור וצינור הוורידים (ductus venosus), שמרכזיים במחזור הדם העוברי ובמעבר ללידה.",
+      c: [{ s: "EMB", p: 272, q: "Four important derivatives of the original aortic arch system" }, { s: "EMB", p: 272, q: "Three systems can be recognized" }]
+    },
+    lesson: [
+      { h: "קשתות אבי העורקים", fig: "arches", covers: ["Vascular Development", "ARTERIAL SYSTEM", "Aortic Arches"], pts: [
+        { t: "כשקשתות הלוע נוצרות בשבועות 4 ו־5, כל קשת מקבלת עצב גולגולתי ועורק משלה. העורקים, קשתות אבי העורקים (aortic arches), יוצאים מהשק האאורטלי (aortic sac) ומסתיימים באבי העורקים הגביים.", c: [{ s: "EMB", p: 255, q: "each arch receives its own cranial nerve and its own artery" }, { s: "EMB", p: 255, fig: "11.33" }] },
+        { t: "הקשתות מופיעות מהראש לזנב, ולא כולן קיימות בבת אחת. יש חמישה זוגות; הקשת החמישית לא נוצרת או נסוגה, ולכן הן ממוספרות I, II, III, IV ו־VI.", c: [{ s: "EMB", p: 255, q: "giving rise to a total of five pairs of arteries" }] },
+        { t: "עד יום 27 רוב הקשת הראשונה נעלמת; נשאר העורק המקסילרי (maxillary artery). מהקשת השנייה נשארים עורק ההיואיד ועורק הסטפדיוס.", c: [{ s: "EMB", p: 255, q: "By day 27, most of the first aortic arch has disappeared" }, { s: "EMB", p: 256, q: "hyoid and stapedial arteries" }] },
+        { t: "הקשת השלישית: עורק התרדמה המשותף (common carotid) והחלק הראשון של עורק התרדמה הפנימי. עורק התרדמה החיצוני הוא נצר שלה.", c: [{ s: "EMB", p: 256, q: "The third aortic arch forms the common carotid artery" }] },
+        { t: "הקשת הרביעית: משמאל היא חלק מקשת אבי העורקים, בין עורק התרדמה המשותף השמאלי לעורק התת־בריחי השמאלי. מימין היא החלק הקרוב של העורק התת־בריחי הימני.", c: [{ s: "EMB", p: 256, q: "On the left it forms part of the arch of the aorta" }, { s: "EMB", p: 257, fig: "11.35" }] },
+        { t: "הקשת השישית, קשת הריאה: מימין החלק הקרוב הופך לעורק הריאה הימני והחלק הרחוק נעלם. משמאל החלק הרחוק נשאר לאורך ההיריון כצינור העורקים (ductus arteriosus).", c: [{ s: "EMB", p: 257, q: "The sixth aortic arch, also known as the pulmonary arch" }, { s: "EMB", p: 258, q: "On the left the distal part persists during" }] },
+        { t: "שינויים נוספים: הלב יורד לחזה, ועורקי התרדמה והעורק הזרועי־ראשי מתארכים. העורק התת־בריחי השמאלי עולה עד שמוצאו קרוב לעורק התרדמה המשותף השמאלי.", c: [{ s: "EMB", p: 258, q: "Hence the carotid and brachiocephalic arteries elongate" }] },
+        { t: "העצבים הגרוניים החוזרים (recurrent laryngeal nerves) נכרכים סביב הקשתות השישיות. מימין העצב עולה ונכרך סביב העורק התת־בריחי. משמאל הוא נשאר סביב צינור העורקים, שהופך לליגמנטום ארטריוזום (ligamentum arteriosum).", c: [{ s: "EMB", p: 259, q: "recurrent laryngeal nerve moves up and hooks around the right subclavian" }] }
+      ] },
+      { h: "עורקי החלמון והטבור, ומומי עורקים", covers: ["Vitelline and Umbilical Arteries", "Arterial System Defects"], pts: [
+        { t: "עורקי החלמון (vitelline arteries) מספקים בהתחלה את שק החלמון. הם מתאחים ויוצרים את עורקי המעי: הצליאק (celiac), המזנטרי העליון והמזנטרי התחתון, למעי הקדמי, האמצעי והאחורי.", c: [{ s: "EMB", p: 259, q: "In the adult they are represented by the celiac" }] },
+        { t: "עורקי הטבור (umbilical arteries) יוצאים בהתחלה מאבי העורקים הגבי ועוברים לשליה ליד האלנטואיס. בשבוע הרביעי הם מתחברים לעורק הכסל המשותף (common iliac).", c: [{ s: "EMB", p: 259, q: "each artery acquires a secondary connection" }] },
+        { t: "אחרי הלידה החלקים הקרובים נשארים כעורקי הכסל הפנימיים והעורקים הוסיקליים העליונים (superior vesical), והחלקים הרחוקים נסגרים לרצועות הטבור המדיאליות (medial umbilical ligaments).", c: [{ s: "EMB", p: 259, q: "the distal parts are obliterated" }] },
+        { t: "צינור העורקים נסגר תפקודית זמן קצר אחרי הלידה בכיווץ דופן השריר. סגירה אנטומית בהתעבות האינטימה נמשכת 1 עד 3 חודשים.", c: [{ s: "EMB", p: 259, q: "Anatomical closure by means of intima proliferation takes 1 to" }] },
+        { t: "צינור עורקים פתוח (PDA, patent ductus arteriosus): 8 ל־10,000 לידות, בעיקר בפגים. לבד או עם מומי לב אחרים; הפרשי לחץ גדולים בין אבי העורקים לעורק הריאה מונעים את סגירתו.", c: [{ s: "EMB", p: 259, q: "A patent ductus arteriosus, one of the most frequently occurring" }] },
+        { t: "היצרות אבי העורקים (coarctation of the aorta): 3.2 ל־10,000. אבי העורקים צר מתחת למוצא העורק התת־בריחי השמאלי, לפני צינור העורקים או אחריו. בסוג שאחרי הצינור, השכיח יותר, נוצרת זרימה עוקפת דרך העורקים הבין־צלעיים ועורקי החזה הפנימיים.", c: [{ s: "EMB", p: 259, q: "In coarctation of the aorta" }, { s: "EMB", p: 260, fig: "11.37" }] },
+        { t: "מוצא חריג של העורק התת־בריחי הימני: הוא עובר מאחורי הוושט, בדרך כלל בלי בעיה בבליעה או בנשימה.", c: [{ s: "EMB", p: 260, q: "Abnormal origin of the right subclavian artery" }, { s: "EMB", p: 261, q: "This" }] },
+        { t: "קשת אבי עורקים כפולה (double aortic arch) יוצרת טבעת סביב הקנה והוושט, ולעתים קרובות לוחצת עליהם וגורמת לקשיי נשימה ובליעה. בקשת אבי עורקים ימנית, ליגמנטום ארטריוזום שעובר מאחורי הוושט עלול לגרום לקשיי בליעה.", c: [{ s: "EMB", p: 261, q: "With a double aortic arch" }, { s: "EMB", p: 261, q: "In a right aortic arch" }] },
+        { t: "קשת אבי עורקים קטועה (interrupted aortic arch): הקשת הרביעית השמאלית נסגרת. צינור העורקים נשאר פתוח, והחלק התחתון של הגוף מקבל דם דל חמצן.", c: [{ s: "EMB", p: 261, q: "An interrupted aortic arch is caused by" }] }
+      ] },
+      { h: "מערכת הוורידים", covers: ["VENOUS SYSTEM", "Vitelline Veins", "Umbilical Veins", "Cardinal Veins"], pts: [
+        { t: "בשבוע החמישי יש שלושה זוגות ורידים: ורידי החלמון, משק החלמון לסינוס הוורידי; ורידי הטבור, מסיסי השליה, עם דם מחומצן לעובר; והוורידים הקרדינליים, שמנקזים את גוף העובר.", c: [{ s: "EMB", p: 261, q: "three pairs of major veins can be distinguished" }] },
+        { t: "ורידי החלמון יוצרים רשת סביב התריסריון. חבלי הכבד קוטעים אותם, ונוצרים הסינוסואידים של הכבד. הווריד הימני יוצר את החלק הכבדי של הווריד הנבוב התחתון, הרשת סביב התריסריון הופכת לווריד השער (portal vein), והווריד המזנטרי העליון בא מהווריד הימני.", c: [{ s: "EMB", p: 262, q: "the hepatic sinusoids" }, { s: "EMB", p: 263, q: "develops into a single vessel, the portal vein" }] },
+        { t: "ורידי הטבור: הימני והחלקים הקרובים נעלמים. וריד הטבור השמאלי לבדו מוביל דם מהשליה לכבד.", c: [{ s: "EMB", p: 264, q: "the left vein is the only one to carry blood from the placenta" }] },
+        { t: "כשזרימת השליה גדלה נוצר חיבור ישיר בין וריד הטבור השמאלי לווריד הנבוב: צינור הוורידים (ductus venosus), שעוקף את הכבד. אחרי הלידה וריד הטבור הופך לליגמנטום טרס (ligamentum teres hepatis), וצינור הוורידים לליגמנטום ונוזום (ligamentum venosum).", c: [{ s: "EMB", p: 264, q: "This vessel bypasses the sinusoidal plexus" }, { s: "EMB", p: 263, fig: "11.43" }] },
+        { t: "הוורידים הקרדינליים הקדמיים מנקזים את הראש, והאחוריים את שאר הגוף. בשבועות 5 עד 7 מופיעים ורידים נוספים: תת־קרדינליים (כליות), סקרו־קרדינליים (גפיים תחתונות) ועל־קרדינליים (דופן הגוף).", c: [{ s: "EMB", p: 264, q: "the subcardinal veins, which mainly drain the kidneys" }] },
+        { t: "חיבורים בין שמאל לימין מעבירים דם לצד ימין. מהם נוצרים הווריד הזרועי־ראשי השמאלי, וריד הכליה השמאלי ווריד הכסל המשותף השמאלי. הווריד הנבוב העליון נוצר מהקרדינלי המשותף הימני ומהקדמי הימני.", c: [{ s: "EMB", p: 264, q: "develops into the" }, { s: "EMB", p: 264, q: "forms the left renal" }] },
+        { t: "הווריד הנבוב התחתון בנוי משלושה מקטעים: כבדי (מווריד החלמון הימני), כלייתי (מהתת־קרדינלי הימני) וסקרו־קרדינלי. ורידי האזיגוס וההמיאזיגוס נוצרים מהעל־קרדינליים.", c: [{ s: "EMB", p: 265, q: "the inferior vena cava, consisting of hepatic, renal, and" }, { s: "EMB", p: 265, fig: "11.44" }] }
+      ] },
+      { h: "מומי ורידים ומערכת הלימפה", covers: ["Venous System Defects", "Lymphatic System"], pts: [
+        { t: "ההתפתחות המסובכת של הוורידים הנבובים מסבירה למה סטיות מהמבנה התקין שכיחות.", c: [{ s: "EMB", p: 265, q: "deviations from the normal pattern are common" }] },
+        { t: "וריד נבוב תחתון כפול: הסקרו־קרדינלי השמאלי שומר על חיבורו לתת־קרדינלי השמאלי. היעדר וריד נבוב תחתון: הדם מהחלק התחתון מגיע ללב דרך האזיגוס והווריד הנבוב העליון; בדרך כלל עם מומי לב.", c: [{ s: "EMB", p: 266, q: "A double inferior vena cava occurs when" }, { s: "EMB", p: 266, q: "Absence of the inferior vena cava arises" }] },
+        { t: "וריד נבוב עליון שמאלי, או וריד נבוב עליון כפול: הקרדינלי הקדמי השמאלי נשאר, ומתנקז לפרוזדור הימני דרך הסינוס הכלילי.", c: [{ s: "EMB", p: 266, q: "Left superior vena cava is caused by" }, { s: "EMB", p: 266, q: "A double superior vena cava" }] },
+        { t: "מערכת הלימפה מתחילה להתפתח מאוחר ממערכת הדם, רק בשבוע החמישי. מקור כלי הלימפה אינו ברור.", c: [{ s: "EMB", p: 270, q: "not appearing until the fifth week of gestation" }] },
+        { t: "בגוף הפרק (עמוד 270) נוצרים שישה שקי לימפה ראשוניים: שני שקי צוואר (jugular), שני שקי כסל (iliac), שק רטרופריטונאלי אחד, וציסטרנה כילי (cisterna chyli) אחת. בסיכום (עמוד 273) כתוב \"חמישה שקים\", אבל הרשימה שם מונה שישה.", c: [{ s: "EMB", p: 270, q: "Six primary lymph sacs" }, { s: "EMB", p: 273, q: "originating as five sacs" }] },
+        { t: "צינור החזה (thoracic duct) נוצר מהחלק הרחוק של צינור החזה הימני, מהחיבור ביניהם ומהחלק הקרוב של השמאלי. צינור הלימפה הימני נוצר מהחלק הקרוב של הימני. שניהם מתנקזים למפגש הווריד הצווארי הפנימי והתת־בריחי.", c: [{ s: "EMB", p: 271, q: "The thoracic duct then" }] }
+      ] }
+    ],
+    quiz: [
+      { sec: "קשתות אבי העורקים", q: "מה נוצר מהחלק הרחוק של הקשת השישית השמאלית?", o: ["צינור העורקים (ductus arteriosus)", "עורק התרדמה המשותף", "קשת אבי העורקים", "העורק התת־בריחי הימני"], a: 0,
+        e: "החלק הרחוק של הקשת השישית השמאלית הוא צינור העורקים, שהופך אחרי הלידה לליגמנטום ארטריוזום.", c: [{ s: "EMB", p: 258, q: "On the left the distal part persists during" }] },
+      { sec: "קשתות אבי העורקים", q: "מה נוצר מהקשת הרביעית השמאלית?", o: ["חלק מקשת אבי העורקים", "עורק הריאה", "עורק התרדמה הפנימי", "העורק המקסילרי"], a: 0,
+        e: "משמאל הקשת הרביעית היא חלק מקשת אבי העורקים. מימין היא החלק הקרוב של העורק התת־בריחי.", c: [{ s: "EMB", p: 256, q: "On the left it forms part of the arch of the aorta" }] },
+      { sec: "עורקי החלמון והטבור, ומומי עורקים", q: "מה נוצר מהחלקים הרחוקים של עורקי הטבור אחרי הלידה?", o: ["רצועות הטבור המדיאליות", "ליגמנטום טרס", "ליגמנטום ונוזום", "עורקי הכסל הפנימיים"], a: 0,
+        e: "החלקים הרחוקים נסגרים לרצועות הטבור המדיאליות; הקרובים נשארים כעורקים הוסיקליים העליונים.", c: [{ s: "EMB", p: 259, q: "the distal parts are obliterated" }] },
+      { sec: "עורקי החלמון והטבור, ומומי עורקים", q: "איזה מום בכלי הדם עלול לגרום לקשיי בליעה ונשימה?", o: ["קשת אבי עורקים כפולה", "צינור עורקים פתוח", "וריד נבוב תחתון כפול", "היעדר וריד נבוב תחתון"], a: 0,
+        e: "קשת כפולה יוצרת טבעת סביב הקנה והוושט ולוחצת עליהם.", c: [{ s: "EMB", p: 261, q: "With a double aortic arch" }] },
+      { sec: "מערכת הוורידים", q: "מהו צינור הוורידים (ductus venosus)?", o: ["חיבור בין וריד הטבור השמאלי לווריד הנבוב, שעוקף את הכבד", "חיבור בין עורק הריאה לאבי העורקים", "פתח בין הפרוזדורים", "וריד שמנקז את הכליות"], a: 0,
+        e: "צינור הוורידים עוקף את הסינוסואידים של הכבד. אחרי הלידה הוא הופך לליגמנטום ונוזום.", c: [{ s: "EMB", p: 264, q: "This vessel bypasses the sinusoidal plexus" }] }
+    ]
+  },
+  {
+    id: "fcirc", unit: 1, src: "EMB", draft: 1, title: "מחזור הדם העוברי והשינויים בלידה", pages: "EMB 267–273",
+    concept: {
+      what: "לפני הלידה השליה מספקת חמצן, ושלושה קיצורי דרך מסיטים את הדם: צינור הוורידים, הנקב הסגלגל וצינור העורקים. בלידה הם נסגרים, והריאות מקבלות את חילוף הגזים.",
+      why: "זה הבסיס להבנת המעבר של היילוד לנשימה עצמאית, כיחלון בבכי ביילוד, וצינור עורקים פתוח בפגים.",
+      c: [{ s: "EMB", p: 272, q: "During prenatal life the placental circulation provides" }, { s: "EMB", p: 269, q: "Changes in the vascular system at birth are caused by" }]
+    },
+    lesson: [
+      { h: "מחזור הדם העוברי", fig: "fcircpath", covers: ["Circulation Before and After Birth", "FETAL CIRCULATION"], pts: [
+        { t: "לפני הלידה דם מהשליה, רווי כ־80% בחמצן, חוזר לעובר בווריד הטבור (umbilical vein).", c: [{ s: "EMB", p: 267, q: "about 80% saturated with oxygen" }] },
+        { t: "ליד הכבד רוב הדם עובר בצינור הוורידים (ductus venosus) ישר לווריד הנבוב התחתון, ועוקף את הכבד. כמות קטנה נכנסת לסינוסואידים של הכבד ומתערבבת עם דם ממערכת השער.", c: [{ s: "EMB", p: 267, q: "most of" }, { s: "EMB", p: 268, fig: "11.47" }] },
+        { t: "סוגר (sphincter) בצינור הוורידים מווסת את הזרימה. הוא נסגר כשציר רחם מעלה מאוד את ההחזר הוורידי, וכך מונע עומס פתאומי על הלב.", c: [{ s: "EMB", p: 267, q: "This sphincter closes when a" }] },
+        { t: "בווריד הנבוב התחתון דם השליה מתערבב עם דם דל חמצן מהגפיים התחתונות, ונכנס לפרוזדור הימני. מסתם הווריד הנבוב התחתון מכוון אותו אל הנקב הסגלגל, ורובו עובר ישר לפרוזדור השמאלי.", c: [{ s: "EMB", p: 267, q: "most of the blood passes directly into the left atrium" }] },
+        { t: "כמות קטנה נעצרת בשפה התחתונה של המחיצה השנייה (crista dividens), ונשארת בפרוזדור הימני. שם היא מתערבבת עם דם דל חמצן מהראש והזרועות, שמגיע בווריד הנבוב העליון.", c: [{ s: "EMB", p: 267, q: "the crista dividens" }] },
+        { t: "מהפרוזדור השמאלי הדם עובר לחדר השמאלי ולאבי העורקים העולה. העורקים הכליליים ועורקי התרדמה הם הענפים הראשונים, ולכן שריר הלב והמוח מקבלים דם מחומצן היטב.", c: [{ s: "EMB", p: 267, q: "the heart musculature and the brain are supplied with well" }] },
+        { t: "דם דל חמצן מהווריד הנבוב העליון עובר דרך החדר הימני לגזע עורק הריאה. התנגודת בכלי הריאה גבוהה, ולכן רוב הדם עובר בצינור העורקים (ductus arteriosus) ישר לאבי העורקים היורד.", c: [{ s: "EMB", p: 268, q: "pulmonary vessels is high" }] },
+        { t: "מאבי העורקים היורד הדם חוזר לשליה בשני עורקי הטבור. רוויון החמצן בעורקי הטבור כ־58%.", c: [{ s: "EMB", p: 268, q: "The oxygen saturation in the umbilical arteries is approximately 58%" }] },
+        { t: "הדם מאבד חמצן בדרך בגלל ערבוב בחמישה מקומות: בכבד, בווריד הנבוב התחתון, בפרוזדור הימני, בפרוזדור השמאלי, ובכניסת צינור העורקים לאבי העורקים היורד.", c: [{ s: "EMB", p: 269, q: "mixing may occur in the following places" }] }
+      ] },
+      { h: "השינויים בלידה", fig: "remnants", covers: ["CIRCULATORY CHANGES AT BIRTH"], pts: [
+        { t: "השינויים בלידה נגרמים מהפסקת זרימת השליה ומתחילת הנשימה.", c: [{ s: "EMB", p: 269, q: "Changes in the vascular system at birth are caused by" }] },
+        { t: "צינור העורקים נסגר בכיווץ דופן השריר, והזרימה בריאות עולה מהר. הלחץ בפרוזדור השמאלי עולה, והלחץ בימני יורד כי זרימת השליה נפסקה. המחיצה הראשונה נצמדת לשנייה, והנקב הסגלגל נסגר תפקודית.", c: [{ s: "EMB", p: 269, q: "and functionally the oval foramen closes" }] },
+        { t: "עורקי הטבור נסגרים בכיווץ השריר החלק, כנראה בגלל גירוי חום, גירוי מכני ושינוי בריכוז החמצן. הסגירה התפקודית תוך דקות; הסגירה בסיבים נמשכת 2 עד 3 חודשים. הם הופכים לרצועות הטבור המדיאליות, והחלקים הקרובים לעורקים הוסיקליים העליונים.", c: [{ s: "EMB", p: 269, q: "Functionally the arteries close a" }, { s: "EMB", p: 269, q: "the proximal portions remain open as" }] },
+        { t: "וריד הטבור וצינור הוורידים נסגרים זמן קצר אחרי עורקי הטבור. לכן דם מהשליה יכול להיכנס ליילוד זמן מה אחרי הלידה.", c: [{ s: "EMB", p: 269, q: "Hence blood from the placenta may enter the" }] },
+        { t: "וריד הטבור הופך לליגמנטום טרס (ligamentum teres hepatis) בשפה התחתונה של הרצועה הסהרונית. צינור הוורידים הופך לליגמנטום ונוזום (ligamentum venosum).", c: [{ s: "EMB", p: 269, q: "the umbilical vein forms" }] },
+        { t: "צינור העורקים נסגר כמעט מיד אחרי הלידה בכיווץ השריר, בתיווך ברדיקינין (bradykinin) שמשתחרר מהריאות בניפוח הראשון. הסגירה האנטומית נמשכת 1 עד 3 חודשים. במבוגר הוא ליגמנטום ארטריוזום.", c: [{ s: "EMB", p: 269, q: "it is mediated by bradykinin" }] },
+        { t: "הנשימה הראשונה לוחצת את המחיצה הראשונה אל השנייה. בימים הראשונים הסגירה הפיכה: בכי יוצר זרימה מימין לשמאל, וזה מסביר תקופות של כיחלון (cyanosis) ביילוד.", c: [{ s: "EMB", p: 269, q: "which accounts for cyanotic periods in the newborn" }, { s: "EMB", p: 270, fig: "11.48" }] },
+        { t: "הצמדה קבועה מובילה לאיחוי המחיצות בתוך כשנה. ב־20% הסגירה האנטומית לעולם אינה מושלמת (probe patent foramen ovale).", c: [{ s: "EMB", p: 269, q: "leads to fusion of the two septa in about 1 year" }] }
+      ] },
+      { h: "סיכום פרק 11 ושאלות לתרגול", covers: ["Summary", "Problems to Solve"], pts: [
+        { t: "כל מערכת הדם, הלב, כלי הדם ותאי הדם, מקורה במזודרם. ביום 22 שני הצינורות כבר צינור לב אחד, ובשבועות 4 עד 7 הלב מתחלק לארבעה חדרים.", c: [{ s: "EMB", p: 271, q: "originates from the mesodermal germ layer" }] },
+        { t: "שלוש מערכות ורידים: החלמון הופכת למערכת השער, הקרדינלית למערכת הוורידים הנבובים, והטבורית נעלמת אחרי הלידה.", c: [{ s: "EMB", p: 272, q: "Three systems can be recognized" }] },
+        { t: "בלידה ובחודשים הראשונים: צינור העורקים נסגר; הנקב הסגלגל נסגר; וריד הטבור וצינור הוורידים הופכים לליגמנטום טרס ולליגמנטום ונוזום; עורקי הטבור הופכים לרצועות הטבור המדיאליות.", c: [{ s: "EMB", p: 273, q: "following changes take place at birth" }, { s: "EMB", p: 273, q: "the umbilical arteries form" }] },
+        { t: "שאלות לתרגול מהספר: באולטרסאונד בשבוע 12 חסר חלק מתחת לקורת \"הצלב\" בתמונת ארבעת החדרים; יילוד עם מומי פנים קשים והיפוך העורקים הגדולים; איזו רקמה מחלקת את הלב; ומטופלת עם קושי בבליעה.", c: [{ s: "EMB", p: 273, q: "reveals an abnormal image of the fetal heart" }] },
+        { t: "התשובות אינן בעותק הספר. רמזים מהפרק: הצלב בעמוד 243; ציצת העצבים בעמוד 246; הכריות האנדוקרדיאליות בעמוד 236; מומי קשת אבי העורקים בעמוד 261.", c: [{ s: "EMB", p: 243, q: "The integrity of this cross is an important sign" }, { s: "EMB", p: 246, q: "Neural crest cells, migrating from the edges of the neural folds" }, { s: "EMB", p: 236, q: "known as endocardial cushions" }, { s: "EMB", p: 261, q: "With a double aortic arch" }] }
+      ] }
+    ],
+    quiz: [
+      { sec: "מחזור הדם העוברי", q: "מהו רוויון החמצן בדם שמגיע מהשליה בווריד הטבור?", o: ["כ־80%", "כ־58%", "כ־100%", "כ־30%"], a: 0,
+        e: "בווריד הטבור כ־80%. בעורקי הטבור, בדרך חזרה לשליה, כ־58%.", c: [{ s: "EMB", p: 267, q: "about 80% saturated with oxygen" }] },
+      { sec: "מחזור הדם העוברי", q: "למה רוב הדם בעורק הריאה של העובר עובר לאבי העורקים ולא לריאות?", o: ["התנגודת בכלי הריאה גבוהה", "עורק הריאה סגור", "הנקב הסגלגל מסיט אותו", "הריאות כבר נושמות"], a: 0,
+        e: "בעובר התנגודת בכלי הריאה גבוהה, ולכן רוב הדם עובר בצינור העורקים לאבי העורקים היורד.", c: [{ s: "EMB", p: 268, q: "pulmonary vessels is high" }] },
+      { sec: "מחזור הדם העוברי", q: "אילו איברים מקבלים את הדם המחומצן ביותר בעובר?", o: ["שריר הלב והמוח", "הכליות והגפיים התחתונות", "הריאות", "הכבד והמעי"], a: 0,
+        e: "העורקים הכליליים ועורקי התרדמה הם הענפים הראשונים של אבי העורקים העולה.", c: [{ s: "EMB", p: 267, q: "the heart musculature and the brain are supplied with well" }] },
+      { sec: "השינויים בלידה", q: "מה גורם לסגירה התפקודית של הנקב הסגלגל בלידה?", o: ["עליית הלחץ בפרוזדור השמאלי וירידתו בימני", "כיווץ שריר בדופן הנקב", "ברדיקינין מהריאות", "גדילת המחיצה השנייה"], a: 0,
+        e: "הלחץ בפרוזדור השמאלי עולה (יותר דם מהריאות) ובימני יורד (אין זרימת שליה). המחיצה הראשונה נצמדת לשנייה.", c: [{ s: "EMB", p: 269, q: "and functionally the oval foramen closes" }] },
+      { sec: "השינויים בלידה", q: "למה יילוד עלול להיות כחלחל בזמן בכי בימים הראשונים?", o: ["סגירת הנקב הסגלגל עדיין הפיכה, והבכי יוצר זרימה מימין לשמאל", "צינור הוורידים נפתח מחדש", "עורקי הטבור עדיין פתוחים", "הריאות עוד לא התחילו לעבוד"], a: 0,
+        e: "בימים הראשונים הסגירה הפיכה. בכי יוצר זרימה מימין לשמאל דרך הנקב, וזה גורם לכיחלון.", c: [{ s: "EMB", p: 269, q: "which accounts for cyanotic periods in the newborn" }] },
+      { sec: "השינויים בלידה", q: "מה מתווך את סגירת צינור העורקים אחרי הלידה?", o: ["ברדיקינין שמשתחרר מהריאות בניפוח הראשון", "עלייה בלחץ בפרוזדור השמאלי", "קשירת חבל הטבור", "hCG"], a: 0,
+        e: "צינור העורקים נסגר בכיווץ שריר, בתיווך ברדיקינין מהריאות. במבוגר הוא ליגמנטום ארטריוזום.", c: [{ s: "EMB", p: 269, q: "it is mediated by bradykinin" }] },
+      { sec: "השינויים בלידה", q: "למה דם מהשליה יכול להמשיך להגיע ליילוד זמן מה אחרי הלידה?", o: ["וריד הטבור נסגר מאוחר יותר מעורקי הטבור", "עורקי הטבור נסגרים אחרונים", "צינור העורקים נשאר פתוח", "הנקב הסגלגל פתוח"], a: 0,
+        e: "וריד הטבור וצינור הוורידים נסגרים זמן קצר אחרי עורקי הטבור.", c: [{ s: "EMB", p: 269, q: "Hence blood from the placenta may enter the" }] }
+    ]
   }
 ];
 
@@ -1301,6 +1553,13 @@ const MODULES = [
    guess  – shown before the rule as an unscored warm-up: { k: "guess", sit, o, a, why, c }
    worked – shown after the rule: { k: "worked", sit, steps, c } */
 const EX = {
+  "fcirc|מחזור הדם העוברי": {
+    k: "guess",
+    sit: "בעובר דם מחומצן מגיע מהשליה. איזה איבר, לדעתך, מקבל אותו ראשון ובריכוז הגבוה ביותר: המוח או הכליות?",
+    o: ["המוח (ושריר הלב)", "הכליות", "שניהם באותה מידה"], a: 0,
+    why: "הדם עובר מהפרוזדור הימני דרך הנקב הסגלגל לשמאלי, משם לאבי העורקים העולה. הענפים הראשונים הם העורקים הכליליים ועורקי התרדמה.",
+    c: [{ s: "EMB", p: 267, q: "most of the blood passes directly into the left atrium" }, { s: "EMB", p: 267, q: "the heart musculature and the brain are supplied with well" }]
+  },
   "terato|עקרונות הטרטולוגיה": {
     k: "guess",
     sit: "אישה מספרת שנטלה תרופה בשבוע 10 להתפתחות, אחרי תקופת העובר. היא שואלת: 'אז אין שום סיכון, נכון?' מה נכון לפי הספר?",
