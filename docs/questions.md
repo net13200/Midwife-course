@@ -74,3 +74,7 @@ Questions that came up while writing. Until each is answered, the app uses the c
 ## Chapter 17 (eye)
 
 34. **Rubella timing (pp. 424, 426).** The text says cataracts follow rubella "between the fourth and seventh weeks of pregnancy" and doesn't say which clock. Problem 2 on p. 426 says "fourth to eighth weeks". *The app quotes p. 424 as written, notes that the clock isn't stated, and doesn't convert. Which clock should it use?*
+
+## Chapter 15 (head and neck)
+
+35. **"When the embryo is 42 weeks old" (p. 364).** The sentence lists the five facial prominences right after "at the end of the fourth week", so "42 weeks" looks like a typo (perhaps "4½ weeks"; Fig. 15.21 shows a 4.5-week embryo). *The app leaves the age out and just says "later". Is that OK, or do you have a corrected reading?*
