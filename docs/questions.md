@@ -5,7 +5,7 @@ Questions that came up while writing. Until each is answered, the app uses the c
 ## General
 
 1. **Outdated clinical details in the book.** The 9th edition gives contraception methods (e.g. Depo-Provera as an implant for up to 5 years), IVF success rates and some outdated terms ("mental retardation"). The app reports them as written, marked "לפי הספר". Add a note that current Ministry of Health guidance applies? *For now: no note.*
-2. **Practice-question answers are missing.** They are in the book's appendix; the copy ends at printed p. 477. The app does not invent answers. *For now: the app's own quizzes cover the same topics.*
+2. **Practice-question answers are missing.** They are in the book's appendix; the copy ends at printed p. 481. The app does not invent answers. *For now: the app's own quizzes cover the same topics.*
 3. **Embryo / fetus / blastocyst in Hebrew.** Following your rule (Hebrew plus English when unsure): "עובר (embryo)", "עובר (fetus)", "בלסטוציסט (blastocyst)". *Tell me if you prefer other terms (e.g. "שליל").*
 
 ## Chapter 1 (gametogenesis)
@@ -65,3 +65,8 @@ Questions that came up while writing. Until each is answered, the app uses the c
 29. **Gastroschisis and cocaine (p. 310).** The book says the rise in gastroschisis "may be related to cocaine use". *Quoted as the book's hypothesis. OK?*
 30. **Hirschsprung disease figures.** Ch. 13 (p. 316): 80% extend "to the midpoint of the sigmoid", 3% the entire colon. Ch. 19 (p. 478): "the rectum and sigmoid are involved in 80%". *Each chapter shows its own wording; the figures are close but not identical.*
 31. **Biliary atresia outcome (p. 302).** "The remainder usually die unless they receive a liver transplant" is 2004 data. *Quoted as the book's statement; see question 1.*
+
+## Chapter 8 (skeletal system)
+
+32. **Limb defect numbers (p. 189).** "Approximately 6/10,000 live births, with 3.4/10,000 affecting the upper limb and 1.1/10,000, the lower." The parts don't add up to the total. *Quoted as written.*
+33. **"Seventh week of gestation" for limb rotation (p. 183).** Elsewhere the chapter uses weeks of development. *The app quotes "week 7" and marks it "כך בספר" without converting. OK?*
