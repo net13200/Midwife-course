@@ -450,6 +450,14 @@ const FIG = {
       ["התקופה העוברית", "כלי הזגוגית נעלמים; נשאר העורק המרכזי של הרשתית"]
     ], [{ s: "EMB", p: 416, fig: "17.1" }, { s: "EMB", p: 422, fig: "17.8" }]);
   },
+  /* chapter 16: three parts of the ear and their origins */
+  earparts() {
+    return timeline("שלושה חלקים, שלושה מקורות", [
+      ["אוזן פנימית", "פלקודת האוזן (אקטודרם), יום 22 בערך"], ["חלק בטני", "שקיק וצינור השבלול: שמיעה"],
+      ["חלק גבי", "אוטריקולוס ותעלות חצי־מעגליות: שיווי משקל"], ["אוזן תיכונה", "כיס הלוע הראשון (אנדודרם); עצמות מהקשתות 1 ו־2"],
+      ["אוזן חיצונית", "סדק הלוע הראשון; אפרכסת משש בליטות"]
+    ], [{ s: "EMB", p: 406, fig: "16.3" }, { s: "EMB", p: 410, fig: "16.7" }]);
+  },
   /* one primary germ cell through meiosis I and II: the woman keeps one oocyte (plus three polar bodies),
      the man gets four sperm. Numbers are chromosomes per cell. */
   meiosis() {
