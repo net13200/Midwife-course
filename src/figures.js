@@ -223,6 +223,13 @@ const FIG = {
       ["עורקי הטבור", "רצועות הטבור המדיאליות; החלק הקרוב: העורקים הוסיקליים העליונים"]
     ], [{ s: "EMB", p: 270, fig: "11.48" }]);
   },
+  /* Table 12.1: lung maturation */
+  lungmat() {
+    return timeline("שלבי הבשלת הריאות", [
+      ["שבועות 5–16", "דמוי בלוטה: סימפונוני קצה, אין נאדיות"], ["שבועות 16–26", "תעלות: סימפונוני נשימה וצינורות נאדיות"],
+      ["שבוע 26 עד הלידה", "שקי קצה: נאדיות ראשוניות, נימים צמודים"], ["חודש 8 עד הילדות", "נאדיות בוגרות"]
+    ], [{ s: "EMB", p: 281, tab: "12.1" }]);
+  },
   /* one primary germ cell through meiosis I and II: the woman keeps one oocyte (plus three polar bodies),
      the man gets four sperm. Numbers are chromosomes per cell. */
   meiosis() {

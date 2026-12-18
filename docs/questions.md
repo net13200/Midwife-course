@@ -40,3 +40,8 @@ Questions that came up while writing. Until each is answered, the app uses the c
 
 17. **Five or six lymph sacs?** p. 270 says "six primary lymph sacs" and lists six; the summary (p. 273) says "five sacs" but lists the same six. *The app shows both and points out the mismatch.*
 18. **Order of chapters.** I wrote chapter 11 before chapters 8–10 because fetal circulation matters most for midwives. Chapters 8–10 are still to come. *Tell me if you want a different order.*
+
+## Chapter 12 (respiratory system)
+
+19. **Mature alveoli before birth?** p. 282 says "mature alveoli are not present before birth"; Table 12.1 (p. 281) starts the alveolar period at 8 months. *Both shown, each cited.*
+20. **Survival at 5.5 months (p. 283).** The book says surfactant and glucocorticoids allowed survival "as young as 5.5 months of gestation". This is 2004 data. *Quoted as the book's statement; see question 1 about current guidance.*
