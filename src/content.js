@@ -2213,6 +2213,64 @@ const MODULES = [
     ]
   },
   {
+    id: "skin", unit: 1, src: "EMB", draft: 1, title: "העור, השיער ובלוטות החלב", pages: "EMB 427–432",
+    concept: {
+      what: "העור נוצר משני מקורות: האפידרמיס מהאקטודרם, והדרמיס מהמזודרם שמתחתיו. השיער, בלוטות החלב ובלוטות השומן נוצרים מגדילה של האפידרמיס פנימה.",
+      why: "המיילדת רואה את התוצרים בלידה: ורניקס, לנוגו ופטמות נוספות לאורך קו החלב. הפרק מסביר מאיפה הם באים ולמה פטמה נוספת מופיעה דווקא בבית השחי או בבטן.",
+      c: [{ s: "EMB", p: 427, q: "The skin has a dual origin" }, { s: "EMB", p: 432, q: "Accessory nipples may develop anywhere along the original mammary line" }]
+    },
+    lesson: [
+      { h: "האפידרמיס, טביעות האצבע והמלנוציטים", fig: "epidermis", covers: ["Integumentary System", "Skin", "EPIDERMIS", "Fingerprints"], pts: [
+        { t: "לעור מקור כפול: השכבה השטחית, האפידרמיס (epidermis), מהאקטודרם של פני השטח; השכבה העמוקה, הדרמיס (dermis), מהמזנכים שמתחתיו.", c: [{ s: "EMB", p: 427, q: "The skin has a dual origin" }] },
+        { t: "בהתחלה העובר מכוסה בשכבה אחת של תאי אקטודרם. בתחילת החודש השני מעליה נוצרת שכבת תאים שטוחים, הפרידרם (periderm). חלוקת תאים בשכבת הבסיס יוצרת שכבת ביניים שלישית.", c: [{ s: "EMB", p: 427, q: "In the beginning of the second" }, { s: "EMB", p: 428, fig: "18.1" }] },
+        { t: "בסוף החודש הרביעי לאפידרמיס יש ארבע שכבות: שכבת הבסיס (germinative layer), שמייצרת תאים חדשים; השכבה הקוצנית (spinous layer); השכבה הגרגירית (granular layer); והשכבה הקרנית (horny layer), של תאים מתים מלאים בקרטין.", c: [{ s: "EMB", p: 427, q: "the epidermis acquires its" }] },
+        { t: "תאי הפרידרם נושרים בדרך כלל במחצית השנייה של ההיריון, ואפשר למצוא אותם במי השפיר.", c: [{ s: "EMB", p: 427, q: "periderm are usually cast off during the second part" }] },
+        { t: "בשלושת החודשים הראשונים תאים מציצת העצבים (neural crest) נודדים לאפידרמיס ומייצרים מלנין. אחרי הלידה התאים האלה, המלנוציטים (melanocytes), נותנים לעור את צבעו.", c: [{ s: "EMB", p: 428, q: "the epidermis is invaded by cells" }] },
+        { t: "שכבת הבסיס יוצרת רכסים ושקעים שנראים על פני העור כטביעת האצבע. דפוס הרכסים באצבעות, בכפות הידיים ובכפות הרגליים נקבע גנטית (dermatoglyphics), ובילדים עם מומים כרומוזומליים משתמשים בו לפעמים ככלי אבחון.", c: [{ s: "EMB", p: 427, q: "This layer later forms ridges and hollows" }, { s: "EMB", p: 428, q: "epidermal pattern on the hand" }] }
+      ] },
+      { h: "הדרמיס, הוורניקס ואיכתיוזיס", covers: ["DERMIS", "Keratinization of the skin"], pts: [
+        { t: "הדרמיס נוצר ממזודרם הצד ומהדרמטומים של הסומיטים. בחודשים השלישי והרביעי נוצרות בו פטמות הדרמיס (dermal papillae), שבולטות לתוך האפידרמיס; ברובן נימה קטנה או קצה עצב תחושה. השכבה העמוקה של הדרמיס עשירה ברקמת שומן.", c: [{ s: "EMB", p: 428, q: "The dermis is derived from lateral plate mesoderm and the dermatomes" }, { s: "EMB", p: 428, q: "Most of these papillae contain a small" }] },
+        { t: "בלידה העור מכוסה במשחה לבנבנה, הוורניקס (vernix caseosa): הפרשות של בלוטות השומן, תאי אפידרמיס מנוונים ושערות. הוורניקס מגן על העור מהשפעת ההשריה (maceration) של מי השפיר.", c: [{ s: "EMB", p: 428, q: "At birth, the skin is covered by a whitish paste, the vernix caseosa" }] },
+        { t: "איכתיוזיס (ichthyosis) הוא התקרנות מוגברת של העור, בקבוצת מחלות תורשתיות, לרוב בתורשה אוטוזומלית רצסיבית ולפעמים בתאחיזה ל־X. במקרים קשים: עובר הרלקין (harlequin fetus), עם עיבוי עצום של שכבת הקרטין שנסדקת.", c: [{ s: "EMB", p: 429, q: "Ichthyosis, excessive keratinization of the skin" }, { s: "EMB", p: 429, fig: "18.2" }] }
+      ] },
+      { h: "שיער ובלוטות שומן", covers: ["Hair", "Abnormalities of Hair Distribution"], pts: [
+        { t: "שערה מתחילה כגדילה מוצקה של האפידרמיס לתוך הדרמיס. בקצה נוצרת פטמת השערה (hair papilla), שמתמלאת במזודרם עם כלי דם וקצות עצבים. התאים במרכז הופכים לגבעול השערה, והתאים בהיקף לנדן האפיתל.", c: [{ s: "EMB", p: 429, q: "Hairs appear as solid epidermal proliferations penetrating the underlying" }, { s: "EMB", p: 430, fig: "18.3" }] },
+        { t: "מהמזנכים מסביב נוצרים נדן הדרמיס ושריר חלק קטן, שריר זוקף השערה (arrector pili).", c: [{ s: "EMB", p: 430, q: "The muscle is the arrector pili muscle" }] },
+        { t: "בסוף החודש השלישי השערות הראשונות מופיעות על פני העור, באזור הגבות והשפה העליונה. השיער הראשון, הלנוגו (lanugo), נושר בערך בזמן הלידה ומוחלף בשיער עבה יותר מזקיקים חדשים. לפי הסיכום, בשבוע 20 בערך העובר כולו מכוסה בלנוגו.", c: [{ s: "EMB", p: 430, q: "is shed at about the time of birth" }, { s: "EMB", p: 432, q: "By about 20 weeks, the fetus is covered by downy hair" }] },
+        { t: "מדופן זקיק השערה יוצא ניצן קטן שיוצר את בלוטת השומן (sebaceous gland). תאי הבלוטה מתפרקים לחומר דמוי שומן שמופרש לזקיק ומשם לעור.", c: [{ s: "EMB", p: 430, q: "Cells from these buds form" }] },
+        { t: "שעירות יתר (hypertrichosis) נובעת מעודף זקיקי שיער. היא יכולה להיות מקומית, בעיקר בגב התחתון מעל ספינה ביפידה סמויה (spina bifida occulta), או על כל הגוף. היעדר שיער מלידה (atrichia) מלווה בדרך כלל במומים של תוצרי אקטודרם אחרים, כמו שיניים וציפורניים.", c: [{ s: "EMB", p: 430, q: "Hypertrichosis (excessive hairiness)" }, { s: "EMB", p: 431, q: "Atrichia, the congenital absence of hair" }] }
+      ] },
+      { h: "בלוטות החלב ומומיהן", fig: "mammaryline", covers: ["Mammary Glands", "Mammary Gland Abnormalities"], pts: [
+        { t: "הסימן הראשון לבלוטות החלב הוא עיבוי של האפידרמיס בצורת רצועה: קו החלב (mammary line). בעובר בן 7 שבועות הוא עובר בכל צד מבסיס היד עד אזור הרגל.", c: [{ s: "EMB", p: 431, q: "the mammary line or mammary ridge" }, { s: "EMB", p: 431, fig: "18.4" }] },
+        { t: "רוב קו החלב נעלם זמן קצר אחרי שנוצר. חלק קטן בחזה נשאר וחודר למזנכים, ויוצר 16 עד 24 שלוחות שמהן יוצאים ניצנים מוצקים.", c: [{ s: "EMB", p: 431, q: "it forms 16 to 24 sprouts" }] },
+        { t: "עד סוף ההיריון השלוחות מקבלות חלל והופכות לצינורות החלב (lactiferous ducts), והניצנים לצינורות קטנים ולנאדיות (alveoli). בהתחלה הצינורות נפתחים לגומה קטנה באפיתל; זמן קצר אחרי הלידה הגומה הופכת לפטמה, בזכות שגשוג של המזנכים שמתחתיה.", c: [{ s: "EMB", p: 431, q: "the epithelial sprouts are canalized" }, { s: "EMB", p: 431, q: "this pit is transformed into the nipple by proliferation" }] },
+        { t: "פטמות נוספות (polythelia): שרידים של קו החלב שנשארו. הן יכולות להופיע בכל מקום לאורך הקו, ובדרך כלל בבית השחי. שד נוסף שלם (polymastia): שריד של קו החלב שהתפתח לשד מלא. לפי הסיכום, שני המצבים שכיחים יחסית.", c: [{ s: "EMB", p: 432, q: "Polythelia is a condition where accessory nipples have formed" }, { s: "EMB", p: 432, q: "Polymastia occurs when a remnant of the mammary line" }, { s: "EMB", p: 432, q: "are relatively common" }] },
+        { t: "פטמה שקועה (inverted nipple): צינורות החלב נפתחים לגומה המקורית באפיתל, שלא התהפכה החוצה.", c: [{ s: "EMB", p: 432, q: "Inverted nipple is a condition in which the lactiferous ducts open" }] }
+      ] },
+      { h: "סיכום פרק 18 ושאלה לתרגול", covers: ["Summary", "Problem to Solve"], pts: [
+        { t: "העור, השיער, הציפורניים והבלוטות נוצרים מהאקטודרם של פני השטח; המלנוציטים מציצת העצבים; הדרמיס ממזודרם הצד ומהדרמטומים. תאים חדשים נוצרים בשכבת הבסיס ונושרים מהשכבה הקרנית.", c: [{ s: "EMB", p: 432, q: "The skin and its associated structures, hair, nails, and glands" }] },
+        { t: "בלוטות השומן, בלוטות הזיעה ובלוטות החלב נוצרות כולן מגדילה של האפידרמיס.", c: [{ s: "EMB", p: 432, q: "Sebaceous glands, sweat glands" }] },
+        { t: "שאלה לתרגול מהספר: לאישה פטמות נוספות בבית השחי ובבטן משני הצדדים. מה הבסיס העוברי, ולמה דווקא במקומות האלה? התשובה אינה בעותק הספר; רמז: קו החלב בעמודים 431–432.", c: [{ s: "EMB", p: 432, q: "A woman appears to have accessory nipples in her axilla" }] }
+      ] }
+    ],
+    quiz: [
+      { sec: "האפידרמיס, טביעות האצבע והמלנוציטים", q: "מאיזו רקמה מגיעים המלנוציטים של העור?", o: ["מציצת העצבים", "מהמזודרם של הדרמיס", "משכבת הבסיס של האפידרמיס", "מהאנדודרם"], a: 0,
+        e: "בשלושת החודשים הראשונים תאים מציצת העצבים נודדים לאפידרמיס ומייצרים מלנין.", c: [{ s: "EMB", p: 428, q: "the epidermis is invaded by cells" }] },
+      { sec: "האפידרמיס, טביעות האצבע והמלנוציטים", q: "מתי לאפידרמיס יש ארבע שכבות?", o: ["בסוף החודש הרביעי", "בתחילת החודש השני", "בשבוע 20", "רק אחרי הלידה"], a: 0,
+        e: "בתחילת החודש השני נוצר הפרידרם; בסוף החודש הרביעי ארבע השכבות הסופיות.", c: [{ s: "EMB", p: 427, q: "the epidermis acquires its" }] },
+      { sec: "הדרמיס, הוורניקס ואיכתיוזיס", q: "ממה מורכב הוורניקס ומה תפקידו?", o: ["הפרשות בלוטות השומן, תאי אפידרמיס ושערות; מגן מפני השריה במי השפיר", "תאי דם; מגן מזיהום", "קרטין בלבד; מונע איבוד חום", "מי שפיר מיובשים"], a: 0,
+        e: "הוורניקס מגן על העור מהשפעת ההשריה של מי השפיר.", c: [{ s: "EMB", p: 428, q: "At birth, the skin is covered by a whitish paste, the vernix caseosa" }] },
+      { sec: "שיער ובלוטות שומן", q: "מה קורה ללנוגו?", o: ["נושר בערך בזמן הלידה ומוחלף בשיער עבה יותר", "נשאר לכל החיים", "הופך לגבות", "נושר בחודש השלישי"], a: 0,
+        e: "הלנוגו נושר סביב הלידה, ושיער עבה יותר צומח מזקיקים חדשים.", c: [{ s: "EMB", p: 430, q: "is shed at about the time of birth" }] },
+      { sec: "בלוטות החלב ומומיהן", q: "איפה מופיעות פטמות נוספות בדרך כלל?", o: ["בבית השחי", "בגב", "בירך הפנימית בלבד", "בצוואר"], a: 0,
+        e: "הן יכולות להופיע בכל מקום לאורך קו החלב, ובדרך כלל בבית השחי.", c: [{ s: "EMB", p: 432, q: "Accessory nipples may develop anywhere along the original mammary line" }] },
+      { sec: "בלוטות החלב ומומיהן", q: "מה גורם לפטמה שקועה?", o: ["צינורות החלב נפתחים לגומה המקורית שלא התהפכה החוצה", "היעדר צינורות חלב", "שריד של קו החלב", "עודף רקמת שומן"], a: 0,
+        e: "בדרך כלל אחרי הלידה הגומה הופכת לפטמה; כשלא, הצינורות נפתחים לגומה.", c: [{ s: "EMB", p: 432, q: "Inverted nipple is a condition in which the lactiferous ducts open" }] },
+      { sec: "בלוטות החלב ומומיהן", q: "כמה שלוחות נוצרות מהחלק של קו החלב שנשאר בחזה?", o: ["16 עד 24", "4 עד 6", "אחת", "50 עד 100"], a: 0,
+        e: "16 עד 24 שלוחות, שהופכות לצינורות החלב.", c: [{ s: "EMB", p: 431, q: "it forms 16 to 24 sprouts" }] }
+    ]
+  },
+  {
     id: "spinal", unit: 1, src: "EMB", draft: 1, title: "מערכת העצבים המרכזית: הצינור העצבי וחוט השדרה", pages: "EMB 433–448",
     concept: {
       what: "מערכת העצבים המרכזית מתחילה כלוחית עבה של אקטודרם, שמתקפלת לצינור. מהקצה הרחב נוצר המוח, ומהחלק הארוך חוט השדרה.",
@@ -2408,6 +2466,8 @@ const MODULES = [
    guess  – shown before the rule as an unscored warm-up: { k: "guess", sit, o, a, why, c }
    worked – shown after the rule: { k: "worked", sit, steps, c } */
 const EX = {
+  "skin|בלוטות החלב ומומיהן": {"k": "guess", "sit": "לאישה בהיריון יש פטמה קטנה נוספת בבית השחי ועוד אחת בבטן. מה ההסבר העוברי?", "o": ["שרידים של קו החלב, שעובר מבסיס היד עד אזור הרגל", "גידול עור", "תאים שנדדו מהשד"], "a": 0, "why": "פטמות נוספות הן שרידים של קו החלב, ולכן הן מופיעות לאורך הקו: בדרך כלל בבית השחי, אבל גם בבטן.", "c": [{"s": "EMB", "p": 431, "q": "the mammary line or mammary ridge"}, {"s": "EMB", "p": 432, "q": "Accessory nipples may develop anywhere along the original mammary line"}]},
+  "skin|הדרמיס, הוורניקס ואיכתיוזיס": {"k": "guess", "sit": "יילוד נולד מכוסה בשכבה לבנבנה דמוית משחה. מה היא?", "o": ["ורניקס: הפרשות בלוטות השומן ותאי עור ושערות", "זיהום עור", "שאריות שליה"], "a": 0, "why": "הוורניקס מכסה את העור בלידה ומגן עליו מההשריה של מי השפיר.", "c": [{"s": "EMB", "p": 428, "q": "At birth, the skin is covered by a whitish paste, the vernix caseosa"}]},
   "cavities|היווצרות הסרעפת ובקע סרעפתי": {"k": "guess", "sit": "איזה מום בפרק הזה גורם לכך שאיברי בטן נמצאים בחלל החזה והריאות קטנות?", "o": ["בקע סרעפתי מולד", "גסטרוסכיזיס", "עצם חזה שסועה"], "a": 0, "why": "איברי בטן עוברים לחלל הצדר, לרוב משמאל, והריאות קטנות.", "c": [{"s": "EMB", "p": 219, "q": "In 85 to 90% of cases the hernia is on the left side"}]},
   "cavities|היווצרות חלל הגוף ומומי דופן הגוף": {"k": "worked", "sit": "איך סדק אחד במזודרם הופך לחלל מהחזה עד האגן?", "steps": ["סוף שבוע 3: סדקים במזודרם הצד מפרידים שכבה סומטית ושכבה קרבית.", "החלל ביניהן פתוח בהתחלה לחלל שמחוץ לעובר.", "קיפול מהראש לזנב ומהצדדים סוגר את הקשר: חלל אחד מהחזה עד האגן."], "c": [{"s": "EMB", "p": 211, "q": "The space bordered by these layers forms the intraembryonic cavity"}, {"s": "EMB", "p": 211, "q": "In this manner a large intraembryonic cavity extending from the thoracic to the pelvic region forms"}]},
   "muscles|שרירי הראש והגפיים": {"k": "guess", "sit": "בבדיקת יילודה הפטמה הימנית נמוכה מהשמאלית, וקפל בית השחי הקדמי הימני כמעט חסר. מה הסביר לפי הפרק?", "o": ["היעדר של השריר החזי הגדול (Poland anomaly)", "שבר בעצם הבריח", "בקע סרעפתי"], "a": 0, "why": "היעדר חלקי או מלא של שריר שכיח יחסית, והשריר החזי הגדול הוא הדוגמה שהספר נותן.", "c": [{"s": "EMB", "p": 206, "q": "Poland anomaly"}]},
