@@ -442,6 +442,14 @@ const FIG = {
       ["אחרי הלידה", "הגומה הופכת לפטמה"], ["שריד של הקו", "פטמה נוספת, לרוב בבית השחי"]
     ], [{ s: "EMB", p: 431, fig: "18.4" }]);
   },
+  /* chapter 17: eye timeline (weeks of development as the book states them) */
+  eyetl() {
+    return timeline("התפתחות העין", [
+      ["יום 22", "חריצי העין בצדי המוח הקדמי"], ["סוף שבוע 4", "שלפוחיות העין נוגעות באקטודרם; פלקודת העדשה"],
+      ["שבוע 5", "שלפוחית העדשה מתנתקת; העין מוקפת מזנכים"], ["שבוע 7", "סדק הדמית נסגר; סיבי העדשה הראשוניים מגיעים לדופן הקדמית"],
+      ["התקופה העוברית", "כלי הזגוגית נעלמים; נשאר העורק המרכזי של הרשתית"]
+    ], [{ s: "EMB", p: 416, fig: "17.1" }, { s: "EMB", p: 422, fig: "17.8" }]);
+  },
   /* one primary germ cell through meiosis I and II: the woman keeps one oocyte (plus three polar bodies),
      the man gets four sperm. Numbers are chromosomes per cell. */
   meiosis() {
