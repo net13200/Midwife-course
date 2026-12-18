@@ -2213,6 +2213,72 @@ const MODULES = [
     ]
   },
   {
+    id: "eye", unit: 1, src: "EMB", draft: 1, title: "העין", pages: "EMB 415–426",
+    concept: {
+      what: "העין נוצרת משלושה מקורות: בליטה של המוח הקדמי (גביע העין, שיוצר את הרשתית), האקטודרם של פני השטח (העדשה ושכבת הקרנית החיצונית) והמזנכים שמסביב (הדמית, הלובן ורוב הקרנית).",
+      why: "רוב מבני העין נוצרים בשבועות 4 עד 7 להתפתחות. אדמת (rubella) בשבועות האלה עלולה לגרום לקטרקט מולד, והסדק שלא נסגר בשבוע השביעי משאיר קולובומה שהמיילדת עשויה לראות בבדיקת היילוד.",
+      c: [{ s: "EMB", p: 415, q: "The developing eye appears in the 22-day" }, { s: "EMB", p: 424, q: "In congenital cataracts the lens becomes opaque during intrauterine life" }]
+    },
+    lesson: [
+      { h: "גביע העין ושלפוחית העדשה", fig: "eyetl", covers: ["Eye", "Optic Cup and Lens Vesicle"], pts: [
+        { t: "העין מופיעה בעובר בן 22 יום כזוג חריצים רדודים בצדי המוח הקדמי. עם סגירת הצינור העצבי החריצים הופכים לבליטות של המוח הקדמי: שלפוחיות העין (optic vesicles).", c: [{ s: "EMB", p: 415, q: "The developing eye appears in the 22-day" }, { s: "EMB", p: 416, fig: "17.1" }] },
+        { t: "שלפוחיות העין נוגעות באקטודרם של פני השטח ומשרות בו את השינויים שדרושים ליצירת העדשה. אחר כך השלפוחית שוקעת פנימה ויוצרת גביע בעל שתי דפנות: גביע העין (optic cup). בין שתי השכבות יש בהתחלה חלל, שנעלם זמן קצר אחר כך.", c: [{ s: "EMB", p: 415, q: "and induce changes in the ectoderm necessary for" }, { s: "EMB", p: 415, q: "optic cup (Figs. 17.1 and 17.2A)" }] },
+        { t: "השקיעה כוללת גם חלק מהדופן התחתונה, ונוצר סדק הדמית (choroid fissure). דרכו עורק הזגוגית (hyaloid artery) מגיע לחלל הפנימי של העין. בשבוע השביעי שפתי הסדק מתאחות, ופי הגביע הופך לפתח עגול: האישון העתידי.", c: [{ s: "EMB", p: 415, q: "Invagination is not restricted to the central portion of the cup" }, { s: "EMB", p: 417, fig: "17.2" }] },
+        { t: "תאי האקטודרם שנגעו בשלפוחית מתארכים ויוצרים את פלקודת העדשה (lens placode). היא שוקעת ויוצרת את שלפוחית העדשה (lens vesicle). בשבוע החמישי השלפוחית מתנתקת מהאקטודרם ויושבת בפי הגביע.", c: [{ s: "EMB", p: 415, q: "with the optic vesicle, begin to elongate and form the lens placode" }, { s: "EMB", p: 417, fig: "17.3" }] }
+      ] },
+      { h: "הרשתית, הקשתית והגוף הריסני", covers: ["Retina, Iris, and Ciliary Body"], pts: [
+        { t: "השכבה החיצונית של הגביע, עם גרגירי פיגמנט קטנים, היא שכבת הפיגמנט של הרשתית (pigmented layer).", c: [{ s: "EMB", p: 416, q: "is known as the pigmented layer of the retina" }] },
+        { t: "בשכבה הפנימית (העצבית), ארבע החמישיות האחוריות (pars optica retinae) יוצרות את קולטני האור, המוטות והמדוכים (rods and cones), ולידם שכבת תאי עצב ותאי תמיכה. הסיבים על פני השטח מתכנסים לגבעול העין, שהופך לעצב הראייה. לכן האור עובר דרך רוב שכבות הרשתית לפני שהוא מגיע לקולטנים.", c: [{ s: "EMB", p: 416, q: "and cones (Fig. 17.5)" }, { s: "EMB", p: 418, q: "Hence, light impulses pass through" }, { s: "EMB", p: 419, fig: "17.5" }] },
+        { t: "החמישית הקדמית של השכבה הפנימית (pars ceca retinae) נשארת בעובי תא אחד. היא מתחלקת לחלק שיוצר את השכבה הפנימית של הקשתית ולחלק שמשתתף ביצירת הגוף הריסני (ciliary body).", c: [{ s: "EMB", p: 418, q: "the pars ceca retinae, remains one cell" }] },
+        { t: "שרירי האישון, המכווץ והמרחיב (sphincter and dilator pupillae), נוצרים מהאקטודרם של גביע העין שמתחת למזנכים. במבוגר הקשתית בנויה משכבה חיצונית עם פיגמנט, שכבה פנימית בלי פיגמנט, ושכבת רקמת חיבור עשירה בכלי דם שבה שרירי האישון.", c: [{ s: "EMB", p: 418, q: "These muscles develop from the underlying ectoderm of the optic cup" }, { s: "EMB", p: 420, fig: "17.6" }] },
+        { t: "מבחוץ לגוף הריסני נוצר מהמזנכים השריר הריסני (ciliary muscle); מבפנים רשת סיבים אלסטיים, הרצועה התומכת (zonula), מחברת אותו לעדשה. כיווץ השריר משנה את המתח ברצועה ושולט בקימור העדשה.", c: [{ s: "EMB", p: 418, q: "the ciliary muscle changes tension in the ligament" }, { s: "EMB", p: 420, fig: "17.7" }] }
+      ] },
+      { h: "העדשה, הדמית, הלובן, הקרנית והזגוגית", covers: ["Lens", "Choroid, Sclera, and Cornea", "Vitreous Body"], pts: [
+        { t: "תאי הדופן האחורית של שלפוחית העדשה מתארכים קדימה וממלאים אותה בסיבים. בסוף השבוע השביעי סיבי העדשה הראשוניים מגיעים לדופן הקדמית. העדשה ממשיכה לגדול: סיבים משניים מתווספים כל הזמן למרכז.", c: [{ s: "EMB", p: 419, q: "By the end of the seventh week, these" }] },
+        { t: "בסוף השבוע החמישי העין מוקפת במזנכים. השכבה הפנימית, בדומה לקרום הרך של המוח, הופכת לדמית (choroid), שכבה עשירה בכלי דם ופיגמנט. השכבה החיצונית, בדומה לקרום הקשה, הופכת ללובן (sclera), שממשיך לקרום הקשה סביב עצב הראייה.", c: [{ s: "EMB", p: 419, q: "the eye primordium is completely surrounded by" }, { s: "EMB", p: 421, q: "layer known as the choroid; the outer layer develops into the sclera" }] },
+        { t: "מלפנים נוצר החדר הקדמי (anterior chamber) על ידי יצירת חללים במזנכים. הקרנית (cornea) בנויה משלוש שכבות: אפיתל מהאקטודרם של פני השטח, סטרומה שממשיכה ללובן, ואפיתל שגובל בחדר הקדמי.", c: [{ s: "EMB", p: 421, q: "Hence, the cornea is formed by (a) an epithelial layer" }] },
+        { t: "הקרום שלפני העדשה (iridopupillary membrane) נעלם לגמרי, וכך נוצר מעבר בין החדר הקדמי לחדר האחורי.", c: [{ s: "EMB", p: 421, q: "The iridopupillary membrane in front of the lens disappears" }] },
+        { t: "מזנכים נכנסים לגביע דרך סדק הדמית ויוצרים את כלי הזגוגית (hyaloid vessels), שמזינים את העדשה בהיריון, ורשת סיבים עדינה בין העדשה לרשתית. החללים ברשת מתמלאים בחומר שקוף דמוי ג׳לי: גוף הזגוגית (vitreous body). כלי הזגוגית נסגרים ונעלמים בתקופה העוברית ומשאירים את תעלת הזגוגית.", c: [{ s: "EMB", p: 421, q: "a delicate network of" }, { s: "EMB", p: 421, q: "leaving behind the hyaloid canal" }] }
+      ] },
+      { h: "עצב הראייה והבקרה המולקולרית", covers: ["Optic Nerve", "Molecular Regulation of Eye Development"], pts: [
+        { t: "גביע העין מחובר למוח בגבעול העין (optic stalk). בשבוע השביעי סדק הדמית נסגר. מספר סיבי העצב גדל, הדפנות הפנימית והחיצונית של הגבעול מתאחות, והגבעול הופך לעצב הראייה (optic nerve).", c: [{ s: "EMB", p: 421, q: "The optic cup is connected to the brain by the optic stalk" }, { s: "EMB", p: 422, fig: "17.8" }] },
+        { t: "במרכז עצב הראייה נשאר חלק מעורק הזגוגית, שנקרא מעכשיו העורק המרכזי של הרשתית (central artery of the retina). מבחוץ, המשך הדמית והלובן עוטפים את העצב כקרום רך־עכבישי וקרום קשה.", c: [{ s: "EMB", p: 421, q: "a portion of the hyaloid artery, later called the central artery of the retina" }] },
+        { t: "PAX6 הוא הגן המרכזי של התפתחות העין. בהתחלה יש שדה עין אחד באמצע. SHH מהלוחית הקדם־מיתרית (prechordal plate) מפריד אותו לשניים: הוא מגביר את PAX2 במרכז (גבעולי העין) ומפחית את PAX6, שנשאר בגביע ובאקטודרם של העדשה.", c: [{ s: "EMB", p: 422, q: "is the key regulatory gene for eye development" }, { s: "EMB", p: 422, q: "The signal for separation of this" }] },
+        { t: "FGF מהאקטודרם מכוון את השכבה העצבית של הרשתית, ו־TGF-β מהמזנכים את שכבת הפיגמנט. בלי פלקודת עדשה הגביע אינו נוצר. PAX6 פועל באקטודרם ומפעיל, עם גנים נוספים, את יצירת חלבוני העדשה.", c: [{ s: "EMB", p: 422, q: "of the neural (inner layer) retina, while transforming growth factor" }, { s: "EMB", p: 423, fig: "17.9" }, { s: "EMB", p: 424, q: "expression of PAX6, SOX2, and LMAF initiates expression of genes" }] }
+      ] },
+      { h: "מומי עין", covers: ["Eye Abnormalities"], pts: [
+        { t: "קולובומה (coloboma): סדק הדמית לא נסגר בשבוע השביעי ונשאר סדק. בדרך כלל רק בקשתית, אבל הוא יכול להמשיך לגוף הריסני, לרשתית, לדמית ולעצב הראייה. מום עין שכיח, לרוב עם מומי עין נוספים. מוטציות ב־PAX2 קשורות לקולובומה של עצב הראייה ולתסמונת כליה־קולובומה.", c: [{ s: "EMB", p: 424, q: "Coloboma may occur if the choroid" }, { s: "EMB", p: 424, q: "Coloboma is a common eye abnormality" }, { s: "EMB", p: 424, fig: "17.11" }] },
+        { t: "הקרום שלפני העדשה יכול להישאר במקום להיספג.", c: [{ s: "EMB", p: 424, q: "may persist instead of being" }] },
+        { t: "קטרקט מולד (congenital cataract): העדשה נעשית עכורה בהיריון. לרוב גנטי, אבל ילדים רבים של אמהות שחלו באדמת (rubella) בשבועות הרביעי עד השביעי להיריון סובלים מקטרקט. הדבקה אחרי השבוע השביעי חוסכת את העדשה, אבל הילד עלול להיות חירש בגלל מומי השבלול. (הספר כותב \"weeks of pregnancy\" ואינו מציין איזה שעון.)", c: [{ s: "EMB", p: 424, q: "In congenital cataracts the lens becomes opaque during intrauterine life" }, { s: "EMB", p: 424, q: "seventh week of pregnancy, the lens escapes damage" }] },
+        { t: "עורק הזגוגית יכול להישאר כחבל או כציסטה. בדרך כלל החלק הרחוק שלו מתנוון, והחלק הקרוב הופך לעורק המרכזי של הרשתית.", c: [{ s: "EMB", p: 424, q: "The hyaloid artery may persist to form a cord or cyst" }] },
+        { t: "עין קטנה (microphthalmia): גלגל העין יכול להיות שני שליש מהנפח הרגיל; לרוב עם מומי עין נוספים, ולעיתים קרובות בעקבות זיהום בהיריון, כמו CMV או טוקסופלסמה. היעדר עין (anophthalmia) מלווה בדרך כלל במומי גולגולת קשים.", c: [{ s: "EMB", p: 424, q: "In microphthalmia the eye is too small" }, { s: "EMB", p: 425, q: "Anophthalmia is absence of the eye" }] },
+        { t: "היעדר עדשה (aphakia) והיעדר קשתית (aniridia) נדירים, מהפרעה בהשראה וביצירת הרקמות. מוטציות ב־PAX6 גורמות להיעדר קשתית.", c: [{ s: "EMB", p: 425, q: "Congenital aphakia (absence of the lens) and aniridia" }, { s: "EMB", p: 425, q: "in PAX6 result in aniridia" }] },
+        { t: "עין אחת (cyclopia) ואיחוי העיניים (synophthalmia): אובדן רקמת קו האמצע, כבר בימים 19 עד 21 או מאוחר יותר. תמיד עם מומי גולגולת כמו הולופרוזנצפליה. גורמים: אלכוהול, מוטציות ב־SHH והפרעות בחילוף החומרים של כולסטרול.", c: [{ s: "EMB", p: 425, q: "Cyclopia (single eye) and synophthalmia" }, { s: "EMB", p: 425, q: "the midline include alcohol, mutations in sonic hedgehog" }, { s: "EMB", p: 425, fig: "17.12" }] }
+      ] },
+      { h: "סיכום פרק 17 ושאלות לתרגול", covers: ["Summary", "Problems to Solve"], pts: [
+        { t: "העין מתחילה בסוף השבוע הרביעי כשלפוחיות משני צדי המוח הקדמי. הן משרות את העדשה. השלפוחית שוקעת ליצירת שכבות הרשתית, ופלקודת העדשה שוקעת ליצירת שלפוחית העדשה. דרך סדק הדמית נכנס עורק הזגוגית, ובו גם סיבי העצב יוצאים למוח.", c: [{ s: "EMB", p: 426, q: "The eyes begin to develop as a pair of outpocketings" }] },
+        { t: "PAX6 פועל בשדה העין האחד; SHH מפריד אותו לשניים. יחסי גומלין בין האקטודרם, שלפוחית העין והמזנכים מכוונים את העדשה ואת הגביע.", c: [{ s: "EMB", p: 426, q: "the master gene for eye development" }] },
+        { t: "שאלות לתרגול מהספר: יילוד עם היעדר עדשה חד־צדדי; אישה בשבוע 10 שאולי חלתה באדמת בשבועות 4 עד 8; ויילוד עם סדקים בחלק התחתון של שתי הקשתיות. התשובות אינן בעותק הספר; רמזים: עמודים 424–425.", c: [{ s: "EMB", p: 426, q: "A newborn has unilateral aphakia" }] }
+      ] }
+    ],
+    quiz: [
+      { sec: "גביע העין ושלפוחית העדשה", q: "מאיזה מבנה נוצרת הרשתית?", o: ["גביע העין, בליטה של המוח הקדמי", "האקטודרם של פני השטח", "המזנכים שסביב העין", "ציצת העצבים"], a: 0,
+        e: "הרשתית נוצרת משתי שכבות הגביע, שהוא בליטה של המוח הקדמי. העדשה מהאקטודרם.", c: [{ s: "EMB", p: 415, q: "The developing eye appears in the 22-day" }] },
+      { sec: "גביע העין ושלפוחית העדשה", q: "מתי נסגר סדק הדמית?", o: ["בשבוע השביעי", "בשבוע הרביעי", "בחודש השלישי", "בלידה"], a: 0,
+        e: "בשבוע השביעי שפתי הסדק מתאחות; אם לא, נשארת קולובומה.", c: [{ s: "EMB", p: 424, q: "Coloboma may occur if the choroid" }] },
+      { sec: "הרשתית, הקשתית והגוף הריסני", q: "מאיזו רקמה נוצרים שרירי האישון?", o: ["האקטודרם של גביע העין", "המזנכים", "האקטודרם של פני השטח", "שרירי הפנים"], a: 0,
+        e: "שרירי האישון יוצאי דופן: שרירים מאקטודרם.", c: [{ s: "EMB", p: 418, q: "These muscles develop from the underlying ectoderm of the optic cup" }] },
+      { sec: "העדשה, הדמית, הלובן, הקרנית והזגוגית", q: "איזו שכבה של הקרנית נוצרת מהאקטודרם של פני השטח?", o: ["האפיתל החיצוני", "הסטרומה", "האפיתל שגובל בחדר הקדמי", "כל השכבות"], a: 0,
+        e: "האפיתל החיצוני מהאקטודרם; הסטרומה ממשיכה ללובן; השכבה הפנימית גובלת בחדר הקדמי.", c: [{ s: "EMB", p: 421, q: "Hence, the cornea is formed by (a) an epithelial layer" }] },
+      { sec: "עצב הראייה והבקרה המולקולרית", q: "מה הופך עורק הזגוגית להיות?", o: ["העורק המרכזי של הרשתית", "עורק הדמית", "נעלם לגמרי", "עורק הקשתית"], a: 0,
+        e: "החלק הקרוב נשאר במרכז עצב הראייה כעורק המרכזי של הרשתית.", c: [{ s: "EMB", p: 421, q: "a portion of the hyaloid artery, later called the central artery of the retina" }] },
+      { sec: "מומי עין", q: "לפי הספר, אדמת בשבועות הרביעי עד השביעי להיריון קשורה בעיקר ל...", o: ["קטרקט מולד", "קולובומה", "היעדר קשתית", "עין אחת"], a: 0,
+        e: "הדבקה אחרי השבוע השביעי חוסכת את העדשה אך עלולה לגרום לחירשות.", c: [{ s: "EMB", p: 424, q: "In congenital cataracts the lens becomes opaque during intrauterine life" }] },
+      { sec: "מומי עין", q: "איזה גן קשור להיעדר קשתית (aniridia)?", o: ["PAX6", "PAX2", "SHH", "SOX2"], a: 0,
+        e: "מוטציות ב־PAX6 גורמות להיעדר קשתית; PAX2 קשור לקולובומה.", c: [{ s: "EMB", p: 425, q: "in PAX6 result in aniridia" }] }
+    ]
+  },
+  {
     id: "skin", unit: 1, src: "EMB", draft: 1, title: "העור, השיער ובלוטות החלב", pages: "EMB 427–432",
     concept: {
       what: "העור נוצר משני מקורות: האפידרמיס מהאקטודרם, והדרמיס מהמזודרם שמתחתיו. השיער, בלוטות החלב ובלוטות השומן נוצרים מגדילה של האפידרמיס פנימה.",
@@ -2466,6 +2532,8 @@ const MODULES = [
    guess  – shown before the rule as an unscored warm-up: { k: "guess", sit, o, a, why, c }
    worked – shown after the rule: { k: "worked", sit, steps, c } */
 const EX = {
+  "eye|מומי עין": {"k": "guess", "sit": "בבדיקת יילוד רואים סדקים בחלק התחתון של שתי הקשתיות. מה הבסיס העוברי?", "o": ["סדק הדמית לא נסגר בשבוע השביעי (קולובומה)", "זיהום באדמת", "היעדר עדשה"], "a": 0, "why": "סדק הדמית נמצא בדופן התחתונה של גביע העין. כשהוא לא נסגר נשאר סדק, לרוב בקשתית בלבד.", "c": [{"s": "EMB", "p": 424, "q": "Coloboma may occur if the choroid"}]},
+  "eye|גביע העין ושלפוחית העדשה": {"k": "worked", "sit": "איך שני מקורות שונים יוצרים יחד עין אחת?", "steps": ["יום 22: חריצים בצדי המוח הקדמי הופכים לשלפוחיות העין.", "השלפוחית נוגעת באקטודרם ומשרה בו את פלקודת העדשה.", "השלפוחית שוקעת לגביע בעל שתי שכבות (הרשתית), והפלקודה שוקעת לשלפוחית העדשה.", "שבוע 7: סדק הדמית נסגר, ופי הגביע הופך לאישון."], "c": [{"s": "EMB", "p": 415, "q": "The developing eye appears in the 22-day"}, {"s": "EMB", "p": 415, "q": "Invagination is not restricted to the central portion of the cup"}]},
   "skin|בלוטות החלב ומומיהן": {"k": "guess", "sit": "לאישה בהיריון יש פטמה קטנה נוספת בבית השחי ועוד אחת בבטן. מה ההסבר העוברי?", "o": ["שרידים של קו החלב, שעובר מבסיס היד עד אזור הרגל", "גידול עור", "תאים שנדדו מהשד"], "a": 0, "why": "פטמות נוספות הן שרידים של קו החלב, ולכן הן מופיעות לאורך הקו: בדרך כלל בבית השחי, אבל גם בבטן.", "c": [{"s": "EMB", "p": 431, "q": "the mammary line or mammary ridge"}, {"s": "EMB", "p": 432, "q": "Accessory nipples may develop anywhere along the original mammary line"}]},
   "skin|הדרמיס, הוורניקס ואיכתיוזיס": {"k": "guess", "sit": "יילוד נולד מכוסה בשכבה לבנבנה דמוית משחה. מה היא?", "o": ["ורניקס: הפרשות בלוטות השומן ותאי עור ושערות", "זיהום עור", "שאריות שליה"], "a": 0, "why": "הוורניקס מכסה את העור בלידה ומגן עליו מההשריה של מי השפיר.", "c": [{"s": "EMB", "p": 428, "q": "At birth, the skin is covered by a whitish paste, the vernix caseosa"}]},
   "cavities|היווצרות הסרעפת ובקע סרעפתי": {"k": "guess", "sit": "איזה מום בפרק הזה גורם לכך שאיברי בטן נמצאים בחלל החזה והריאות קטנות?", "o": ["בקע סרעפתי מולד", "גסטרוסכיזיס", "עצם חזה שסועה"], "a": 0, "why": "איברי בטן עוברים לחלל הצדר, לרוב משמאל, והריאות קטנות.", "c": [{"s": "EMB", "p": 219, "q": "In 85 to 90% of cases the hernia is on the left side"}]},

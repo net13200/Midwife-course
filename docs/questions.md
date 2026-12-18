@@ -70,3 +70,7 @@ Questions that came up while writing. Until each is answered, the app uses the c
 
 32. **Limb defect numbers (p. 189).** "Approximately 6/10,000 live births, with 3.4/10,000 affecting the upper limb and 1.1/10,000, the lower." The parts don't add up to the total. *Quoted as written.*
 33. **"Seventh week of gestation" for limb rotation (p. 183).** Elsewhere the chapter uses weeks of development. *The app quotes "week 7" and marks it "כך בספר" without converting. OK?*
+
+## Chapter 17 (eye)
+
+34. **Rubella timing (pp. 424, 426).** The text says cataracts follow rubella "between the fourth and seventh weeks of pregnancy" and doesn't say which clock. Problem 2 on p. 426 says "fourth to eighth weeks". *The app quotes p. 424 as written, notes that the clock isn't stated, and doesn't convert. Which clock should it use?*
