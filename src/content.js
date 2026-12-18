@@ -1413,6 +1413,111 @@ const MODULES = [
     ]
   },
   {
+    id: "muscles", unit: 1, src: "EMB", draft: 1, title: "מערכת השרירים", pages: "EMB 199–208",
+    concept: {
+      what: "רוב השרירים נוצרים מהמזודרם: שרירי השלד מהסומיטים ומהסומיטומרים, שריר הלב ורוב השריר החלק מהמזודרם הקרביי. כמה שרירים חלקים נוצרים דווקא מאקטודרם.",
+      why: "מאותם מקטעים נוצרים גם שרירי רצפת האגן ושרירי פי הטבעת, שהמיילדת עוסקת בהם בלידה. בבדיקת היילוד היא עשויה לזהות היעדר שריר, כמו בתסמונת פולנד או בתסמונת \"בטן שזיף\".",
+      c: [{ s: "EMB", p: 199, q: "the muscular system develops from the mesodermal germ layer" }, { s: "EMB", p: 202, q: "form the pelvic diaphragm and striated muscles of the anus" }]
+    },
+    lesson: [
+      { h: "שרירי השלד: מהסומיט לסיב השריר", fig: "musclesrc", covers: ["Muscular System", "Striated Skeletal Musculature", "Molecular Regulation of Muscle Development"], pts: [
+        { t: "שרירי השלד נוצרים מהמזודרם הפראקסיאלי: סומיטים מאזור העורף עד העצה, וסומיטומרים בראש. השריר החלק נוצר מהמזודרם הקרביי סביב המעי, ומהאקטודרם (שרירי האישון, בלוטת החלב ובלוטות הזיעה). שריר הלב מהמזודרם הקרביי סביב צינור הלב.", c: [{ s: "EMB", p: 199, q: "Skeletal muscle is derived from paraxial mesoderm" }, { s: "EMB", p: 199, q: "Cardiac muscle is derived from splanchnic mesoderm surrounding the heart tube" }] },
+        { t: "בכל סומיט יש שני אזורים שיוצרים שריר. האזור הגבי־צדי מבטא את הגן MYO-D ונודד ליצירת שרירי הגפיים ודופן הגוף (hypomeric). האזור הגבי־פנימי מבטא MYF5, נודד מתחת לדרמטום ויוצר את המיוטום (myotome): שרירי הגב (epimeric).", c: [{ s: "EMB", p: 199, q: "It expresses the muscle-specific gene MYO-D" }, { s: "EMB", p: 199, q: "which expresses the muscle-specific gene MYF5" }, { s: "EMB", p: 200, fig: "9.1" }] },
+        { t: "תאי האב, המיובלסטים (myoblasts), מתאחים לסיבי שריר ארוכים עם הרבה גרעינים. עד סוף החודש השלישי מופיעים הפסים האופייניים לשריר שלד. בראש יש שבעה סומיטומרים, שאינם מתחלקים לסקלרוטום ולדרמומיוטום.", c: [{ s: "EMB", p: 201, q: "by the end of the third month, cross-striations typical of skeletal muscle appear" }] },
+        { t: "בקרה: BMP4 ואולי FGF ממזודרם הצד, יחד עם חלבוני WNT מהאקטודרם, מפעילים MYO-D באזור הגבי־צדי. WNT מהצינור העצבי מפעיל MYF5 באזור הגבי־פנימי. שני הגנים שייכים למשפחת MYO-D ומפעילים גנים שמובילים ליצירת סיבי שריר.", c: [{ s: "EMB", p: 201, q: "signal the dorsolateral cells of the somite to express the muscle-specific gene MYO-D" }, { s: "EMB", p: 201, fig: "9.2" }] }
+      ] },
+      { h: "דפוס השרירים ושרירי הגוף", covers: ["Patterning of Muscles", "Derivatives of Precursor Muscle Cells"], pts: [
+        { t: "רקמת החיבור שאליה נודדים המיובלסטים קובעת את דפוס השרירים. בראש היא מציצת העצבים; בצוואר ובעורף מהסומיטים; בדופן הגוף ובגפיים מהמזודרם הסומטי.", c: [{ s: "EMB", p: 202, q: "Patterns of muscle formation are controlled by connective tissue" }] },
+        { t: "עד סוף השבוע החמישי תאי השריר מתחלקים לחלק גבי קטן, האפימר (epimere), ולחלק בטני גדול, ההיפומר (hypomere). האפימר מעוצבב בענף האחורי של עצב השדרה, וההיפומר בענף הקדמי. העצב נשאר עם מקטע השריר שלו לאורך כל נדידתו.", c: [{ s: "EMB", p: 202, q: "By the end of the fifth week prospective muscle cells are collected into two parts" }, { s: "EMB", p: 202, q: "these nerves will remain with their original muscle segment" }, { s: "EMB", p: 203, fig: "9.3" }] },
+        { t: "מהאפימר נוצרים שרירי היישור של עמוד השדרה. מההיפומר נוצרים שרירי הגפיים ודופן הגוף: בחזה, שלוש שכבות השרירים הבין־צלעיים; בבטן, השריר האלכסוני החיצוני, הפנימי והרוחבי. הצלעות שומרות על המבנה המקטעי בחזה; בבטן המקטעים מתאחים ליריעות גדולות.", c: [{ s: "EMB", p: 202, q: "Myoblasts of the epimeres form the extensor muscles of the vertebral column" }, { s: "EMB", p: 202, q: "In the abdominal wall these three muscle layers consist of the external oblique" }] },
+        { t: "מהמקטעים המותניים נוצר השריר המרובע של המותן. מהמקטעים של העצה והזנב נוצרים סרעפת האגן (pelvic diaphragm) והשרירים המפוספסים של פי הטבעת.", c: [{ s: "EMB", p: 202, q: "form the pelvic diaphragm and striated muscles of the anus" }] },
+        { t: "בקצה הבטני של ההיפומר נוצר עמוד שריר אורכי: השריר הישר של הבטן (rectus abdominis) ושרירי מתחת לעצם הלשון בצוואר. בחזה הוא נעלם בדרך כלל, ולפעמים נשאר כשריר הסטרנליס.", c: [{ s: "EMB", p: 203, q: "is represented by the rectus abdominis muscle in the abdominal region" }] }
+      ] },
+      { h: "שרירי הראש והגפיים", covers: ["Head Musculature", "Limb Musculature"], pts: [
+        { t: "כל השרירים הרצוניים בראש נוצרים מהמזודרם הפראקסיאלי (סומיטומרים וסומיטים): הלשון, שרירי העין (פרט לשרירי הקשתית, מאקטודרם גביע העין) ושרירי קשתות הלוע. ציצת העצבים קובעת את הדפוס.", c: [{ s: "EMB", p: 203, q: "All voluntary muscles of the head region are derived from paraxial mesoderm" }, { s: "EMB", p: 204, tab: "9.1" }] },
+        { t: "שרירי הגפיים מופיעים בשבוע השביעי כעיבוי מזנכים בבסיס ניצני הגפיים. הם מגיעים מתאים גביים־צדיים של הסומיטים שנדדו לגף, ומתפצלים לשרירים כופפים ולשרירים פושטים.", c: [{ s: "EMB", p: 203, q: "The first indication of limb musculature is observed in the seventh week" }, { s: "EMB", p: 204, fig: "9.4" }] },
+        { t: "ניצן היד מול חמשת מקטעי הצוואר התחתונים ושני מקטעי החזה העליונים; ניצן הרגל מול ארבעת המקטעים המותניים התחתונים ושני מקטעי העצה העליונים. הענפים הגביים מתאחדים לעצב הרדיאלי (לפושטים), והבטניים לעצב האולנרי ולעצב המדיאני (לכופפים).", c: [{ s: "EMB", p: 204, q: "The upper limb buds lie opposite the lower five cervical" }, { s: "EMB", p: 206, q: "Thus the radial nerve, which supplies the extensor musculature" }, { s: "EMB", p: 205, fig: "9.5" }] },
+        { t: "מגע מוקדם בין העצב לתאי השריר הכרחי להתמיינותם. עצבי השדרה מעצבבים גם את העור (דרמטומים), והסדר נשמר גם במבוגר.", c: [{ s: "EMB", p: 206, q: "is a prerequisite for their complete functional differentiation" }] },
+        { t: "היעדר חלקי או מלא של שריר שכיח יחסית. דוגמה: היעדר של השריר החזי הגדול (Poland anomaly). גם השרירים palmaris longus, serratus anterior ו־quadratus femoris יכולים להיעדר באופן חלקי או מלא. היעדר של שרירי הבטן גורם לתסמונת \"בטן שזיף\" (prune belly syndrome): דופן דקה שדרכה רואים וממששים איברים, לרוב עם מומי דרכי השתן והשלפוחית.", c: [{ s: "EMB", p: 206, q: "Poland anomaly" }, { s: "EMB", p: 206, q: "Partial or complete absence of abdominal musculature results in" }, { s: "EMB", p: 207, fig: "9.7" }] }
+      ] },
+      { h: "שריר הלב והשריר החלק", covers: ["Cardiac Muscle", "Smooth Muscle"], pts: [
+        { t: "שריר הלב נוצר מהמזודרם הקרביי סביב צינור הלב. המיובלסטים נצמדים זה לזה בחיבורים שיהפכו לדיסקים המשולבים (intercalated discs), אבל אינם מתאחים. מאוחר יותר צרורות מיוחדים יוצרים את סיבי פורקינייה (Purkinje fibers), מערכת ההולכה של הלב.", c: [{ s: "EMB", p: 207, q: "Myoblasts adhere to one another by special attachments" }, { s: "EMB", p: 207, q: "form the conducting system of the heart" }] },
+        { t: "השריר החלק בדופן המעי נוצר מהמזודרם הקרביי; השריר החלק של כלי הדם מהמזודרם שליד האנדותל. שרירי האישון ושרירי בלוטות החלב והזיעה נוצרים מהאקטודרם.", c: [{ s: "EMB", p: 207, q: "Sphincter and dilator muscles of the pupil and muscle tissue in the mammary gland" }] }
+      ] },
+      { h: "סיכום פרק 9 ושאלות לתרגול", covers: ["Summary", "Problems to Solve"], pts: [
+        { t: "רוב השרירים מהמזודרם. שרירי השלד מהסומיטים (שלד הציר, דופן הגוף והגפיים) ומהסומיטומרים (הראש). שריר הלב ורוב השריר החלק מהמזודרם הקרביי; שרירי האישון, בלוטות החלב והזיעה מהאקטודרם.", c: [{ s: "EMB", p: 208, q: "Most muscles arise from the mesoderm" }] },
+        { t: "שאלות לתרגול מהספר: משני אילו אזורים בסומיט נוצרים השרירים ומה נוצר מכל אחד; יילודה שהפטמה הימנית נמוכה מהשמאלית וקפל בית השחי הקדמי הימני כמעט חסר; באיזו רקמה תלוי דפוס השרירים; ולמה העצב הפרני מעצבב את הסרעפת אף שמקורו בצוואר.", c: [{ s: "EMB", p: 208, q: "In examining a newborn female, you note that her right nipple is lower" }] },
+        { t: "התשובות אינן בעותק הספר. רמזים מהפרק: שני אזורי הסומיט בעמוד 199; היעדר השריר החזי הגדול בעמוד 206; רקמת החיבור בעמוד 202; העצב הפרני והסרעפת בפרק 10.", c: [{ s: "EMB", p: 199, q: "It expresses the muscle-specific gene MYO-D" }, { s: "EMB", p: 206, q: "Poland anomaly" }, { s: "EMB", p: 202, q: "Patterns of muscle formation are controlled by connective tissue" }] }
+      ] }
+    ],
+    quiz: [
+      { sec: "שרירי השלד: מהסומיט לסיב השריר", q: "מאיזו רקמה נוצרים שרירי השלד?", o: ["מהמזודרם הפראקסיאלי (סומיטים וסומיטומרים)", "מהמזודרם הקרביי", "מהאקטודרם", "מציצת העצבים"], a: 0,
+        e: "שרירי השלד מהסומיטים ומהסומיטומרים; שריר הלב והשריר החלק של המעי מהמזודרם הקרביי.", c: [{ s: "EMB", p: 199, q: "Skeletal muscle is derived from paraxial mesoderm" }] },
+      { sec: "שרירי השלד: מהסומיט לסיב השריר", q: "מתי מופיעים הפסים האופייניים בשריר השלד?", o: ["עד סוף החודש השלישי", "בשבוע הרביעי", "בחודש השמיני", "אחרי הלידה"], a: 0,
+        e: "המיובלסטים מתאחים לסיבים, ועד סוף החודש השלישי מופיעים הפסים.", c: [{ s: "EMB", p: 201, q: "by the end of the third month, cross-striations typical of skeletal muscle appear" }] },
+      { sec: "דפוס השרירים ושרירי הגוף", q: "מאילו מקטעים נוצרת סרעפת האגן?", o: ["מקטעי העצה והזנב", "מקטעי הצוואר", "מקטעי החזה", "הסומיטומרים של הראש"], a: 0,
+        e: "ההיפומרים של מקטעי העצה והזנב יוצרים את סרעפת האגן ואת השרירים המפוספסים של פי הטבעת.", c: [{ s: "EMB", p: 202, q: "form the pelvic diaphragm and striated muscles of the anus" }] },
+      { sec: "דפוס השרירים ושרירי הגוף", q: "מה קובע את דפוס השרירים?", o: ["רקמת החיבור שאליה נודדים המיובלסטים", "העצמות", "כלי הדם", "האקטודרם"], a: 0,
+        e: "רקמת החיבור (מציצת העצבים בראש, מהסומיטים או מהמזודרם הסומטי בגוף) קובעת את הדפוס.", c: [{ s: "EMB", p: 202, q: "Patterns of muscle formation are controlled by connective tissue" }] },
+      { sec: "שרירי הראש והגפיים", q: "מה מאפיין את תסמונת \"בטן שזיף\"?", o: ["היעדר שרירי הבטן, לרוב עם מומי דרכי השתן", "היעדר השריר החזי הגדול", "עודף שריר", "בקע טבורי"], a: 0,
+        e: "דופן הבטן דקה מאוד בגלל היעדר השרירים, ולעתים קרובות יש מומים בדרכי השתן ובשלפוחית.", c: [{ s: "EMB", p: 206, q: "Partial or complete absence of abdominal musculature results in" }] },
+      { sec: "שריר הלב והשריר החלק", q: "מאיזו שכבה נוצרים שרירי האישון?", o: ["אקטודרם", "מזודרם קרביי", "מזודרם פראקסיאלי", "אנדודרם"], a: 0,
+        e: "שרירי האישון ושרירי בלוטות החלב והזיעה נוצרים מהאקטודרם.", c: [{ s: "EMB", p: 207, q: "Sphincter and dilator muscles of the pupil and muscle tissue in the mammary gland" }] }
+    ]
+  },
+  {
+    id: "cavities", unit: 1, src: "EMB", draft: 1, title: "חללי הגוף והסרעפת", pages: "EMB 211–221",
+    concept: {
+      what: "חלל הגוף נוצר כסדק בתוך מזודרם הצד. קיפול העובר סוגר אותו, וקרומים וסרעפת מחלקים אותו לחלל קרום הלב, שני חללי הצדר וחלל הבטן.",
+      why: "בקע סרעפתי מולד שכיח (1 ל־2000) ועלול לגרום לריאות קטנות (היפופלסטיות); בפגם גדול התמותה 75%. מומי דופן הגוף מעלים את ה־AFP במי השפיר ומתגלים לפני הלידה.",
+      c: [{ s: "EMB", p: 211, q: "The space bordered by these layers forms the intraembryonic cavity" }, { s: "EMB", p: 219, q: "one of the more common malformations in the newborn (1/2000)" }]
+    },
+    lesson: [
+      { h: "היווצרות חלל הגוף ומומי דופן הגוף", covers: ["Body Cavities", "Formation of the Intraembryonic Cavity", "Body Wall Defects"], pts: [
+        { t: "בסוף השבוע השלישי המזודרם בכל צד מתחלק לחלק פראקסיאלי, חלק ביניים ומזודרם הצד. סדקים במזודרם הצד מחלקים אותו לשכבה סומטית ולשכבה קרבית (splanchnic), והחלל ביניהן הוא חלל הגוף התוך־עוברי (intraembryonic cavity).", c: [{ s: "EMB", p: 211, q: "The space bordered by these layers forms the intraembryonic cavity" }, { s: "EMB", p: 212, fig: "10.1" }] },
+        { t: "בהתחלה החלל פתוח לחלל שמחוץ לעובר. קיפול העובר מהראש לזנב ומהצדדים סוגר את הקשר, ונוצר חלל גדול מהחזה עד האגן.", c: [{ s: "EMB", p: 211, q: "In this manner a large intraembryonic cavity extending from the thoracic to the pelvic region forms" }, { s: "EMB", p: 213, fig: "10.2" }] },
+        { t: "מומי דופן הגוף הקדמית יכולים לערב את הלב, איברי הבטן ואיברי השתן והמין. הם נובעים מכשל של אחד מארבעת הקפלים (ראשי, זנבי ושני צדיים) או מהתפתחות חסרה של השריר, העצם והעור.", c: [{ s: "EMB", p: 211, q: "Ventral body wall defects in the thorax or abdomen may involve the heart" }, { s: "EMB", p: 212, q: "Another cause of these defects is incomplete development of body wall structures" }] },
+        { t: "עצם חזה שסועה (cleft sternum): שני פסי המזודרם של עצם החזה אינם מתאחים. לפעמים הלב בולט דרך הפגם ונמצא מחוץ לגוף (ectopia cordis). פנטלוגיה של קנטרל (Cantrell pentalogy): עצם חזה שסועה, לב מחוץ לגוף, אומפלוצלה, בקע סרעפתי קדמי ומומי לב.", c: [{ s: "EMB", p: 212, q: "Cleft sternum is a ventral body wall defect" }, { s: "EMB", p: 212, q: "creating a spectrum of abnormalities known as Cantrell" }, { s: "EMB", p: 214, fig: "10.3" }] },
+        { t: "אומפלוצלה וגסטרוסכיזיס מתוארים בפרק 13. בפרק זה הספר מוסיף ששניהם מעלים את רמת ה־AFP במי השפיר, ולכן אפשר לגלות אותם לפני הלידה.", c: [{ s: "EMB", p: 212, q: "Omphalocele (Fig. 10.3B) is herniation of abdominal viscera" }, { s: "EMB", p: 213, q: "Both omphalocele and gastroschisis result in elevated levels" }] }
+      ] },
+      { h: "הקרומים הסרוזיים וחלל החזה", covers: ["Serous Membranes", "Diaphragm and Thoracic Cavity"], pts: [
+        { t: "המזודרם הסומטי שמצפה את החלל יוצר את השכבה הקירית (parietal) של הקרומים הסרוזיים: הצפק, הצדר וקרום הלב. המזודרם הקרביי יוצר את השכבה הקרבית (visceral), שמכסה את איברי הבטן, הריאות והלב.", c: [{ s: "EMB", p: 216, q: "form the parietal layer of the serous membranes" }] },
+        { t: "הספר משווה זאת לאצבע שנלחצת לתוך בלון: השכבה סביב האצבע היא השכבה הקרבית, ושאר הבלון השכבה הקירית. שתי השכבות רציפות בשורש האיבר. בבטן הקרומים נקראים צפק (peritoneum).", c: [{ s: "EMB", p: 219, q: "as if a finger were stuck into a balloon" }] },
+        { t: "המחיצה הרוחבית (septum transversum), לוחית מזודרם עבה, אינה מפרידה לגמרי בין החזה לבטן. משני צדי המעי הקדמי נשארות תעלות קרום הלב־צפק (pericardioperitoneal canals), והריאות גדלות לתוכן.", c: [{ s: "EMB", p: 216, q: "leaves large openings, the pericardioperitoneal canals" }, { s: "EMB", p: 215, fig: "10.4" }] },
+        { t: "הריאות מתרחבות לדופן הגוף, ודופן הגוף מתפצלת לדופן החזה ולקרומי הצדר־קרום הלב (pleuropericardial membranes), שבהם עוברים הוורידים הקרדינליים המשותפים והעצבים הפרניים. הקרומים מתאחים זה עם זה ועם שורש הריאות, וכך נוצרים חלל קרום הלב ושני חללי הצדר. במבוגר הקרומים הם קרום הלב הסיבי.", c: [{ s: "EMB", p: 216, q: "the pleuropericardial membranes, which are extensions of the pleuropericardial folds" }, { s: "EMB", p: 217, q: "the pleuropericardial membranes form the fibrous pericardium" }, { s: "EMB", p: 217, fig: "10.5" }] }
+      ] },
+      { h: "היווצרות הסרעפת ובקע סרעפתי", fig: "diaphragm", covers: ["Formation of the Diaphragm", "Diaphragmatic Hernias"], pts: [
+        { t: "חללי הצדר עדיין פתוחים לחלל הבטן. קפלים בצורת סהר, הקפלים צדר־צפק (pleuroperitoneal folds), מופיעים בתחילת השבוע החמישי, ועד השבוע השביעי מתאחים עם המזנטריום של הוושט ועם המחיצה הרוחבית וסוגרים את הפתח.", c: [{ s: "EMB", p: 217, q: "by the seventh week they fuse with the mesentery of the esophagus" }, { s: "EMB", p: 218, fig: "10.6" }] },
+        { t: "לסרעפת ארבעה מקורות: המחיצה הרוחבית (הגיד המרכזי), שני הקרומים צדר־צפק, רכיבי שריר מדופן הגוף, והמזנטריום של הוושט (שבו נוצרות רגלי הסרעפת).", c: [{ s: "EMB", p: 218, q: "Thus the diaphragm is derived from the following structures" }] },
+        { t: "בהתחלה המחיצה הרוחבית נמצאת מול סומיטי הצוואר, ועצבים מהמקטעים C3, C4 ו־C5 גדלים לתוכה: העצבים הפרניים. עד השבוע השישי הסרעפת יורדת לגובה סומיטי החזה, כי החלק הגבי של העובר גדל מהר. בתחילת החודש השלישי חלק מהרצועות הגביות של הסרעפת יוצאות כבר מגובה החוליה המותנית הראשונה. לכן העצב הפרני, שמקורו בצוואר, מעצבב את הסרעפת ועובר בקרום הלב הסיבי.", c: [{ s: "EMB", p: 218, q: "nerve components of the third, fourth, and fifth cervical segments" }, { s: "EMB", p: 218, q: "by the sixth week the developing diaphragm is at the level of thoracic somites" }] },
+        { t: "העצבים הפרניים נותנים לסרעפת עצבוב תנועתי ותחושתי. החלק ההיקפי, שמקורו בדופן החזה, מקבל, לפי הדעה המקובלת, סיבי תחושה גם מכמה עצבים בין־צלעיים תחתונים.", c: [{ s: "EMB", p: 218, q: "The phrenic nerves supply the diaphragm with its motor and sensory innervation" }] },
+        { t: "בקע סרעפתי מולד (congenital diaphragmatic hernia), מהמומים השכיחים ביילוד (1 ל־2000): לרוב קרום צדר־צפק אחד או שניים לא סגרו את התעלה, וחלל הבטן וחלל הצדר רציפים לאורך הדופן האחורית. איברי בטן נכנסים לחלל הצדר. ב־85% עד 90% הבקע משמאל, ולחזה עשויים להיכנס לולאות מעי, הקיבה, הטחול וחלק מהכבד.", c: [{ s: "EMB", p: 219, q: "one of the more common malformations in the newborn (1/2000)" }, { s: "EMB", p: 219, q: "In 85 to 90% of cases the hernia is on the left side" }, { s: "EMB", p: 220, fig: "10.7" }] },
+        { t: "איברי הבטן בחזה דוחפים את הלב קדימה ולוחצים על הריאות, שלרוב קטנות (היפופלסטיות). בפגם גדול התמותה גבוהה (75%) בגלל ריאות קטנות ולא מתפקדות.", c: [{ s: "EMB", p: 219, q: "A large defect is associated with a high rate of mortality (75%)" }] },
+        { t: "בקע פראסטרנלי (parasternal hernia): חלק קטן משריר הסרעפת לא מתפתח, לרוב בחלק הקדמי. שק צפק קטן עם לולאות מעי נכנס לחזה בין החלק של עצם החזה לחלק של הצלעות בסרעפת, והבקע עשוי להתגלות רק כשהילד בן כמה שנים. בקע ושטי (esophageal hernia) מיוחס לוושט קצר מלידה: חלקים עליונים של הקיבה נשארים בחזה, והקיבה מוצרת בגובה הסרעפת.", c: [{ s: "EMB", p: 219, q: "is a parasternal hernia" }, { s: "EMB", p: 219, q: "esophageal hernia, is thought to be due to congenital shortness of the esophagus" }] }
+      ] },
+      { h: "סיכום פרק 10 ושאלות לתרגול", covers: ["SUMMARY", "Problems to Solve"], pts: [
+        { t: "חלל הגוף נוצר בסוף השבוע השלישי מסדקים במזודרם הצד, ובעקבות הקיפול משתרע מהחזה עד האגן. השכבה הסומטית יוצרת את השכבה הקירית של הקרומים הסרוזיים, והקרבית את השכבה הקרבית.", c: [{ s: "EMB", p: 219, q: "At the end of the third week, intercellular clefts appear" }] },
+        { t: "הסרעפת מחלקת בין החזה לבטן, מארבעה מקורות. קרומי הצדר־קרום הלב מחלקים את החזה לחלל קרום הלב ולשני חללי הצדר.", c: [{ s: "EMB", p: 219, q: "The diaphragm divides the body cavity into the thoracic and peritoneal cavities" }, { s: "EMB", p: 221, q: "The thoracic cavity is divided into the pericardial cavity and two pleural cavities" }] },
+        { t: "שאלות לתרגול מהספר: יילוד שאינו נושם, ובנתיחה פגם גדול בסרעפת משמאל עם קיבה ומעיים בחזה וריאות קטנות; ויילוד עם פגם גדול לצד הטבור שדרכו בולט המעי בלי כיסוי אמניון.", c: [{ s: "EMB", p: 221, q: "A newborn infant cannot breathe and soon dies" }] },
+        { t: "התשובות אינן בעותק הספר. רמזים מהפרק: בקע סרעפתי בעמוד 219; גסטרוסכיזיס בעמודים 213 ו־216.", c: [{ s: "EMB", p: 219, q: "one of the more common malformations in the newborn (1/2000)" }, { s: "EMB", p: 216, q: "Unlike omphalocele, gastroschisis is not associated with chromosome abnormalities" }] }
+      ] }
+    ],
+    quiz: [
+      { sec: "היווצרות חלל הגוף ומומי דופן הגוף", q: "בין אילו שכבות נוצר חלל הגוף התוך־עוברי?", o: ["השכבה הסומטית והשכבה הקרבית של מזודרם הצד", "האקטודרם והאנדודרם", "המזודרם הפראקסיאלי ומזודרם הביניים", "האמניון ושק החלמון"], a: 0,
+        e: "סדקים במזודרם הצד מחלקים אותו לשתי שכבות, והחלל ביניהן הוא חלל הגוף.", c: [{ s: "EMB", p: 211, q: "The space bordered by these layers forms the intraembryonic cavity" }] },
+      { sec: "הקרומים הסרוזיים וחלל החזה", q: "מאיזו שכבה נוצרת השכבה הקרבית של הצדר שמכסה את הריאה?", o: ["המזודרם הקרביי (splanchnic)", "המזודרם הסומטי", "האקטודרם", "האנדודרם"], a: 0,
+        e: "השכבה הקרבית מהמזודרם הקרביי; השכבה הקירית מהמזודרם הסומטי.", c: [{ s: "EMB", p: 216, q: "form the parietal layer of the serous membranes" }] },
+      { sec: "היווצרות הסרעפת ובקע סרעפתי", q: "מה יוצר את הגיד המרכזי של הסרעפת?", o: ["המחיצה הרוחבית", "הקרומים צדר־צפק", "המזנטריום של הוושט", "שרירי דופן הגוף"], a: 0,
+        e: "המחיצה הרוחבית יוצרת את הגיד המרכזי; המזנטריום של הוושט את רגלי הסרעפת.", c: [{ s: "EMB", p: 218, q: "Thus the diaphragm is derived from the following structures" }] },
+      { sec: "היווצרות הסרעפת ובקע סרעפתי", q: "למה העצב הפרני יוצא מהצוואר (C3–C5)?", o: ["המחיצה הרוחבית הייתה מול סומיטי הצוואר וירדה אחר כך", "הסרעפת נוצרת בצוואר ונשארת שם", "העצב נודד מהחזה לצוואר", "מקרה"], a: 0,
+        e: "העצבים גדלו למחיצה כשהייתה מול הצוואר; עד השבוע השישי הסרעפת ירדה לגובה החזה.", c: [{ s: "EMB", p: 218, q: "nerve components of the third, fourth, and fifth cervical segments" }] },
+      { sec: "היווצרות הסרעפת ובקע סרעפתי", q: "באיזה צד נמצא בקע סרעפתי מולד ברוב המקרים?", o: ["משמאל (85% עד 90%)", "מימין", "בשני הצדדים באותה מידה", "באמצע"], a: 0,
+        e: "ב־85% עד 90% הבקע משמאל, ואיברי בטן נכנסים לחלל הצדר השמאלי.", c: [{ s: "EMB", p: 219, q: "In 85 to 90% of cases the hernia is on the left side" }] },
+      { sec: "היווצרות הסרעפת ובקע סרעפתי", q: "מה עיקר הסכנה בבקע סרעפתי גדול?", o: ["ריאות קטנות ולא מתפקדות", "חסימת מעי בלבד", "דימום", "צהבת"], a: 0,
+        e: "איברי הבטן לוחצים על הריאות; בפגם גדול התמותה 75% בגלל היפופלזיה של הריאות.", c: [{ s: "EMB", p: 219, q: "A large defect is associated with a high rate of mortality (75%)" }] }
+    ]
+  },
+  {
     id: "heart", unit: 1, src: "EMB", draft: 1, title: "הלב: מצינור ללב מקופל", pages: "EMB 223–235",
     concept: {
       what: "מערכת הדם מופיעה באמצע השבוע השלישי, כשדיפוזיה כבר אינה מספיקה לעובר. שני צינורות לב מתאחים לצינור אחד, והוא מתקפל ללולאה שממנה ייווצרו חדרי הלב.",
@@ -2303,6 +2408,10 @@ const MODULES = [
    guess  – shown before the rule as an unscored warm-up: { k: "guess", sit, o, a, why, c }
    worked – shown after the rule: { k: "worked", sit, steps, c } */
 const EX = {
+  "cavities|היווצרות הסרעפת ובקע סרעפתי": {"k": "guess", "sit": "איזה מום בפרק הזה גורם לכך שאיברי בטן נמצאים בחלל החזה והריאות קטנות?", "o": ["בקע סרעפתי מולד", "גסטרוסכיזיס", "עצם חזה שסועה"], "a": 0, "why": "איברי בטן עוברים לחלל הצדר, לרוב משמאל, והריאות קטנות.", "c": [{"s": "EMB", "p": 219, "q": "In 85 to 90% of cases the hernia is on the left side"}]},
+  "cavities|היווצרות חלל הגוף ומומי דופן הגוף": {"k": "worked", "sit": "איך סדק אחד במזודרם הופך לחלל מהחזה עד האגן?", "steps": ["סוף שבוע 3: סדקים במזודרם הצד מפרידים שכבה סומטית ושכבה קרבית.", "החלל ביניהן פתוח בהתחלה לחלל שמחוץ לעובר.", "קיפול מהראש לזנב ומהצדדים סוגר את הקשר: חלל אחד מהחזה עד האגן."], "c": [{"s": "EMB", "p": 211, "q": "The space bordered by these layers forms the intraembryonic cavity"}, {"s": "EMB", "p": 211, "q": "In this manner a large intraembryonic cavity extending from the thoracic to the pelvic region forms"}]},
+  "muscles|שרירי הראש והגפיים": {"k": "guess", "sit": "בבדיקת יילודה הפטמה הימנית נמוכה מהשמאלית, וקפל בית השחי הקדמי הימני כמעט חסר. מה הסביר לפי הפרק?", "o": ["היעדר של השריר החזי הגדול (Poland anomaly)", "שבר בעצם הבריח", "בקע סרעפתי"], "a": 0, "why": "היעדר חלקי או מלא של שריר שכיח יחסית, והשריר החזי הגדול הוא הדוגמה שהספר נותן.", "c": [{"s": "EMB", "p": 206, "q": "Poland anomaly"}]},
+  "muscles|שרירי השלד: מהסומיט לסיב השריר": {"k": "worked", "sit": "איך תא אחד בסומיט הופך לשריר הגב, ותא שכן הופך לשריר הבטן?", "steps": ["האזור הגבי־פנימי של הסומיט מבטא MYF5 ויוצר את המיוטום: שרירי הגב.", "האזור הגבי־צדי מבטא MYO-D ונודד: שרירי דופן הגוף והגפיים.", "עד סוף השבוע החמישי: אפימר (גבי, ענף אחורי) והיפומר (בטני, ענף קדמי)."], "c": [{"s": "EMB", "p": 199, "q": "It expresses the muscle-specific gene MYO-D"}, {"s": "EMB", "p": 202, "q": "By the end of the fifth week prospective muscle cells are collected into two parts"}]},
   "skull|הנוירוקרניום וגולגולת היילוד": {
     k: "guess",
     sit: "בבדיקת יילוד מיד אחרי הלידה הראש מוארך, ועצמות הקודקוד חופפות מעט. מה הסביר?",
