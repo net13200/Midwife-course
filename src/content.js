@@ -1617,6 +1617,179 @@ const MODULES = [
     ]
   },
   {
+    id: "foregut", unit: 1, src: "EMB", draft: 1, title: "מערכת העיכול: המעי הקדמי, הוושט והקיבה", pages: "EMB 285–298",
+    concept: {
+      what: "צינור העיכול נוצר כשקיפול העובר סוגר חלק משק החלמון בתוך הגוף. הוא מתחלק למעי לועי, קדמי, אמצעי ואחורי. מהמעי הקדמי נוצרים הוושט, הקיבה ותחילת התריסריון.",
+      why: "אטרזיה של הוושט גורמת לריבוי מי שפיר, והיצרות של שוער הקיבה גורמת להקאות קשות בתינוקות. מיילדת צריכה לקשר בין הממצא בהיריון או ביילוד לבין מקורו.",
+      c: [{ s: "EMB", p: 285, q: "a portion of the endoderm-lined yolk sac cavity is incorporated" }, { s: "EMB", p: 291, q: "resulting in accumulation of excess fluid in the amniotic sac" }]
+    },
+    lesson: [
+      { h: "חלוקת צינור העיכול ובקרתה", fig: "gutparts", covers: ["Digestive System", "Divisions of the Gut Tube", "Molecular Regulation of Gut Tube Development"], pts: [
+        { t: "בעקבות קיפול העובר מהראש לזנב ומהצדדים, חלק מחלל שק החלמון, המצופה אנדודרם, נכנס לגוף העובר ויוצר את המעי הראשוני (primitive gut). שק החלמון והאלנטואיס נשארים מחוץ לעובר.", c: [{ s: "EMB", p: 285, q: "a portion of the endoderm-lined yolk sac cavity is incorporated" }, { s: "EMB", p: 286, fig: "13.1" }] },
+        { t: "בקצה הראשי והזנבי המעי הוא צינור עיוור: המעי הקדמי (foregut) והמעי האחורי (hindgut). האמצעי, המעי האמצעי (midgut), מחובר זמנית לשק החלמון בצינור החלמון (vitelline duct).", c: [{ s: "EMB", p: 285, q: "remains temporally connected to the yolk sac by means of the vitelline duct" }] },
+        { t: "ארבעה חלקים: המעי הלועי, מקרום הלוע־פה עד ניצן הקנה והסמפונות (בפרק 15); המעי הקדמי, עד ניצן הכבד; המעי האמצעי, מתחת לניצן הכבד עד שני השלישים הימניים של המעי הרוחבי; המעי האחורי, מהשליש השמאלי של המעי הרוחבי עד קרום הקלואקה.", c: [{ s: "EMB", p: 285, q: "The foregut lies caudal to the pharyngeal tube" }, { s: "EMB", p: 285, q: "The hindgut extends from the left third of the transverse colon" }] },
+        { t: "האנדודרם יוצר את אפיתל מערכת העיכול ואת רקמת הבלוטות (הכבד והלבלב). השריר, רקמת החיבור והצפק בדופן המעי מהמזודרם הקרביי (splanchnic mesoderm).", c: [{ s: "EMB", p: 285, q: "Endoderm forms the epithelial lining of the digestive tract" }] },
+        { t: "ההתמיינות תלויה ביחסי גומלין בין האנדודרם למזודרם שסביבו. SHH מהאנדודרם משרה במזודרם קוד של גני HOX, והמזודרם \"מורה\" לאנדודרם מה ליצור: מעי דק, מעי עיוור, מעי גס וקלואקה.", c: [{ s: "EMB", p: 286, q: "Induction of this HOX code is a result of sonic hedgehog" }, { s: "EMB", p: 287, fig: "13.2" }] }
+      ] },
+      { h: "המזנטריות", covers: ["Mesenteries"], pts: [
+        { t: "מזנטריום (mesentery) הוא שכבה כפולה של צפק שעוטפת איבר ומחברת אותו לדופן הגוף. איבר כזה נקרא תוך־צפקי (intraperitoneal). איבר שצמוד לדופן האחורית ומכוסה בצפק רק מלפנים, כמו הכליות, נקרא מאחורי הצפק (retroperitoneal). במזנטריות עוברים כלי דם, עצבים ולימפה.", c: [{ s: "EMB", p: 287, q: "double layers of peritoneum that enclose an organ" }] },
+        { t: "עד השבוע החמישי רוב המעי תלוי מהדופן האחורית במזנטריום הגבי (dorsal mesentery), מסוף הוושט עד הקלואקה. באזור הקיבה הוא המזוגסטריום הגבי, או האומנטום הגדול (greater omentum); בתריסריון, במעי הגס ובלולאות המעי הדק יש לו שמות משלו.", c: [{ s: "EMB", p: 289, q: "In the region of the stomach it forms the dorsal mesogastrium or greater omentum" }, { s: "EMB", p: 289, fig: "13.4" }] },
+        { t: "המזנטריום הבטני (ventral mesentery) קיים רק בסוף הוושט, בקיבה ובתחילת התריסריון, ומקורו במחיצה הרוחבית (septum transversum). הכבד גדל לתוכו ומחלק אותו לאומנטום הקטן (lesser omentum) ולרצועה הסהרונית (falciform ligament).", c: [{ s: "EMB", p: 289, q: "is derived from the septum transversum" }] }
+      ] },
+      { h: "הוושט ומומיו", covers: ["Foregut", "ESOPHAGUS", "Esophageal Abnormalities"], pts: [
+        { t: "בעובר בן 4 שבועות מופיע ניצן הריאה בדופן הקדמית של המעי הקדמי. המחיצה בין הקנה לוושט (tracheoesophageal septum) מפרידה בין החלק הקדמי, שיהיה מערכת הנשימה, לחלק האחורי: הוושט.", c: [{ s: "EMB", p: 290, q: "The tracheoesophageal septum gradually partitions this diverticulum" }] },
+        { t: "בהתחלה הוושט קצר, ועם ירידת הלב והריאות הוא מתארך מהר. בשני השלישים העליונים השריר מפוספס ומעוצבב על ידי עצב הוואגוס; בשליש התחתון השריר חלק.", c: [{ s: "EMB", p: 290, q: "with descent of the heart and lungs it lengthens rapidly" }, { s: "EMB", p: 291, q: "the muscle coat is smooth in the lower third" }] },
+        { t: "אטרזיה של הוושט ופיסטולה בין הקנה לוושט נובעות מסטייה של המחיצה לאחור או מגורם מכני. בצורה השכיחה (90%) הוושט העליון מסתיים בכיס עיוור, והתחתון מחובר לקנה ממש מעל ההתפצלות.", c: [{ s: "EMB", p: 291, q: "In its most common form the proximal part of the esophagus ends as a blind sac" }, { s: "EMB", p: 291, fig: "13.7" }] },
+        { t: "באטרזיה של הוושט מי השפיר אינם עוברים למעי, ולכן הם מצטברים: ריבוי מי שפיר (polyhydramnios).", c: [{ s: "EMB", p: 291, q: "resulting in accumulation of excess fluid in the amniotic sac" }] },
+        { t: "היצרות של הוושט (esophageal stenosis), לרוב בשליש התחתון, נגרמת מפתיחה חוזרת חלקית, ממומי כלי דם או מפגיעה באספקת הדם. אם הוושט אינו מתארך מספיק, הקיבה נמשכת דרך הסרעפת: בקע סרעפתי מולד (congenital hiatal hernia).", c: [{ s: "EMB", p: 291, q: "producing esophageal stenosis, usually in the lower third" }, { s: "EMB", p: 292, q: "The result is a congenital hiatal hernia" }] }
+      ] },
+      { h: "הקיבה, הטחול והאומנטום", fig: "stomachrot", covers: ["STOMACH", "Stomach Abnormalities"], pts: [
+        { t: "הקיבה מופיעה בשבוע הרביעי כהרחבה של המעי הקדמי. היא מסתובבת 90 מעלות עם כיוון השעון סביב הציר האורכי: הצד השמאלי פונה קדימה. לכן עצב הוואגוס השמאלי מעצבב את הדופן הקדמית, והימני את האחורית. הדופן האחורית גדלה מהר יותר ויוצרת את העקמומיות הגדולה.", c: [{ s: "EMB", p: 292, q: "The stomach rotates 90" }, { s: "EMB", p: 293, q: "forming the greater and lesser curvatures" }, { s: "EMB", p: 292, fig: "13.8" }] },
+        { t: "סיבוב נוסף סביב ציר קדמי־אחורי מזיז את השוער (pylorus) ימינה ולמעלה ואת הקרדיה שמאלה ומעט למטה. הציר הסופי: משמאל למעלה לימין למטה.", c: [{ s: "EMB", p: 293, q: "such that the caudal or pyloric part moves to the right and upward" }] },
+        { t: "הסיבוב מושך את המזוגסטריום הגבי שמאלה ויוצר מאחורי הקיבה את שק האומנטום (omental bursa, lesser peritoneal sac). בשבוע החמישי מופיע הטחול (spleen) בין שני עלי המזוגסטריום הגבי. הוא נשאר תוך־צפקי, מחובר לכליה השמאלית ולקיבה ברצועות.", c: [{ s: "EMB", p: 293, q: "creating a space behind the stomach called the omental bursa" }, { s: "EMB", p: 293, q: "the spleen primordium appears as a mesodermal proliferation" }, { s: "EMB", p: 294, fig: "13.10" }] },
+        { t: "זנב הלבלב, שגדל לתוך המזוגסטריום הגבי, נצמד לדופן האחורית ונעשה מאחורי הצפק. איבר שהיה מכוסה בצפק ואחר כך נצמד לדופן נקרא מאחורי הצפק משני (secondarily retroperitoneal).", c: [{ s: "EMB", p: 295, q: "are said to be secondarily retroperitoneal" }] },
+        { t: "המזוגסטריום הגבי ממשיך לגדול כלפי מטה כסינר כפול מעל המעי הרוחבי ולולאות המעי הדק: האומנטום הגדול. מאוחר יותר שכבותיו מתאחות.", c: [{ s: "EMB", p: 295, q: "This double-leafed apron is the greater omentum" }, { s: "EMB", p: 296, fig: "13.13" }] },
+        { t: "מהמזוגסטריום הבטני (מהמחיצה הרוחבית) נוצרים הצפק של הכבד, הרצועה הסהרונית והאומנטום הקטן. בשולי הרצועה הסהרונית עובר וריד הטבור, שאחרי הלידה הופך לליגמנטום טרס (ligamentum teres hepatis). בשולי האומנטום הקטן עוברים צינור המרה, וריד השער ועורק הכבד (portal triad), והם יוצרים את גג נקב וינסלו (epiploic foramen of Winslow).", c: [{ s: "EMB", p: 295, q: "which is obliterated after birth to form the round ligament of the liver" }, { s: "EMB", p: 295, q: "contains the bile duct, portal vein, and hepatic artery" }] },
+        { t: "היצרות השוער (pyloric stenosis): עיבוי של שריר השוער, בעיקר המעגלי. מהמומים השכיחים בקיבה של תינוקות, וכנראה מתפתח בחיי העובר. הפתח צר מאוד והמזון אינו עובר, ולכן יש הקאות קשות.", c: [{ s: "EMB", p: 297, q: "Pyloric stenosis occurs when the circular" }, { s: "EMB", p: 297, q: "resulting in severe vomiting" }] }
+      ] },
+      { h: "התריסריון", covers: ["DUODENUM"], pts: [
+        { t: "התריסריון (duodenum) נוצר מסוף המעי הקדמי ומתחילת המעי האמצעי; הגבול ביניהם ממש אחרי ניצן הכבד. עם סיבוב הקיבה הוא מקבל צורת C ומסתובב ימינה.", c: [{ s: "EMB", p: 297, q: "The terminal part of the foregut and the cephalic part of the midgut form the duodenum" }] },
+        { t: "התריסריון וראש הלבלב נלחצים לדופן האחורית ונעשים מאחורי הצפק. רק חלק קטן ליד השוער (duodenal cap) נשאר תוך־צפקי.", c: [{ s: "EMB", p: 298, q: "the duodenum and head of the pancreas become fixed in a retroperitoneal position" }] },
+        { t: "בחודש השני חלל התריסריון נסגר בגלל שגשוג תאים בדופן, ונפתח שוב זמן קצר אחר כך. התריסריון מקבל דם גם מהעורק הצליאקי (של המעי הקדמי) וגם מהעורק המזנטרי העליון (של המעי האמצעי).", c: [{ s: "EMB", p: 298, q: "During the second month, the lumen of the duodenum is obliterated" }, { s: "EMB", p: 298, q: "the duodenum is supplied by branches of both arteries" }, { s: "EMB", p: 299, fig: "13.18" }] }
+      ] }
+    ],
+    quiz: [
+      { sec: "חלוקת צינור העיכול ובקרתה", q: "מאיזו שכבת נבט נוצר אפיתל מערכת העיכול?", o: ["אנדודרם", "אקטודרם", "מזודרם קרביי", "ציצת העצבים"], a: 0,
+        e: "האנדודרם יוצר את האפיתל ואת רקמת הכבד והלבלב; השריר ורקמת החיבור מהמזודרם הקרביי.", c: [{ s: "EMB", p: 285, q: "Endoderm forms the epithelial lining of the digestive tract" }] },
+      { sec: "הוושט ומומיו", q: "למה אטרזיה של הוושט גורמת לריבוי מי שפיר?", o: ["מי השפיר אינם עוברים למעי", "הכליות מייצרות יותר שתן", "השליה גדולה מדי", "העובר נושם מי שפיר"], a: 0,
+        e: "בלי מעבר בוושט, מי השפיר שהעובר בולע אינם מגיעים למעי ומצטברים.", c: [{ s: "EMB", p: 291, q: "resulting in accumulation of excess fluid in the amniotic sac" }] },
+      { sec: "הוושט ומומיו", q: "מה הצורה השכיחה של אטרזיה של הוושט?", o: ["וושט עליון עיוור ווושט תחתון מחובר לקנה", "וושט עליון מחובר לקנה ותחתון עיוור", "היצרות בלבד", "שני חלקים עיוורים בלי פיסטולה"], a: 0,
+        e: "ב־90% הוושט העליון עיוור והתחתון מחובר לקנה ממש מעל ההתפצלות.", c: [{ s: "EMB", p: 291, q: "In its most common form the proximal part of the esophagus ends as a blind sac" }] },
+      { sec: "הקיבה, הטחול והאומנטום", q: "מה התסמין העיקרי של היצרות השוער?", o: ["הקאות קשות", "שלשול", "צהבת", "ריבוי מי שפיר"], a: 0,
+        e: "שריר השוער מעובה, הפתח צר מאוד והמזון אינו עובר.", c: [{ s: "EMB", p: 297, q: "resulting in severe vomiting" }] },
+      { sec: "הקיבה, הטחול והאומנטום", q: "מה הופך וריד הטבור אחרי הלידה?", o: ["ליגמנטום טרס של הכבד", "האומנטום הקטן", "וריד השער", "צינור המרה"], a: 0,
+        e: "וריד הטבור עובר בשולי הרצועה הסהרונית, ואחרי הלידה נסגר והופך לליגמנטום טרס.", c: [{ s: "EMB", p: 295, q: "which is obliterated after birth to form the round ligament of the liver" }] },
+      { sec: "התריסריון", q: "מאילו עורקים מקבל התריסריון דם?", o: ["העורק הצליאקי והעורק המזנטרי העליון", "רק העורק המזנטרי התחתון", "רק העורק הצליאקי", "עורקי הכליה"], a: 0,
+        e: "התריסריון נוצר משני חלקי מעי, ולכן מקבל ענפים משני העורקים.", c: [{ s: "EMB", p: 298, q: "the duodenum is supplied by branches of both arteries" }] }
+    ]
+  },
+  {
+    id: "liverpanc", unit: 1, src: "EMB", draft: 1, title: "הכבד, כיס המרה והלבלב", pages: "EMB 298–304",
+    concept: {
+      what: "הכבד והלבלב צומחים מהאנדודרם של סוף המעי הקדמי. הכבד של העובר הוא גם איבר לייצור דם, ולכן הוא גדול מאוד יחסית לגוף.",
+      why: "אטרזיה של דרכי המרה גורמת לצהבת שאינה חולפת אצל תינוק, ולבלב טבעתי עלול לחסום את התריסריון. ידע על ייצור המרה ותאי האינסולין עוזר להבין את מצב הכבד והלבלב ביילוד.",
+      c: [{ s: "EMB", p: 298, q: "The liver primordium appears in the middle of the third week" }, { s: "EMB", p: 300, q: "In the 10th week of development the weight of the liver" }]
+    },
+    lesson: [
+      { h: "הכבד וכיס המרה", fig: "liverwt", covers: ["LIVER AND GALLBLADDER"], pts: [
+        { t: "ניצן הכבד (hepatic diverticulum, liver bud) מופיע באמצע השבוע השלישי כבליטה של האנדודרם בקצה המעי הקדמי. תאיו מתרבים מהר וחודרים למחיצה הרוחבית (septum transversum), לוחית המזודרם בין חלל קרום הלב לגבעול שק החלמון.", c: [{ s: "EMB", p: 298, q: "The liver primordium appears in the middle of the third week" }, { s: "EMB", p: 299, q: "the mesodermal plate between the pericardial cavity" }, { s: "EMB", p: 296, fig: "13.14" }] },
+        { t: "הקשר בין הניצן לתריסריון מצטמצם ויוצר את צינור המרה (bile duct). בליטה קטנה ממנו יוצרת את כיס המרה (gallbladder) ואת צינור כיס המרה (cystic duct).", c: [{ s: "EMB", p: 299, q: "forming the bile duct" }, { s: "EMB", p: 300, q: "this outgrowth gives rise to the gallbladder and the cystic duct" }] },
+        { t: "חבלי תאי הכבד מתערבבים עם ורידי החלמון והטבור ויוצרים את הסינוסואידים. החבלים הופכים לתאי הכבד ולציפוי דרכי המרה. תאי ייצור הדם, תאי קופפר (Kupffer) ורקמת החיבור מגיעים מהמזודרם של המחיצה הרוחבית.", c: [{ s: "EMB", p: 300, q: "Hematopoietic cells, Kupffer cells, and connective tissue cells are derived from mesoderm" }] },
+        { t: "המזודרם בין הכבד למעי הקדמי ובין הכבד לדופן הבטן הקדמית הופך לאומנטום הקטן ולרצועה הסהרונית. פני הכבד העליונים נשארים במגע עם שאר המחיצה הרוחבית, שתיצור את הגיד המרכזי של הסרעפת. אזור זה אינו מכוסה בצפק: האזור החשוף של הכבד (bare area).", c: [{ s: "EMB", p: 300, q: "will form the central tendon of the diaphragm" }, { s: "EMB", p: 300, q: "it is the bare area of the liver" }, { s: "EMB", p: 297, fig: "13.15" }] },
+        { t: "בשבוע העשירי הכבד שוקל כ־10% ממשקל הגוף, בגלל הסינוסואידים הרבים ובעיקר בגלל ייצור הדם בו. הפעילות הזו פוחתת בחודשיים האחרונים, ובלידה נשארים רק איים קטנים. משקל הכבד בלידה: כ־5% ממשקל הגוף.", c: [{ s: "EMB", p: 300, q: "In the 10th week of development the weight of the liver" }, { s: "EMB", p: 300, q: "The weight of the liver is then only 5% of the total body weight" }] },
+        { t: "בשבוע ה־12 בערך תאי הכבד מתחילים לייצר מרה. המרה נכנסת למעי, ותוכן המעי נעשה ירוק כהה. צינור המרה עובר בהדרגה אל מאחורי התריסריון.", c: [{ s: "EMB", p: 300, q: "when bile is formed by hepatic cells" }, { s: "EMB", p: 300, q: "its contents take on a dark green color" }] }
+      ] },
+      { h: "בקרת השראת הכבד ומומי הכבד ודרכי המרה", covers: ["Molecular Regulation of Liver Induction", "Liver and Gallbladder Abnormalities"], pts: [
+        { t: "כל האנדודרם של המעי הקדמי יכול להפוך לכבד, אבל רקמות סביבו (אקטודרם, מזודרם שאינו של הלב, ובמיוחד המיתר) מעכבות זאת. FGF מהמזודרם של הלב חוסם את המעכבים באזור הכבד העתידי. זו השראה בדרך של הסרת עיכוב.", c: [{ s: "EMB", p: 300, q: "All of the foregut endoderm has the potential to express liver" }, { s: "EMB", p: 301, q: "by inhibiting an inhibitory factor of these same genes" }, { s: "EMB", p: 301, fig: "13.19" }] },
+        { t: "שונות באונות הכבד, צינורות מרה נוספים וכפילות של כיס המרה שכיחים ובדרך כלל בלי תסמינים, אבל חשובים כשיש מחלה.", c: [{ s: "EMB", p: 301, q: "Accessory hepatic ducts and duplication of the gallbladder" }, { s: "EMB", p: 302, fig: "13.20" }] },
+        { t: "דרכי המרה עוברות שלב מוצק. אם אינן נפתחות שוב נוצרת אטרזיה של דרכי המרה החוץ־כבדיות (extrahepatic biliary atresia): 1 ל־15,000 לידות חי. ב־15% עד 20% הצינורות הקרובים פתוחים והמום ניתן לתיקון; השאר בדרך כלל מתים בלי השתלת כבד (לפי הספר).", c: [{ s: "EMB", p: 301, q: "extrahepatic biliary atresia, occurs in 1/15,000 live births" }, { s: "EMB", p: 302, q: "but the remainder usually die unless they receive a liver transplant" }] },
+        { t: "אטרזיה והיפופלזיה של דרכי המרה בתוך הכבד: נדירה (1 ל־100,000 לידות חי), אולי בגלל זיהומים בעובר. עלולה להיות קטלנית, אבל לרוב מהלכה ממושך ושפיר.", c: [{ s: "EMB", p: 302, q: "This rare abnormality (1/100,000 live births) may be caused by fetal infections" }] }
+      ] },
+      { h: "הלבלב", fig: "pancreas", covers: ["PANCREAS", "MOLECULAR REGULATION OF PANCREAS DEVELOPMENT", "Pancreatic Abnormalities"], pts: [
+        { t: "הלבלב (pancreas) נוצר משני ניצנים מהאנדודרם של התריסריון: ניצן גבי במזנטריום הגבי וניצן בטני ליד צינור המרה. כשהתריסריון מסתובב, הניצן הבטני עובר לאחור ומתמקם מתחת לניצן הגבי ומאחוריו, ושניהם מתאחים.", c: [{ s: "EMB", p: 302, q: "The pancreas is formed by two buds originating from the endodermal lining of the duodenum" }, { s: "EMB", p: 303, q: "Finally the ventral bud comes to lie immediately below and behind the dorsal bud" }, { s: "EMB", p: 302, fig: "13.21" }] },
+        { t: "הניצן הבטני יוצר את הזיז האונקינטי (uncinate process) ואת החלק התחתון של הראש; השאר מהניצן הגבי. הצינור הראשי (של וירסונג, Wirsung) נוצר מהחלק הרחוק של הצינור הגבי ומכל הצינור הבטני, ונכנס לתריסריון יחד עם צינור המרה בפטמה הגדולה. הצינור הנוסף (של סנטוריני, Santorini) נכנס בפטמה הקטנה. בכ־10% הצינורות אינם מתאחים.", c: [{ s: "EMB", p: 303, q: "The ventral bud forms the uncinate process" }, { s: "EMB", p: 303, q: "In about 10% of cases the duct system fails to fuse" }, { s: "EMB", p: 303, fig: "13.22" }] },
+        { t: "בחודש השלישי נוצרים איי לנגרהנס (islets of Langerhans), והפרשת האינסולין מתחילה בחודש החמישי בערך. גם תאים שמפרישים גלוקגון וסומטוסטטין נוצרים מרקמת הלבלב.", c: [{ s: "EMB", p: 304, q: "Insulin secretion begins at approximately the fifth month" }] },
+        { t: "בקרה: FGF ואקטיבין (activin) מהמיתר מדכאים את SHH באנדודרם של הלבלב העתידי, והגן PDX, גן מפתח להתפתחות הלבלב, עולה. תאים שמבטאים PAX4 ו־PAX6 הופכים לתאי β (אינסולין), δ ו־γ; תאים שמבטאים רק PAX6 הופכים לתאי α (גלוקגון).", c: [{ s: "EMB", p: 304, q: "produced by the notochord repress SHH expression in gut endoderm destined to form pancreas" }, { s: "EMB", p: 304, q: "whereas those expressing only PAX6 become" }] },
+        { t: "לבלב טבעתי (annular pancreas): החלק הימני של הניצן הבטני נודד כרגיל והשמאלי בכיוון ההפוך, ורקמת לבלב מקיפה את התריסריון. לפעמים זה מצר את התריסריון ואף חוסם אותו לגמרי.", c: [{ s: "EMB", p: 304, q: "an annular pancreas is formed" }, { s: "EMB", p: 303, fig: "13.23" }] },
+        { t: "רקמת לבלב נוספת יכולה להימצא מסוף הוושט עד קצה לולאת המעי הראשונית, לרוב ברירית הקיבה ובדיברטיקולום של מקל.", c: [{ s: "EMB", p: 304, q: "Most frequently it lies in the mucosa of the stomach and in Meckel" }] }
+      ] }
+    ],
+    quiz: [
+      { sec: "הכבד וכיס המרה", q: "למה הכבד של העובר גדול כל כך בשבוע העשירי?", o: ["הוא מייצר דם", "הוא אוגר מרה", "הוא מפרק חלבונים", "הוא מאחסן שומן"], a: 0,
+        e: "בשבוע העשירי הכבד כ־10% ממשקל הגוף, בעיקר בגלל ייצור תאי דם בין תאי הכבד.", c: [{ s: "EMB", p: 300, q: "In the 10th week of development the weight of the liver" }] },
+      { sec: "הכבד וכיס המרה", q: "מאיזה שבוע בערך הכבד מייצר מרה?", o: ["שבוע 12", "שבוע 4", "שבוע 30", "רק אחרי הלידה"], a: 0,
+        e: "בשבוע ה־12 בערך תאי הכבד מתחילים לייצר מרה, ותוכן המעי נעשה ירוק כהה.", c: [{ s: "EMB", p: 300, q: "when bile is formed by hepatic cells" }] },
+      { sec: "בקרת השראת הכבד ומומי הכבד ודרכי המרה", q: "מה גורם לאטרזיה של דרכי המרה החוץ־כבדיות?", o: ["הצינורות אינם נפתחים שוב אחרי השלב המוצק", "זיהום אחרי הלידה", "עודף מרה", "לבלב טבעתי"], a: 0,
+        e: "דרכי המרה עוברות שלב מוצק; אם אינן נפתחות שוב נוצרת אטרזיה (1 ל־15,000 לידות חי).", c: [{ s: "EMB", p: 301, q: "extrahepatic biliary atresia, occurs in 1/15,000 live births" }] },
+      { sec: "הלבלב", q: "מתי מתחילה הפרשת אינסולין בעובר?", o: ["בחודש החמישי בערך", "בשבוע הרביעי", "בחודש התשיעי", "רק אחרי הלידה"], a: 0,
+        e: "איי לנגרהנס נוצרים בחודש השלישי, והפרשת האינסולין מתחילה בחודש החמישי בערך.", c: [{ s: "EMB", p: 304, q: "Insulin secretion begins at approximately the fifth month" }] },
+      { sec: "הלבלב", q: "מה עלול לגרום לבלב טבעתי?", o: ["היצרות או חסימה של התריסריון", "סוכרת מולדת", "צהבת", "בקע טבורי"], a: 0,
+        e: "רקמת הלבלב מקיפה את התריסריון ולפעמים מצרה או חוסמת אותו.", c: [{ s: "EMB", p: 304, q: "an annular pancreas is formed" }] }
+    ]
+  },
+  {
+    id: "midhind", unit: 1, src: "EMB", draft: 1, title: "המעי האמצעי והאחורי, ומומי דופן הבטן", pages: "EMB 304–319",
+    concept: {
+      what: "המעי האמצעי גדל כל כך מהר שהוא יוצא זמנית לחבל הטבור, מסתובב וחוזר לבטן. המעי האחורי מסתיים בקלואקה, שמתחלקת לפתח פי הטבעת ולסינוס האורוגניטלי.",
+      why: "אומפלוצלה וגסטרוסכיזיס מתגלים באולטרסאונד ומשנים את תכנון הלידה. דיברטיקולום של מקל, אטרזיות, פי טבעת אטום ופיסטולות מתגלים ביילוד. מיילדת בודקת את פתח פי הטבעת ואת הטבור אחרי הלידה.",
+      c: [{ s: "EMB", p: 307, q: "they enter the extraembryonic cavity in the umbilical cord during the sixth week" }, { s: "EMB", p: 310, q: "Omphalocele" }]
+    },
+    lesson: [
+      { h: "לולאת המעי הראשונית ובקע טבורי פיזיולוגי", fig: "midgut", covers: ["Midgut", "PHYSIOLOGICAL HERNIATION", "ROTATION OF THE MIDGUT", "RETRACTION OF HERNIATED LOOPS"], pts: [
+        { t: "במבוגר המעי האמצעי מתחיל ממש אחרי כניסת צינור המרה לתריסריון ומסתיים בגבול שני השלישים הקרובים של המעי הרוחבי. לכל אורכו הוא מקבל דם מהעורק המזנטרי העליון.", c: [{ s: "EMB", p: 304, q: "Over its entire length the midgut is supplied by the superior mesenteric artery" }, { s: "EMB", p: 305, fig: "13.24" }] },
+        { t: "המעי והמזנטריום שלו מתארכים מהר ויוצרים את לולאת המעי הראשונית (primary intestinal loop). בקודקודה היא מחוברת לשק החלמון בצינור החלמון. הזרוע העליונה יוצרת את סוף התריסריון, את הג׳גונום וחלק מהאילאום; הזרוע התחתונה את סוף האילאום, המעי העיוור, התוספתן, המעי העולה ושני שלישים מהמעי הרוחבי.", c: [{ s: "EMB", p: 305, q: "resulting in formation of the primary intestinal loop" }, { s: "EMB", p: 307, q: "The caudal limb becomes the lower portion of the ileum" }] },
+        { t: "הכבד גדל מהר וחלל הבטן קטן מדי, ולכן בשבוע השישי לולאות המעי נכנסות לחלל שמחוץ לעובר בתוך חבל הטבור: בקע טבורי פיזיולוגי (physiological umbilical herniation).", c: [{ s: "EMB", p: 307, q: "they enter the extraembryonic cavity in the umbilical cord during the sixth week" }, { s: "EMB", p: 306, fig: "13.26" }] },
+        { t: "הלולאה מסתובבת סביב העורק המזנטרי העליון נגד כיוון השעון (במבט מלפנים), בסך הכול כ־270 מעלות: כ־90 בזמן הבקע ו־180 בזמן החזרה. בינתיים הג׳גונום והאילאום מתפתלים.", c: [{ s: "EMB", p: 307, q: "When viewed from the front, this rotation is counterclockwise" }, { s: "EMB", p: 305, fig: "13.25" }] },
+        { t: "בשבוע העשירי הלולאות מתחילות לחזור לבטן, כנראה בגלל נסיגת המזונפרוס, האטת גדילת הכבד והתרחבות חלל הבטן. הג׳גונום חוזר ראשון ומתמקם משמאל. ניצן המעי העיוור חוזר אחרון, נמצא זמנית מתחת לכבד, ויורד לגומה הכסלית הימנית.", c: [{ s: "EMB", p: 307, q: "During the 10th week, herniated intestinal loops begin to return" }, { s: "EMB", p: 308, q: "is the last part of the gut to reenter the abdominal cavity" }, { s: "EMB", p: 308, fig: "13.27" }] },
+        { t: "התוספתן (appendix) נוצר מהקצה של ניצן המעי העיוור בזמן הירידה. לכן הוא נמצא לעתים קרובות מאחורי המעי העיוור או המעי הגס; בכ־50% מהמקרים.", c: [{ s: "EMB", p: 308, q: "its final position frequently is posterior to the cecum or colon" }, { s: "EMB", p: 309, fig: "13.29" }] }
+      ] },
+      { h: "המזנטריות של לולאות המעי ומומיהן", covers: ["MESENTERIES OF THE INTESTINAL LOOPS", "Abnormalities of the Mesenteries"], pts: [
+        { t: "כשהמעי העולה והיורד מגיעים למקומם, המזנטריות שלהם נצמדות לצפק של הדופן האחורית, והם נעשים מאחורי הצפק. התוספתן, סוף המעי העיוור והסיגמואיד שומרים על מזנטריום חופשי. המזנטריום של המעי הרוחבי מתאחה עם האומנטום הגדול אבל נשאר נייד.", c: [{ s: "EMB", p: 310, q: "The appendix, lower end of the cecum, and sigmoid colon, however, retain their free mesenteries" }, { s: "EMB", p: 309, fig: "13.30" }] },
+        { t: "המזנטריום של לולאות המעי הדק מקבל קו חיבור חדש: מהמקום שבו התריסריון נעשה תוך־צפקי ועד צומת האילאום והמעי העיוור.", c: [{ s: "EMB", p: 310, q: "obtains a new line of attachment" }] },
+        { t: "אם חלק מהמזנטריום של המעי העולה נשאר, המעי העיוור נייד. בצורה הקיצונית המזנטריום כלל אינו מתאחה, וזה מאפשר תנועות לא תקינות ואף תסביב (volvulus) של המעי העיוור והגס. איחוי חלקי יוצר כיסים מאחורי המעי, ולולאות מעי דק עלולות להילכד בהם (retrocolic hernia).", c: [{ s: "EMB", p: 310, q: "Persistence of a portion of the mesocolon gives rise to a mobile cecum" }, { s: "EMB", p: 310, q: "A retrocolic hernia is entrapment" }] }
+      ] },
+      { h: "מומי דופן הבטן: אומפלוצלה וגסטרוסכיזיס", fig: "wall", covers: ["Body Wall Defects"], pts: [
+        { t: "אומפלוצלה (omphalocele): איברי בטן בולטים דרך טבעת טבור מורחבת, מכוסים באמניון. הסיבה: המעי לא חזר לבטן אחרי הבקע הפיזיולוגי (שבועות 6 עד 10).", c: [{ s: "EMB", p: 310, q: "involves herniation of abdominal viscera through an enlarged umbilical ring" }, { s: "EMB", p: 310, q: "The origin of the defect is a failure of the bowel to return" }, { s: "EMB", p: 311, fig: "13.31" }] },
+        { t: "אומפלוצלה: 2.5 ל־10,000 לידות, תמותה גבוהה (25%) ומומים קשים נוספים: מומי לב (50%) ומומי צינור עצבי (40%). בכמחצית מהיילודים החיים יש הפרעה כרומוזומלית.", c: [{ s: "EMB", p: 310, q: "Omphalocele occurs in 2.5/10,000 births" }, { s: "EMB", p: 310, q: "Approximately half of live-born infants with omphalocele have chromosomal abnormalities" }] },
+        { t: "גסטרוסכיזיס (gastroschisis): תוכן הבטן יוצא דרך דופן הבטן ישר לחלל מי השפיר, לצד הטבור, בדרך כלל מימין, באזור שנחלש עם נסיגת וריד הטבור הימני. האיברים אינם מכוסים בצפק או באמניון, ומי השפיר עלולים לפגוע במעי.", c: [{ s: "EMB", p: 310, q: "is a herniation of abdominal contents through the body wall directly into the amniotic cavity" }, { s: "EMB", p: 310, q: "Viscera are not covered by peritoneum or amnion" }] },
+        { t: "גסטרוסכיזיס: 1 ל־10,000 לידות, בעלייה, במיוחד אצל נשים צעירות; הספר מציין שאולי בקשר לשימוש בקוקאין. בניגוד לאומפלוצלה, אין קשר להפרעות כרומוזומליות או למומים קשים, וההישרדות מצוינת. תסביב של המעי עלול עם זאת לגרום לאובדן מעי ולמות העובר.", c: [{ s: "EMB", p: 310, q: "Gastroschisis occurs in 1/10,000 births but is increasing in frequency" }, { s: "EMB", p: 311, q: "so the survival rate is excellent" }] }
+      ] },
+      { h: "שאריות צינור החלמון ומומי סיבוב", covers: ["Vitelline Duct Abnormalities", "Gut Rotation Defects"], pts: [
+        { t: "ב־2% עד 4% מהאנשים נשאר חלק מצינור החלמון: דיברטיקולום של מקל (Meckel's diverticulum), בליטה של האילאום, 40 עד 60 ס״מ מהשסתום שבין האילאום למעי העיוור. בדרך כלל בלי תסמינים, אבל אם יש בו רקמת לבלב או רירית קיבה הוא עלול לגרום לכיב, דימום או נקב.", c: [{ s: "EMB", p: 311, q: "In 2 to 4% of people, a small portion of the vitelline duct persists" }, { s: "EMB", p: 312, q: "it may cause ulceration, bleeding, or even perforation" }, { s: "EMB", p: 312, fig: "13.32" }] },
+        { t: "לפעמים שני קצות הצינור הופכים לחבלים סיביים והאמצע לציסטה (vitelline cyst). לולאות מעי עלולות להסתובב סביב החבלים ולהיחסם. אם הצינור נשאר פתוח לכל אורכו נוצרת פיסטולה טבורית (vitelline fistula), ואז יש הפרשת צואה מהטבור.", c: [{ s: "EMB", p: 312, q: "an enterocystoma, or vitelline cyst" }, { s: "EMB", p: 312, q: "A fecal discharge may then be found at the umbilicus" }] },
+        { t: "סיבוב לא תקין עלול לגרום לתסביב ולפגיעה באספקת הדם. אם הסיבוב הוא רק 90 מעלות, המעי הגס חוזר ראשון ומתמקם משמאל (מעי גס שמאלי). בסיבוב הפוך (90 מעלות עם כיוון השעון) המעי הרוחבי עובר מאחורי התריסריון.", c: [{ s: "EMB", p: 312, q: "Occasionally, however, rotation amounts to 90" }, { s: "EMB", p: 312, q: "Reversed rotation of the intestinal loop occurs" }, { s: "EMB", p: 313, fig: "13.33" }] },
+        { t: "כפילויות וציסטות של המעי יכולות להופיע בכל מקום, לרוב באילאום. התסמינים מוקדמים, ו־33% מלוות במומים אחרים (אטרזיות, פי טבעת אטום, גסטרוסכיזיס, אומפלוצלה).", c: [{ s: "EMB", p: 312, q: "Duplications of intestinal loops and cysts may occur anywhere" }] }
+      ] },
+      { h: "אטרזיות והיצרויות של המעי", covers: ["Gut Atresias and Stenoses"], pts: [
+        { t: "אטרזיות והיצרויות יכולות להופיע בכל המעי. הכי הרבה בתריסריון, הכי מעט במעי הגס, ומספר שווה בג׳גונום ובאילאום (1 ל־1500 לידות).", c: [{ s: "EMB", p: 313, q: "Most occur in the duodenum, fewest occur in the colon" }] },
+        { t: "בתריסריון העליון הסיבה כנראה היא שהחלל לא נפתח שוב. מסוף התריסריון והלאה הסיבה כנראה \"תאונה\" של כלי דם (תסביב, סיבוב לא תקין, גסטרוסכיזיס, אומפלוצלה): מקטע מאבד אספקת דם ומת.", c: [{ s: "EMB", p: 313, q: "Atresias in the upper duodenum are probably due to a lack of recanalization" }, { s: "EMB", p: 313, q: "stenoses and atresias are most likely caused by vascular" }] },
+        { t: "ב־50% חלק מהמעי חסר; ב־20% נשאר חבל סיבי; ב־20% יש מחיצה דקה; היצרויות ואטרזיות מרובות 5% כל אחת. אטרזיית \"קליפת תפוח\" (apple peel atresia), 10% מהאטרזיות: בג׳גונום הקרוב, המעי קצר ומתפתל סביב שארית מזנטריום; התינוקות במשקל לידה נמוך ועם מומים נוספים.", c: [{ s: "EMB", p: 313, q: "In 50% of cases a region of the bowel is lost" }, { s: "EMB", p: 313, q: "Apple peel atresia accounts for 10% of atresias" }, { s: "EMB", p: 314, fig: "13.34" }] }
+      ] },
+      { h: "המעי האחורי והקלואקה", fig: "cloaca", covers: ["Hindgut", "Hindgut Abnormalities"], pts: [
+        { t: "מהמעי האחורי נוצרים השליש הרחוק של המעי הרוחבי, המעי היורד, הסיגמואיד, החלחולת והחלק העליון של תעלת פי הטבעת. האנדודרם שלו יוצר גם את ציפוי השלפוחית והשופכה.", c: [{ s: "EMB", p: 313, q: "The hindgut gives rise to the distal third of the transverse colon" }] },
+        { t: "המעי האחורי נכנס לחלק האחורי של הקלואקה (תעלת פי הטבעת והחלחולת העתידית), והאלנטואיס לחלק הקדמי (הסינוס האורוגניטלי). קרום הקלואקה (אקטודרם ואנדודרם) סוגר אותה, והמחיצה השתנית־חלחולתית (urorectal septum) מפרידה בין החלקים.", c: [{ s: "EMB", p: 314, q: "the primitive anorectal canal" }, { s: "EMB", p: 315, fig: "13.36" }] },
+        { t: "בסוף השבוע השביעי קרום הקלואקה נקרע: נפתחים פתח פי הטבעת ופתח הסינוס האורוגניטלי, וקצה המחיצה ביניהם יוצר את גוף החיץ (perineal body). החלק התחתון של תעלת פי הטבעת נסגר באקטודרם ונפתח שוב בשבוע התשיעי.", c: [{ s: "EMB", p: 316, q: "At the end of the seventh week, the cloacal membrane ruptures" }, { s: "EMB", p: 316, q: "During the ninth week, this region recanalizes" }] },
+        { t: "לכן לתעלת פי הטבעת שני מקורות: החלק התחתון מאקטודרם (עורקים מהעורק הפודנדלי הפנימי), והעליון מאנדודרם (העורק הרקטלי העליון, המשך העורק המזנטרי התחתון). הקו המסורק (pectinate line) מסמן את הגבול.", c: [{ s: "EMB", p: 316, q: "is delineated by the pectinate line" }] },
+        { t: "אטרזיות ופיסטולות של החלחולת ופי הטבעת (1 ל־5000 לידות חי) נובעות מקלואקה לא תקינה: אם החלק האחורי קטן, פתח המעי זז קדימה, לנרתיק או לשופכה. נמוכות שכיחות פי שניים מגבוהות. בכ־50% יש מומים נוספים.", c: [{ s: "EMB", p: 316, q: "which occur in 1/5000 live births, are caused by abnormalities in formation of the cloaca" }, { s: "EMB", p: 316, q: "Low lesions are twice as common as high ones" }, { s: "EMB", p: 317, fig: "13.37" }] },
+        { t: "פי טבעת אטום (imperforate anus): אין פתח, כי החלק התחתון של התעלה לא נפתח שוב. מגה־קולון מולד (הירשפרונג): היעדר גנגליונים פאראסימפתטיים מציצת העצבים; ב־80% הפגם מגיע עד אמצע הסיגמואיד, ב־10% עד 20% מגיע למעי הרוחבי והימני, וב־3% כל המעי הגס (ראו גם פרק 19).", c: [{ s: "EMB", p: 316, q: "With imperforate anus, there is no anal opening" }, { s: "EMB", p: 316, q: "and in 3% the entire colon is affected" }] }
+      ] },
+      { h: "סיכום פרק 13 ושאלות לתרגול", covers: ["Summary", "Problems to Solve"], pts: [
+        { t: "אפיתל מערכת העיכול ורקמת הבלוטות מהאנדודרם; רקמת החיבור, השריר והצפק מהמזודרם. SHH מהאנדודרם משרה גני HOX במזודרם, שמארגנים את המעי מהראש לזנב.", c: [{ s: "EMB", p: 318, q: "HOX genes in the mesoderm are induced by sonic hedgehog" }] },
+        { t: "המעי האמצעי יוצא לחבל הטבור בשבוע השישי, חוזר בשבוע העשירי ומסתובב 270 מעלות נגד כיוון השעון. שאריות צינור החלמון, אי־חזרה של המעי, סיבוב לא תקין, היצרויות וכפילויות הם מומים שכיחים.", c: [{ s: "EMB", p: 318, q: "During the sixth week, the loop grows so rapidly" }] },
+        { t: "שאלות לתרגול מהספר: ריבוי מי שפיר בשבוע 36, ויילוד עם הרבה נוזל בפה וקושי לנשום; גוש באמצע הבטן עם מעי ועטוף בקרום באולטרסאונד בשבוע 20; ותינוקת עם מקוניום בנרתיק ובלי פתח פי טבעת.", c: [{ s: "EMB", p: 319, q: "Prenatal ultrasound showed polyhydramnios at 36 weeks" }] },
+        { t: "התשובות אינן בעותק הספר. רמזים מהפרק: אטרזיה של הוושט בעמוד 291; אומפלוצלה בעמוד 310; אטרזיות ופיסטולות של פי הטבעת בעמוד 316.", c: [{ s: "EMB", p: 291, q: "resulting in accumulation of excess fluid in the amniotic sac" }, { s: "EMB", p: 310, q: "involves herniation of abdominal viscera through an enlarged umbilical ring" }, { s: "EMB", p: 316, q: "which occur in 1/5000 live births, are caused by abnormalities in formation of the cloaca" }] }
+      ] }
+    ],
+    quiz: [
+      { sec: "לולאת המעי הראשונית ובקע טבורי פיזיולוגי", q: "מתי לולאות המעי יוצאות לחבל הטבור, ומתי מתחילות לחזור?", o: ["יוצאות בשבוע 6, חוזרות מהשבוע ה־10", "יוצאות בשבוע 12, חוזרות בשבוע 20", "יוצאות בשבוע 3, חוזרות בשבוע 4", "אינן יוצאות כלל"], a: 0,
+        e: "בשבוע השישי הכבד הגדול דוחק את הלולאות לחבל הטבור; בשבוע העשירי הן מתחילות לחזור.", c: [{ s: "EMB", p: 307, q: "they enter the extraembryonic cavity in the umbilical cord during the sixth week" }, { s: "EMB", p: 307, q: "During the 10th week, herniated intestinal loops begin to return" }] },
+      { sec: "לולאת המעי הראשונית ובקע טבורי פיזיולוגי", q: "בכמה מעלות ובאיזה כיוון מסתובב המעי האמצעי?", o: ["270 מעלות נגד כיוון השעון", "90 מעלות עם כיוון השעון", "180 מעלות עם כיוון השעון", "360 מעלות"], a: 0,
+        e: "270 מעלות נגד כיוון השעון סביב העורק המזנטרי העליון: 90 בזמן הבקע ו־180 בזמן החזרה.", c: [{ s: "EMB", p: 307, q: "When viewed from the front, this rotation is counterclockwise" }] },
+      { sec: "מומי דופן הבטן: אומפלוצלה וגסטרוסכיזיס", q: "מה מבדיל גסטרוסכיזיס מאומפלוצלה?", o: ["בגסטרוסכיזיס המעי אינו מכוסה באמניון ואין קשר להפרעות כרומוזומליות", "בגסטרוסכיזיס יש תמיד מום לב", "אומפלוצלה אינה מכוסה בקרום", "אין הבדל"], a: 0,
+        e: "באומפלוצלה האיברים מכוסים באמניון ויש הרבה מומים נלווים; בגסטרוסכיזיס אין כיסוי, ההישרדות מצוינת.", c: [{ s: "EMB", p: 310, q: "Viscera are not covered by peritoneum or amnion" }, { s: "EMB", p: 311, q: "so the survival rate is excellent" }] },
+      { sec: "מומי דופן הבטן: אומפלוצלה וגסטרוסכיזיס", q: "מה הסיבה לאומפלוצלה?", o: ["המעי לא חזר לבטן אחרי הבקע הפיזיולוגי", "נסיגת וריד הטבור הימני", "צינור חלמון פתוח", "עודף מי שפיר"], a: 0,
+        e: "המעי לא חזר לחלל הבטן אחרי הבקע הפיזיולוגי של שבועות 6 עד 10.", c: [{ s: "EMB", p: 310, q: "The origin of the defect is a failure of the bowel to return" }] },
+      { sec: "שאריות צינור החלמון ומומי סיבוב", q: "מהו דיברטיקולום של מקל?", o: ["שארית של צינור החלמון באילאום", "שארית של האלנטואיס", "כפילות של הקיבה", "פיסטולה בין הקנה לוושט"], a: 0,
+        e: "ב־2% עד 4% נשאר חלק מצינור החלמון כבליטה של האילאום.", c: [{ s: "EMB", p: 311, q: "In 2 to 4% of people, a small portion of the vitelline duct persists" }] },
+      { sec: "שאריות צינור החלמון ומומי סיבוב", q: "יילוד עם הפרשת צואה מהטבור. מה המום הסביר?", o: ["פיסטולה של צינור החלמון", "אומפלוצלה", "פי טבעת אטום", "הירשפרונג"], a: 0,
+        e: "צינור חלמון פתוח לכל אורכו מחבר את המעי לטבור.", c: [{ s: "EMB", p: 312, q: "A fecal discharge may then be found at the umbilicus" }] },
+      { sec: "המעי האחורי והקלואקה", q: "מה מסמן הקו המסורק?", o: ["הגבול בין החלק האנדודרמי לאקטודרמי של תעלת פי הטבעת", "הגבול בין המעי הקדמי לאמצעי", "קצה חוט השדרה", "גבול השלפוחית"], a: 0,
+        e: "מעל הקו האפיתל מהאנדודרם, ומתחתיו מהאקטודרם.", c: [{ s: "EMB", p: 316, q: "is delineated by the pectinate line" }] },
+      { sec: "המעי האחורי והקלואקה", q: "מה גורם לפיסטולה בין החלחולת לנרתיק?", o: ["חלק אחורי קטן של הקלואקה שמזיז את פתח המעי קדימה", "פגם במחיצה השתנית־חלחולתית", "זיהום", "היעדר גנגליונים"], a: 0,
+        e: "הספר מדגיש שהסיבה היא מיקום לא תקין של הפתח, לא פגם במחיצה.", c: [{ s: "EMB", p: 316, q: "Thus, rectoanal atresias and fistulas are due to ectopic positioning" }] }
+    ]
+  },
+  {
     id: "kidney", unit: 1, src: "EMB", draft: 1, title: "מערכת השתן: כליות, שלפוחית ושופכה", pages: "EMB 321–337",
     concept: {
       what: "שלוש מערכות כליה נוצרות זו אחר זו מהראש לזנב. רק השלישית, המטנפרוס, נשארת ככליה הקבועה. השלפוחית והשופכה נוצרות מהסינוס האורוגניטלי.",
@@ -2013,6 +2186,26 @@ const MODULES = [
    guess  – shown before the rule as an unscored warm-up: { k: "guess", sit, o, a, why, c }
    worked – shown after the rule: { k: "worked", sit, steps, c } */
 const EX = {
+  "midhind|מומי דופן הבטן: אומפלוצלה וגסטרוסכיזיס": {
+    k: "guess",
+    sit: "באולטרסאונד נראות לולאות מעי שצפות חופשי במי השפיר, מימין לחיבור חבל הטבור, בלי קרום. מה הסביר?",
+    o: ["גסטרוסכיזיס", "אומפלוצלה", "בקע טבורי פיזיולוגי"], a: 0,
+    why: "בגסטרוסכיזיס הפגם לצד הטבור, לרוב מימין, והמעי אינו מכוסה. באומפלוצלה האיברים יוצאים דרך הטבור ומכוסים באמניון.",
+    c: [{ s: "EMB", p: 310, q: "Viscera are not covered by peritoneum or amnion" }]
+  },
+  "foregut|הוושט ומומיו": {
+    k: "guess",
+    sit: "שאלה מהספר: ריבוי מי שפיר בשבוע 36, ובלידה יש ליילוד הרבה נוזל בפה וקושי לנשום. איזה מום סביר?",
+    o: ["אטרזיה של הוושט עם פיסטולה לקנה", "היצרות השוער", "אומפלוצלה"], a: 0,
+    why: "בלי מעבר בוושט מי השפיר מצטברים, והיילוד אינו יכול לבלוע. פיסטולה לקנה מסבירה את קשיי הנשימה.",
+    c: [{ s: "EMB", p: 291, q: "resulting in accumulation of excess fluid in the amniotic sac" }, { s: "EMB", p: 291, q: "In its most common form the proximal part of the esophagus ends as a blind sac" }]
+  },
+  "midhind|לולאת המעי הראשונית ובקע טבורי פיזיולוגי": {
+    k: "worked",
+    sit: "באולטרסאונד מוקדם רואים מעי בבסיס חבל הטבור. למה זה יכול להיות תקין?",
+    steps: ["בשבוע השישי הכבד גדל מהר, וחלל הבטן קטן מדי ללולאות המעי.", "הלולאות יוצאות זמנית לחבל הטבור ומסתובבות שם 90 מעלות.", "מהשבוע העשירי הן חוזרות לבטן ומשלימות סיבוב ל־270 מעלות. אם אינן חוזרות, זו אומפלוצלה."],
+    c: [{ s: "EMB", p: 307, q: "they enter the extraembryonic cavity in the umbilical cord during the sixth week" }, { s: "EMB", p: 307, q: "During the 10th week, herniated intestinal loops begin to return" }, { s: "EMB", p: 310, q: "The origin of the defect is a failure of the bowel to return" }]
+  },
   "spinal|מומי הצינור העצבי": {
     k: "guess",
     sit: "אישה מתכננת היריון ושואלת מתי להתחיל חומצה פולית. לפי הספר, מה נכון?",

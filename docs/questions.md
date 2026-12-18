@@ -59,3 +59,9 @@ Questions that came up while writing. Until each is answered, the app uses the c
 26. **Fetal surgery for spina bifida (p. 447).** The book calls surgery in utero at about 28 weeks "a new treatment" with "preliminary results" (2004 edition). *Quoted as the book's statement, marked as 2004 data; see question 1.*
 27. **"Leading cause of mental retardation is maternal alcohol abuse" (p. 471).** Quoted as the book's statement ("לפי הספר"), with the book term as in question 13. *OK?*
 28. **Fetal adrenal cortex (p. 476).** The book says mesothelial cells "differentiate into large acidophilic organs" (probably "cells"). The app writes "large cells" (תאים גדולים). *Correct reading?*
+
+## Chapter 13 (digestive system)
+
+29. **Gastroschisis and cocaine (p. 310).** The book says the rise in gastroschisis "may be related to cocaine use". *Quoted as the book's hypothesis. OK?*
+30. **Hirschsprung disease figures.** Ch. 13 (p. 316): 80% extend "to the midpoint of the sigmoid", 3% the entire colon. Ch. 19 (p. 478): "the rectum and sigmoid are involved in 80%". *Each chapter shows its own wording; the figures are close but not identical.*
+31. **Biliary atresia outcome (p. 302).** "The remainder usually die unless they receive a liver transplant" is 2004 data. *Quoted as the book's statement; see question 1.*
