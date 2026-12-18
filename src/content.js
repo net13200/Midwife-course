@@ -1296,6 +1296,123 @@ const MODULES = [
     ]
   },
   {
+    id: "skull", unit: 1, src: "EMB", draft: 1, title: "מערכת השלד: הגולגולת", pages: "EMB 171–180",
+    concept: {
+      what: "השלד נוצר מהמזודרם ומציצת העצבים. חלק מהעצמות מתגרמות ישירות מהמזנכים, ורובן עוברות קודם שלב של סחוס. גולגולת היילוד בנויה מעצמות שטוחות עם תפרים ומרפסים.",
+      why: "התפרים והמרפסים מאפשרים לעצמות הגולגולת לחפוף זו את זו בזמן הלידה (molding). מיילדת ממששת את המרפסים בלידה ובבדיקת היילוד, ומזהה צורות גולגולת חריגות.",
+      c: [{ s: "EMB", p: 171, q: "The skeletal system develops from paraxial and lateral plate" }, { s: "EMB", p: 174, q: "Sutures and fontanelles allow the bones of the skull to overlap" }]
+    },
+    lesson: [
+      { h: "מאיפה מגיעה רקמת השלד", covers: ["Skeletal System"], pts: [
+        { t: "מערכת השלד מתפתחת מהמזודרם הפראקסיאלי, מהשכבה הסומטית של מזודרם הצד ומציצת העצבים. הסומיטים מתחלקים לסקלרוטום (sclerotome), בצד הפנימי־קדמי, ולדרמומיוטום (dermomyotome).", c: [{ s: "EMB", p: 171, q: "The skeletal system develops from paraxial and lateral plate" }, { s: "EMB", p: 172, fig: "8.1" }] },
+        { t: "בסוף השבוע הרביעי תאי הסקלרוטום יוצרים מזנכים (mesenchyme), רקמת חיבור עוברית. תאי המזנכים נודדים ויכולים להפוך לפיברובלסטים, לכונדרובלסטים או לאוסטאובלסטים (תאים יוצרי עצם).", c: [{ s: "EMB", p: 171, q: "At the end of the fourth week sclerotome cells become polymorphous" }] },
+        { t: "גם המזודרם הסומטי של דופן הגוף יוצר עצם: חגורות האגן והכתפיים והעצמות הארוכות של הגפיים. בראש, תאי ציצת העצבים יוצרים עצמות של הפנים והגולגולת.", c: [{ s: "EMB", p: 171, q: "which contributes mesoderm cells for formation of the pelvic and shoulder girdles" }] },
+        { t: "התגרמות תוך־קרומית (intramembranous ossification): מזנכים בעור הופכים ישירות לעצם, כמו בעצמות השטוחות של הגולגולת. ברוב העצמות נוצר קודם מודל של סחוס היאליני, והוא מתגרם בהתגרמות תוך־סחוסית (endochondral ossification).", c: [{ s: "EMB", p: 171, q: "a process known as intramembranous ossification" }, { s: "EMB", p: 172, fig: "8.2" }] }
+      ] },
+      { h: "הנוירוקרניום וגולגולת היילוד", fig: "fontanelles", covers: ["Skull", "NEUROCRANIUM", "Membranous Neurocranium", "Newborn Skull", "Cartilaginous Neurocranium or Chondrocranium"], pts: [
+        { t: "הגולגולת מתחלקת לנוירוקרניום (neurocranium), שמגן על המוח, ולויסצרוקרניום (viscerocranium), שלד הפנים. בנוירוקרניום יש חלק קרומי, עצמות שטוחות שיוצרות את הכיפה, וחלק סחוסי (chondrocranium), שיוצר את בסיס הגולגולת.", c: [{ s: "EMB", p: 173, q: "The skull can be divided into two parts" }, { s: "EMB", p: 173, fig: "8.3" }] },
+        { t: "החלק הקרומי נוצר מציצת העצבים ומהמזודרם הפראקסיאלי. מחטי עצם מתפשטות ממרכזי התגרמות ראשוניים כלפי חוץ. העצמות גדלות בהוספת שכבות מבחוץ ובספיגה מבפנים.", c: [{ s: "EMB", p: 173, q: "The membranous portion of the skull is derived from neural crest cells and paraxial mesoderm" }, { s: "EMB", p: 174, q: "membranous bones enlarge by apposition of new layers" }] },
+        { t: "בלידה העצמות השטוחות מופרדות ברצועות צרות של רקמת חיבור: התפרים (sutures). התפר הסגיטלי מציצת העצבים, והתפר הכלילי (coronal) מהמזודרם הפראקסיאלי. במקום שבו נפגשות יותר משתי עצמות התפרים רחבים: המרפסים (fontanelles).", c: [{ s: "EMB", p: 174, q: "the sutures, which are also derived from two sources" }, { s: "EMB", p: 174, q: "sutures are wide and are called fontanelles" }] },
+        { t: "המרפס הבולט ביותר הוא המרפס הקדמי, במפגש שתי עצמות הקודקוד ושתי עצמות המצח. המרפס האחורי נסגר כ־3 חודשים אחרי הלידה, והקדמי בערך באמצע השנה השנייה.", c: [{ s: "EMB", p: 174, q: "The most prominent of these is the anterior fontanelle" }, { s: "EMB", p: 174, fig: "8.4" }] },
+        { t: "התפרים והמרפסים מאפשרים לעצמות לחפוף זו את זו בזמן הלידה (molding). זמן קצר אחרי הלידה העצמות חוזרות למקומן, והגולגולת נראית גדולה ועגולה; הכיפה גדולה ביחס לפנים הקטנים.", c: [{ s: "EMB", p: 174, q: "Sutures and fontanelles allow the bones of the skull to overlap" }, { s: "EMB", p: 174, q: "Soon after birth membranous bones move back to their original positions" }] },
+        { t: "עצמות הכיפה ממשיכות לגדול אחרי הלידה, בעיקר כי המוח גדל. בגיל 5 עד 7 כמעט כל נפח הגולגולת קיים, אבל חלק מהתפרים פתוחים עד הבגרות. בשנים הראשונות מישוש המרפס הקדמי מלמד אם ההתגרמות תקינה ואם הלחץ התוך־גולגולתי תקין.", c: [{ s: "EMB", p: 174, q: "palpation of the anterior fontanelle may give valuable information" }, { s: "EMB", p: 175, q: "whether intracranial pressure is normal" }] },
+        { t: "בסיס הגולגולת: סחוסים שלפני קצה המיתר (באמצע הסלה טורקיקה) נוצרים מציצת העצבים (prechordal chondrocranium); אלה שמאחוריו מהמזודרם הפראקסיאלי (chordal chondrocranium). הם מתאחים ומתגרמים בהתגרמות תוך־סחוסית ויוצרים את עצם העורף, עצם הטריז, העצם המסננתית וחלקי עצם הרקה.", c: [{ s: "EMB", p: 175, q: "They form the prechordal chondrocranium" }, { s: "EMB", p: 176, q: "The base of the occipital bone is formed by the parachordal cartilage" }, { s: "EMB", p: 175, fig: "8.5" }] }
+      ] },
+      { h: "הויסצרוקרניום: עצמות הפנים", covers: ["VISCEROCRANIUM"], pts: [
+        { t: "עצמות הפנים נוצרות בעיקר משתי קשתות הלוע הראשונות. מהזיז המקסילרי של הקשת הראשונה: הלסת העליונה, עצם הלחי וחלק מעצם הרקה. מהזיז המנדיבולרי, סביב סחוס מקל (Meckel's cartilage), בהתגרמות קרומית: הלסת התחתונה.", c: [{ s: "EMB", p: 176, q: "is formed mainly from the first two pharyngeal arches" }, { s: "EMB", p: 177, q: "Mesenchyme around Meckel" }, { s: "EMB", p: 176, fig: "8.6" }] },
+        { t: "מהקצוות של הקשת הראשונה והשנייה נוצרות עצמות השמע: הסדן, הפטיש והארכוף. ההתגרמות שלהן מתחילה בחודש הרביעי, והן העצמות הראשונות שמתגרמות לגמרי.", c: [{ s: "EMB", p: 177, q: "making these the first bones to become fully ossified" }] },
+        { t: "בהתחלה הפנים קטנים ביחס לגולגולת, כי כמעט אין סינוסים והלסתות קטנות. עם בקיעת השיניים והתפתחות הסינוסים הפנים מאבדים את המראה התינוקי.", c: [{ s: "EMB", p: 177, q: "the face loses its babyish characteristics" }] }
+      ] },
+      { h: "מומי גולגולת ודיספלזיות של השלד", fig: "synost", covers: ["Craniofacial Defects and Skeletal Dysplasias", "Neural Crest Cells", "Cranioschisis", "Craniosynostosis and Dwarfism", "Microcephaly"], pts: [
+        { t: "תאי ציצת העצבים יוצרים את שלד הפנים ואת רוב הגולגולת. כשהם עוזבים את הנוירואקטודרם הם פגיעים במיוחד לטרטוגנים, ולכן מומי פנים וגולגולת שכיחים.", c: [{ s: "EMB", p: 177, q: "they are often a target for teratogens" }] },
+        { t: "קרניוסכיזיס (cranioschisis): כיפת הגולגולת לא נוצרת כי הנקבובית העצבית הקדמית לא נסגרה, והמוח החשוף מתנוון: אננצפליה. ילדים כאלה אינם שורדים. פגמים קטנים שדרכם בולטים קרומים או רקמת מוח (מנינגוצלה, מנינגואנצפלוצלה) ניתנים לטיפול.", c: [{ s: "EMB", p: 177, q: "Cranioschisis is due to failure of the cranial neuropore to close" }, { s: "EMB", p: 177, q: "may be treated successfully" }, { s: "EMB", p: 178, fig: "8.7" }] },
+        { t: "קרניוסינוסטוזיס (craniosynostosis): סגירה מוקדמת של תפר אחד או יותר. 1 ל־2500 לידות, ומאפיין של יותר מ־100 תסמונות גנטיות. צורת הגולגולת תלויה בתפר שנסגר.", c: [{ s: "EMB", p: 177, q: "which occurs in 1 in 2500 births" }] },
+        { t: "סגירה מוקדמת של התפר הסגיטלי (57%): גולגולת ארוכה וצרה (scaphocephaly). של התפר הכלילי: גולגולת קצרה וגבוהה (acrocephaly). של התפר הכלילי והלמדואידי בצד אחד: גולגולת א־סימטרית (plagiocephaly).", c: [{ s: "EMB", p: 177, q: "Early closure of the sagittal suture (57% of cases)" }, { s: "EMB", p: 178, q: "known as plagiocephaly" }, { s: "EMB", p: 179, fig: "8.8" }] },
+        { t: "מוטציות בקולטני FGF (FGFR) קשורות לסוגי קרניוסינוסטוזיס (FGFR-1, FGFR-2) ולכמה סוגי גמדות (FGFR-3). גם מוטציות ב־MSX2 וב־TWIST גורמות לקרניוסינוסטוזיס.", c: [{ s: "EMB", p: 179, q: "have been linked to specific types of craniosynostosis" }, { s: "EMB", p: 181, tab: "8.1" }] },
+        { t: "אכונדרופלזיה (achondroplasia), הגמדות השכיחה ביותר (1 ל־26,000 לידות חי), פוגעת בעיקר בעצמות הארוכות: ראש גדול עם פנים אמצעיים קטנים, אצבעות קצרות ועקמומיות מוגברת של עמוד השדרה. תורשה אוטוזומלית דומיננטית, ו־80% מהמקרים ספורדיים.", c: [{ s: "EMB", p: 179, q: "the most common form of dwarfism" }, { s: "EMB", p: 179, q: "80% of cases appear sporadically" }, { s: "EMB", p: 182, fig: "8.10" }] },
+        { t: "דיספלזיה תנטופורית (thanatophoric dysplasia), צורת הגמדות הקטלנית השכיחה ביותר ביילודים (1 ל־20,000 לידות חי), אוטוזומלית דומיננטית, בשני סוגים (עם או בלי גולגולת \"עלה תלתן\"). היפוכונדרופלזיה היא צורה קלה יותר. לכולן משותפות מוטציות ב־FGFR-3.", c: [{ s: "EMB", p: 179, q: "Thanatophoric dysplasia is the most common neonatal lethal form of dwarfism" }, { s: "EMB", p: 180, q: "mutations in FGFR-3 causing abnormal endochondral bone formation" }] },
+        { t: "אקרומגליה (acromegaly) נגרמת מעודף הורמון גדילה מולד: הגדלה לא פרופורציונלית של הפנים, הידיים והרגליים, ולפעמים ענקות. מיקרוצפליה: המוח אינו גדל והגולגולת אינה מתרחבת; ילדים רבים עם מוגבלות שכלית קשה.", c: [{ s: "EMB", p: 180, q: "Acromegaly is caused by congenital hyperpituitarism" }, { s: "EMB", p: 180, q: "Microcephaly is usually an abnormality in which the brain fails to grow" }] }
+      ] }
+    ],
+    quiz: [
+      { sec: "מאיפה מגיעה רקמת השלד", q: "איך מתגרמות העצמות השטוחות של הגולגולת?", o: ["התגרמות תוך־קרומית: מזנכים הופכים ישירות לעצם", "דרך מודל סחוס", "אינן מתגרמות עד ההתבגרות", "מציצת העצבים בלבד, בלי התגרמות"], a: 0,
+        e: "בעצמות השטוחות המזנכים הופכים ישירות לעצם. ברוב העצמות יש קודם מודל של סחוס.", c: [{ s: "EMB", p: 171, q: "a process known as intramembranous ossification" }] },
+      { sec: "הנוירוקרניום וגולגולת היילוד", q: "מתי נסגר המרפס הקדמי, לפי הספר?", o: ["בערך באמצע השנה השנייה", "כ־3 חודשים אחרי הלידה", "בלידה", "בגיל 7"], a: 0,
+        e: "המרפס האחורי נסגר כ־3 חודשים אחרי הלידה, והקדמי בערך באמצע השנה השנייה.", c: [{ s: "EMB", p: 174, fig: "8.4" }] },
+      { sec: "הנוירוקרניום וגולגולת היילוד", q: "מה מאפשר לראש לעבור בתעלת הלידה?", o: ["חפיפת עצמות הגולגולת (molding) בזכות התפרים והמרפסים", "עצמות גמישות בלי התגרמות", "סחוס בכיפת הגולגולת", "מוח קטן"], a: 0,
+        e: "התפרים והמרפסים מאפשרים לעצמות לחפוף בזמן הלידה, ואחר כך הן חוזרות למקומן.", c: [{ s: "EMB", p: 174, q: "Sutures and fontanelles allow the bones of the skull to overlap" }] },
+      { sec: "הויסצרוקרניום: עצמות הפנים", q: "אילו עצמות מתגרמות לגמרי ראשונות?", o: ["עצמות השמע", "הלסת התחתונה", "עצם הירך", "עצמות הקודקוד"], a: 0,
+        e: "התגרמות הסדן, הפטיש והארכוף מתחילה בחודש הרביעי, והן הראשונות שמתגרמות לגמרי.", c: [{ s: "EMB", p: 177, q: "making these the first bones to become fully ossified" }] },
+      { sec: "מומי גולגולת ודיספלזיות של השלד", q: "תינוק עם גולגולת ארוכה וצרה. איזה תפר כנראה נסגר מוקדם?", o: ["הסגיטלי", "הכלילי", "הלמדואידי בצד אחד", "אף תפר"], a: 0,
+        e: "סגירה מוקדמת של התפר הסגיטלי (57% מהמקרים) גורמת לגולגולת ארוכה וצרה (scaphocephaly).", c: [{ s: "EMB", p: 177, q: "Early closure of the sagittal suture (57% of cases)" }] },
+      { sec: "מומי גולגולת ודיספלזיות של השלד", q: "מה הגמדות השכיחה ביותר?", o: ["אכונדרופלזיה", "דיספלזיה תנטופורית", "היפוכונדרופלזיה", "אקרומגליה"], a: 0,
+        e: "אכונדרופלזיה, 1 ל־26,000 לידות חי, אוטוזומלית דומיננטית; 80% ספורדיים.", c: [{ s: "EMB", p: 179, q: "the most common form of dwarfism" }] }
+    ]
+  },
+  {
+    id: "limbs", unit: 1, src: "EMB", draft: 1, title: "הגפיים, עמוד השדרה והצלעות", pages: "EMB 180–197",
+    concept: {
+      what: "הגפיים מתחילות כניצנים בדופן הגוף בסוף השבוע הרביעי, והאצבעות נפרדות במות תאים מתוכנן. עמוד השדרה והצלעות נוצרים מהסקלרוטומים של הסומיטים.",
+      why: "השבועות הרביעי והחמישי הם התקופה הרגישה ביותר למומי גפיים מטרטוגנים (כמו תלידומיד). מיילדת בודקת ביילוד אצבעות, כפות רגליים, מפרקי ירך ועמוד שדרה.",
+      c: [{ s: "EMB", p: 180, q: "limb buds become visible as outpocketings" }, { s: "EMB", p: 191, q: "the most sensitive period for teratogen-induced limb malformations" }]
+    },
+    lesson: [
+      { h: "גדילת הגפיים והתפתחותן", fig: "limbtl", covers: ["Limbs", "LIMB GROWTH AND DEVELOPMENT"], pts: [
+        { t: "בסוף השבוע הרביעי ניצני הגפיים נראים כבליטות בדופן הגוף. במרכזם מזנכים מהשכבה הסומטית של מזודרם הצד (העצמות ורקמת החיבור), מכוסים באקטודרם.", c: [{ s: "EMB", p: 180, q: "limb buds become visible as outpocketings" }, { s: "EMB", p: 181, q: "consist of a mesenchymal core derived from the somatic layer" }, { s: "EMB", p: 183, fig: "8.12" }] },
+        { t: "האקטודרם בקצה מתעבה ויוצר את הרכס האקטודרמי הקודקודי (AER, apical ectodermal ridge). הוא שומר על המזנכים שלידו כאזור של תאים לא ממוינים שמתחלקים מהר: אזור ההתקדמות (progress zone). תאים רחוקים מהרכס מתמיינים לסחוס ולשריר, ולכן הגף מתפתחת מהגוף כלפי חוץ.", c: [{ s: "EMB", p: 181, q: "forms the apical ectodermal ridge (AER)" }, { s: "EMB", p: 181, q: "development of the limb proceeds proximodistally" }] },
+        { t: "בשבוע השישי קצות הניצנים משתטחים לכפות ידיים ורגליים. האצבעות נוצרות כשמות תאים מחלק את הרכס לחמישה חלקים, ורקמה בין קרני האצבעות מתה. הרגל מפגרת אחרי היד ביום או יומיים.", c: [{ s: "EMB", p: 181, q: "In 6-week-old embryos the terminal portion of the limb buds becomes flattened" }, { s: "EMB", p: 183, q: "Fingers and toes are formed when cell death in the AER" }, { s: "EMB", p: 185, fig: "8.14" }] },
+        { t: "בשבוע השביעי להיריון (כך בספר) הגפיים מסתובבות בכיוונים הפוכים: היד 90 מעלות החוצה (האגודל בצד החיצוני), והרגל כ־90 מעלות פנימה (הבוהן בצד הפנימי).", c: [{ s: "EMB", p: 183, q: "during the seventh week of gestation the limbs rotate in opposite directions" }] },
+        { t: "עד השבוע השישי נוצרים מודלים ראשונים של סחוס היאליני. מפרקים נוצרים במקום שבו יצירת הסחוס נעצרת, וחלל המפרק נפתח במות תאים. WNT14 נראה כאות המשרה.", c: [{ s: "EMB", p: 183, q: "By the 6th week of development the first hyaline cartilage models" }, { s: "EMB", p: 183, q: "WNT14 appears to be the inductive signal" }, { s: "EMB", p: 184, fig: "8.13" }] },
+        { t: "ההתגרמות התוך־סחוסית מתחילה בסוף התקופה העוברית. עד השבוע ה־12 יש מרכזי התגרמות ראשוניים בכל העצמות הארוכות. בלידה גוף העצם (diaphysis) מתגרם לגמרי, והקצוות (epiphyses) עדיין סחוסיים.", c: [{ s: "EMB", p: 184, q: "present in all long bones of the limbs by the 12th week of development" }, { s: "EMB", p: 184, q: "At birth the diaphysis of the bone is usually completely ossified" }] },
+        { t: "אחרי הלידה מופיעים מרכזי התגרמות בקצוות. ביניהם לבין גוף העצם נשארת לוחית סחוס, לוחית הגדילה (epiphyseal plate), שאחראית להתארכות העצם. כשהעצם מגיעה לאורכה המלא הלוחית נעלמת.", c: [{ s: "EMB", p: 185, q: "plays an important role in growth in the length of the bones" }, { s: "EMB", p: 186, fig: "8.15" }] }
+      ] },
+      { h: "בקרה מולקולרית של התפתחות הגפיים", covers: ["MOLECULAR REGULATION OF LIMB DEVELOPMENT"], pts: [
+        { t: "גני HOX קובעים את מיקום הגפיים לאורך הגוף. FGF-10 ממזודרם הצד מתחיל את צמיחת הגף, ו־BMP באקטודרם הבטני משרה את הרכס הקודקודי. אחרי שנוצר, הרכס מפריש FGF-4 ו־FGF-8 ששומרים על אזור ההתקדמות.", c: [{ s: "EMB", p: 186, q: "Limb outgrowth, which occurs first, is initiated by FGF-10" }, { s: "EMB", p: 187, q: "it expresses FGF-4 and FGF-8, which maintain the progress zone" }] },
+        { t: "הציר הקדמי־אחורי (מהאגודל לזרת) נקבע באזור הפעילות המקטבת (ZPA, zone of polarizing activity) בגבול האחורי של הגף. התאים מייצרים חומצה רטינואית (ויטמין A), שמפעילה את SHH. ביטוי לא תקין בצד הקדמי גורם לכפילות של מבני הגף כבבואת מראה.", c: [{ s: "EMB", p: 187, q: "Patterning of the anteroposterior axis of the limb is regulated by the zone of polarizing activity" }, { s: "EMB", p: 187, q: "results in a mirror image duplication of limb structures" }] },
+        { t: "הציר הגבי־בטני: WNT7a באקטודרם הגבי משרה LMX1 במזנכים, שקובע את הצד הגבי. גני HOXA ו־HOXD קובעים את סוג העצמות וצורתן. TBX5 מסמן יד ו־TBX4 רגל.", c: [{ s: "EMB", p: 187, q: "LMX1 specifies cells to be dorsal" }, { s: "EMB", p: 189, q: "TBX5 (forelimbs) and TBX4 (hindlimbs)" }] }
+      ] },
+      { h: "גיל העצם ומומי גפיים", fig: "limbdef", covers: ["Bone Age", "Limb Defects"], pts: [
+        { t: "רדיולוגים קובעים גיל עצם לפי הופעת מרכזי ההתגרמות, בעיקר בכפות הידיים ובשורשי הידיים. בדיקת עצמות העובר באולטרסאונד נותנת מידע על גדילת העובר ועל גיל ההיריון.", c: [{ s: "EMB", p: 189, q: "Prenatal analysis of fetal bones by ultrasonography provides information" }] },
+        { t: "מומי גפיים: כ־6 ל־10,000 לידות חי (3.4 ביד ו־1.1 ברגל, כפי שבספר). לעתים קרובות הם מלווים במומים בפנים, בלב ובמערכת השתן והמין.", c: [{ s: "EMB", p: 189, q: "Limb malformations occur in approximately 6/10,000 live births" }] },
+        { t: "היעדר חלקי של גף (meromelia) או מלא (amelia). בפוקומליה (phocomelia) העצמות הארוכות חסרות וכפות הידיים והרגליים מחוברות לגוף. במיקרומליה (micromelia) כל החלקים קיימים אבל קצרים.", c: [{ s: "EMB", p: 189, q: "partial (meromelia) or complete absence (amelia)" }, { s: "EMB", p: 190, fig: "8.18" }] },
+        { t: "תלידומיד (thalidomide), תרופה נגד בחילות ולשינה, גרם בשנים 1957–1962 לתסמונת של היעדר או עיוות של העצמות הארוכות, אטרזיה של המעי ומומי לב. התקופה הרגישה ביותר למומי גפיים מטרטוגנים: השבועות הרביעי והחמישי להתפתחות.", c: [{ s: "EMB", p: 189, q: "Many mothers of these infants had taken thalidomide" }, { s: "EMB", p: 191, q: "the most sensitive period for teratogen-induced limb malformations" }] },
+        { t: "פולידקטיליה (polydactyly): אצבעות נוספות, לרוב דו־צדדיות; יכולה להיות תורשתית דומיננטית או מטרטוגנים. היעדר אצבע (ectrodactyly) בדרך כלל חד־צדדי. סינדקטיליה (syndactyly): איחוי אצבעות, כשהרקמה ביניהן לא מתה, ב־1 ל־2000 לידות.", c: [{ s: "EMB", p: 191, q: "Polydactyly can be inherited as a dominant trait" }, { s: "EMB", p: 191, q: "In 1/2000 births this fails to occur" }, { s: "EMB", p: 191, fig: "8.19" }] },
+        { t: "יד או רגל שסועה (lobster claw): שסע בין המסרק השני לרביעי. מוטציות ב־HOXA13: תסמונת יד־רגל־איברי מין (hand-foot-genital), עם רחם דו־קרני או כפול בבנות והיפוספדיאס בבנים. מוטציות ב־HOXD13: סינדקטיליה ופולידקטיליה יחד.", c: [{ s: "EMB", p: 192, q: "Cleft hand and foot (lobster claw deformity)" }, { s: "EMB", p: 192, q: "Mutations in HOXA13 result in hand-foot-genital syndrome" }] },
+        { t: "כף רגל קלובית (clubfoot): כף הרגל פונה פנימה, בעיקר בבנים; לפעמים תורשתית, ולפעמים ממנח לא תקין ברחם. היעדר או חסר של עצם החישור (radius) הוא בדרך כלל גנטי ומלווה במומים אחרים.", c: [{ s: "EMB", p: 192, q: "Clubfoot usually accompanies syndactyly" }, { s: "EMB", p: 192, q: "Congenital absence or deficiency of the radius" }] },
+        { t: "רצועות אמניון (amniotic bands) עלולות לגרום לטבעות לחץ ולקטיעה של גפיים או אצבעות. מקורן לא ברור: הידבקויות בין האמניון לעובר, או קרעים באמניון שמקיפים חלק מהעובר.", c: [{ s: "EMB", p: 192, q: "Amniotic bands may cause ring constrictions and amputations" }, { s: "EMB", p: 192, fig: "8.20" }] },
+        { t: "פריקת ירך מולדת (congenital hip dislocation): תת־התפתחות של מכתש הירך וראש עצם הירך. שכיחה יחסית, בעיקר בבנות. הפריקה לרוב אחרי הלידה, אבל השינוי בעצמות מתפתח לפני הלידה. תינוקות רבים עם המום נולדו במצג עכוז, ולכן משערים שהמנח פוגע בהתפתחות המפרק. לעתים קרובות יש רפיון של קופסית המפרק.", c: [{ s: "EMB", p: 193, q: "Congenital hip dislocation consists of underdevelopment of the acetabulum" }, { s: "EMB", p: 193, q: "Since many babies with congenital hip dislocation are breech deliveries" }] }
+      ] },
+      { h: "עמוד השדרה, הצלעות ועצם החזה", covers: ["Vertebral Column", "Vertebral Defects", "Ribs and Sternum"], pts: [
+        { t: "בשבוע הרביעי תאי הסקלרוטום מקיפים את חוט השדרה ואת המיתר. החצי התחתון של כל סקלרוטום מתעבה ומתאחד עם החצי העליון של הסקלרוטום שמתחתיו, ויחד הם יוצרים גוף חוליה. לכן החוליה בין־מקטעית. גני HOX קובעים את צורת החוליות.", c: [{ s: "EMB", p: 193, q: "During the fourth week of development, cells of the sclerotomes shift their position" }, { s: "EMB", p: 194, q: "vertebra becomes intersegmental" }, { s: "EMB", p: 193, fig: "8.21" }] },
+        { t: "התאים שבין שני חצאי הסקלרוטום יוצרים את הדיסקוס. המיתר נעלם באזור גופי החוליות, אבל נשאר בדיסקוס ויוצר את הגרעין המוגלתי (nucleus pulposus), שמוקף בטבעת הסיבית (annulus fibrosus).", c: [{ s: "EMB", p: 194, q: "it persists and enlarges in the region of the intervertebral disc" }] },
+        { t: "בגלל הסידור החדש, המיוטומים מגשרים על הדיסקים ויכולים להזיז את עמוד השדרה. העורקים הבין־מקטעיים עוברים מעל גופי החוליות, ועצבי השדרה יוצאים ליד הדיסקים דרך הנקבים הבין־חולייתיים.", c: [{ s: "EMB", p: 194, q: "this alteration gives them the capacity to move the spine" }] },
+        { t: "מומים: איחוי א־סימטרי של שתי חוליות או חצי חוליה חסרה גורמים לעקמת (scoliosis). מספר החוליות משתנה לעתים קרובות. בתסמונת קליפל־פייל (Klippel-Feil) יש פחות חוליות צוואר, ואחרות מאוחות.", c: [{ s: "EMB", p: 194, q: "a cause of scoliosis (lateral curving of the spine)" }, { s: "EMB", p: 194, q: "These patients have fewer than normal cervical vertebrae" }] },
+        { t: "שדרה שסועה (spina bifida): איחוי חסר של קשתות החוליות. בצורה הסמויה הפגם מכוסה בעור ואין חסר נוירולוגי. בצורה הציסטית הצינור העצבי לא נסגר ורקמת עצב חשופה. 1 ל־1000 לידות; בהרבה מקרים ניתן למנוע בחומצה פולית לפני ההתעברות. אולטרסאונד מזהה אותה, ואם יש רקמה חשופה, ניקור מי שפיר מראה AFP מוגבר (ראו פרק 19).", c: [{ s: "EMB", p: 194, q: "known as cleft vertebra (spina bifida)" }, { s: "EMB", p: 194, q: "amniocentesis can detect elevated levels" }, { s: "EMB", p: 195, fig: "8.22" }] },
+        { t: "הצלעות נוצרות מהזיזים הצלעיים של חוליות החזה, כלומר מהסקלרוטום. עצם החזה (sternum) מתפתחת בנפרד, במזודרם הסומטי של דופן הגוף הקדמית, משתי רצועות שמתאחות.", c: [{ s: "EMB", p: 195, q: "Ribs form from costal processes of thoracic vertebrae" }, { s: "EMB", p: 195, q: "The sternum develops independently in somatic mesoderm" }] }
+      ] },
+      { h: "סיכום פרק 8 ושאלות לתרגול", covers: ["Summary", "Problems to Solve"], pts: [
+        { t: "השלד מתפתח ממזנכים מהמזודרם ומציצת העצבים. עצמות שטוחות מתגרמות בהתגרמות קרומית; רוב העצמות עוברות מודל סחוס והתגרמות תוך־סחוסית.", c: [{ s: "EMB", p: 195, q: "The skeletal system develops from mesenchyme" }] },
+        { t: "ציצת העצבים יוצרת את הפנים, את רוב כיפת הגולגולת ואת החלק שלפני המיתר בבסיס הגולגולת; המזודרם הפראקסיאלי את השאר. הרכס הקודקודי מכוון את צמיחת הגפיים, ואזור הפעילות המקטבת את הציר הקדמי־אחורי.", c: [{ s: "EMB", p: 195, q: "Neural crest cells form the face, most of the cranial vault" }, { s: "EMB", p: 196, q: "and the ZPA controls anteroposterior patterning" }] },
+        { t: "שאלות לתרגול מהספר: למה התפרים בגולגולת חשובים ובאילו מומים הם מעורבים; האם לבדוק מומים נוספים אצל תינוק עם היעדר עצם החישור או מומי אצבעות; ומה מקור העקמת.", c: [{ s: "EMB", p: 196, q: "Why are cranial sutures important" }] },
+        { t: "התשובות אינן בעותק הספר. רמזים מהפרק: התפרים בעמודים 174 ו־177; מומי גפיים שמלווים בתסמונות בעמודים 189 ו־192; עקמת בעמוד 194.", c: [{ s: "EMB", p: 174, q: "Sutures and fontanelles allow the bones of the skull to overlap" }, { s: "EMB", p: 189, q: "These defects are often associated with other birth defects" }, { s: "EMB", p: 194, q: "a cause of scoliosis (lateral curving of the spine)" }] }
+      ] }
+    ],
+    quiz: [
+      { sec: "גדילת הגפיים והתפתחותן", q: "מתי מופיעים ניצני הגפיים?", o: ["בסוף השבוע הרביעי", "בשבוע השני", "בשבוע ה־12", "בחודש הרביעי"], a: 0,
+        e: "בסוף השבוע הרביעי ניצני הגפיים נראים כבליטות בדופן הגוף.", c: [{ s: "EMB", p: 180, q: "limb buds become visible as outpocketings" }] },
+      { sec: "גדילת הגפיים והתפתחותן", q: "איך נפרדות האצבעות?", o: ["במות תאים ברכס הקודקודי וברקמה שבין קרני האצבעות", "בגדילה של עור בין האצבעות", "בלחץ של מי השפיר", "בהתגרמות"], a: 0,
+        e: "מות תאים מחלק את הרכס לחמישה, והרקמה בין קרני האצבעות מתה.", c: [{ s: "EMB", p: 183, q: "Fingers and toes are formed when cell death in the AER" }] },
+      { sec: "גדילת הגפיים והתפתחותן", q: "מה מצב העצמות הארוכות בלידה?", o: ["גוף העצם מתגרם; הקצוות עדיין סחוסיים", "כולן עדיין סחוס", "כולן מתגרמות לגמרי", "רק הקצוות מתגרמים"], a: 0,
+        e: "בלידה גוף העצם מתגרם בדרך כלל לגמרי, והקצוות מתגרמים אחר כך.", c: [{ s: "EMB", p: 184, q: "At birth the diaphysis of the bone is usually completely ossified" }] },
+      { sec: "גיל העצם ומומי גפיים", q: "מהי התקופה הרגישה ביותר למומי גפיים מטרטוגנים?", o: ["השבועות הרביעי והחמישי להתפתחות", "השבועות 12 עד 16", "השליש השלישי", "השבוע הראשון"], a: 0,
+        e: "לפי הספר, התקופה הרגישה ביותר היא השבועות הרביעי והחמישי.", c: [{ s: "EMB", p: 191, q: "the most sensitive period for teratogen-induced limb malformations" }] },
+      { sec: "גיל העצם ומומי גפיים", q: "איזה מצג קשור לפריקת ירך מולדת, לפי הספר?", o: ["מצג עכוז", "מצג ראש", "מצג פנים", "מצג רוחבי"], a: 0,
+        e: "תינוקות רבים עם פריקת ירך מולדת נולדו במצג עכוז, ומשערים שהמנח פוגע בהתפתחות המפרק.", c: [{ s: "EMB", p: 193, q: "Since many babies with congenital hip dislocation are breech deliveries" }] },
+      { sec: "עמוד השדרה, הצלעות ועצם החזה", q: "ממה נוצר הגרעין המוגלתי של הדיסקוס?", o: ["מהמיתר", "מציצת העצבים", "מהמיוטום", "מעצם החזה"], a: 0,
+        e: "המיתר נעלם בגופי החוליות אבל נשאר בדיסקוס ויוצר את הגרעין המוגלתי.", c: [{ s: "EMB", p: 194, q: "it persists and enlarges in the region of the intervertebral disc" }] }
+    ]
+  },
+  {
     id: "heart", unit: 1, src: "EMB", draft: 1, title: "הלב: מצינור ללב מקופל", pages: "EMB 223–235",
     concept: {
       what: "מערכת הדם מופיעה באמצע השבוע השלישי, כשדיפוזיה כבר אינה מספיקה לעובר. שני צינורות לב מתאחים לצינור אחד, והוא מתקפל ללולאה שממנה ייווצרו חדרי הלב.",
@@ -2186,6 +2303,20 @@ const MODULES = [
    guess  – shown before the rule as an unscored warm-up: { k: "guess", sit, o, a, why, c }
    worked – shown after the rule: { k: "worked", sit, steps, c } */
 const EX = {
+  "skull|הנוירוקרניום וגולגולת היילוד": {
+    k: "guess",
+    sit: "בבדיקת יילוד מיד אחרי הלידה הראש מוארך, ועצמות הקודקוד חופפות מעט. מה הסביר?",
+    o: ["חפיפה רגילה של עצמות הגולגולת בלידה, שתחלוף", "סגירה מוקדמת של התפר הסגיטלי", "חוסר בעצם"], a: 0,
+    why: "התפרים והמרפסים מאפשרים לעצמות לחפוף בזמן הלידה, וזמן קצר אחריה הן חוזרות למקומן.",
+    c: [{ s: "EMB", p: 174, q: "Sutures and fontanelles allow the bones of the skull to overlap" }, { s: "EMB", p: 174, q: "Soon after birth membranous bones move back to their original positions" }]
+  },
+  "limbs|גיל העצם ומומי גפיים": {
+    k: "guess",
+    sit: "אישה נטלה תרופה חשודה כטרטוגנית. באיזו תקופה הסיכון למומי גפיים הכי גבוה, לפי הספר?",
+    o: ["השבועות הרביעי והחמישי להתפתחות", "השבוע הראשון", "השליש השלישי"], a: 0,
+    why: "בשבועות האלה ניצני הגפיים מופיעים וגדלים; זו התקופה הרגישה ביותר.",
+    c: [{ s: "EMB", p: 191, q: "the most sensitive period for teratogen-induced limb malformations" }]
+  },
   "midhind|מומי דופן הבטן: אומפלוצלה וגסטרוסכיזיס": {
     k: "guess",
     sit: "באולטרסאונד נראות לולאות מעי שצפות חופשי במי השפיר, מימין לחיבור חבל הטבור, בלי קרום. מה הסביר?",
