@@ -213,13 +213,94 @@ mark{background:color-mix(in srgb,var(--acc) 30%,transparent);color:inherit;bord
 @keyframes hlp{50%{box-shadow:0 0 0 8px rgba(194,48,126,.35)}}
 @keyframes rise{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
 @media(prefers-reduced-motion:reduce){.card,.hl.cur{animation:none}.bar i{transition:none}}
+
+/* playful layer: mascot, chunky buttons, chapter map, one fact per card, read-aloud, confetti */
+.btn.pri{box-shadow:0 4px 0 var(--pri2);border-radius:16px}
+.btn{border-radius:16px}
+.btn.pri:active:not(:disabled){transform:translateY(3px);box-shadow:0 1px 0 var(--pri2)}
+.opt{border-radius:16px;box-shadow:0 3px 0 var(--line);font-weight:600}
+.opt .k{inline-size:30px;block-size:30px;border-radius:10px;background:var(--accbg);display:grid;place-items:center;font-size:15px}
+.opt.good .k{background:var(--ok);color:#fff}
+.opt.wrong .k{background:var(--bad);color:#fff}
+.opt.good{box-shadow:0 3px 0 var(--ok)}
+.opt.wrong{box-shadow:0 3px 0 var(--bad)}
+.fb{display:grid;grid-template-columns:62px minmax(0,1fr);gap:4px 10px;align-items:start;border:0;border-radius:20px;background:color-mix(in srgb,var(--ok) 13%,var(--paper));padding:12px 14px}
+.fb.x{background:color-mix(in srgb,var(--bad) 10%,var(--paper))}
+.fb .stork{inline-size:62px;block-size:66px;grid-row:span 2}
+.fb b{font-size:20px;color:var(--ok);margin:0}
+.fb.x b{color:var(--bad)}
+.stork{display:block}
+.next.hero{display:block;position:relative;text-align:center;padding:6px 0 8px;background:none;color:var(--ink);box-shadow:none;border-radius:0;overflow:visible}
+.next.hero svg{position:static;opacity:1;inline-size:auto;block-size:auto}
+.next.hero h2{color:var(--ink);max-width:none}
+.counters{display:flex;justify-content:center;gap:8px;flex-wrap:wrap}
+.cnt{display:inline-flex;align-items:center;gap:5px;background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-weight:700;font-size:16px;box-shadow:0 3px 0 var(--line)}
+.next.hero .cnt svg,.cnt svg{inline-size:20px;block-size:20px}
+.bubble{display:inline-block;position:relative;background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:8px 16px;font-weight:700;font-size:18px;margin:16px auto 0;box-shadow:0 3px 0 var(--line)}
+.bubble::after{content:"";position:absolute;bottom:-10px;inset-inline-start:calc(50% - 10px);border:10px solid transparent;border-top-color:var(--paper);border-bottom:0}
+.next.hero .stork{inline-size:140px;block-size:150px;margin:8px auto 0}
+.play{inline-size:116px;block-size:116px;border-radius:50%;border:0;background:var(--acc);box-shadow:0 8px 0 color-mix(in srgb,var(--acc) 70%,#000);display:grid;place-items:center;margin:14px auto 0;color:var(--on-acc)}
+.play:active{transform:translateY(5px);box-shadow:0 3px 0 color-mix(in srgb,var(--acc) 70%,#000)}
+.next.hero .play svg,.play svg{inline-size:46px;block-size:46px}
+.hero h2{font-size:clamp(22px,4vw,28px);margin-top:16px}
+.hero .soft{font-size:15px}
+.topbar{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+.gear{flex:none;display:grid;place-items:center;inline-size:44px;block-size:44px;border-radius:12px;color:#fff;background:rgba(255,255,255,.16);text-decoration:none}
+.gear svg{inline-size:24px;block-size:24px}
+.pbar2{block-size:14px;border-radius:999px;background:var(--line);overflow:hidden;margin:8px 0 14px}
+.pbar2 i{display:block;block-size:100%;border-radius:999px;background:linear-gradient(90deg,var(--g2),var(--g1));transition:inline-size .3s}
+.say{flex:none;inline-size:44px;block-size:44px;border-radius:50%;border:1px solid var(--line);background:var(--paper);color:var(--pri);display:grid;place-items:center;margin-inline-start:auto;box-shadow:0 3px 0 var(--line)}
+.say svg{inline-size:22px;block-size:22px}
+.say.on{background:var(--pri);color:var(--on-pri);border-color:var(--pri)}
+.fact .sech{font-size:17px;color:var(--pri);margin-bottom:8px}
+.fact .ft{font-size:clamp(20px,3.2vw,23px);line-height:1.55;font-weight:600;margin:6px 0 4px}
+.map{position:relative;margin:8px 0 10px}
+.map svg.path{position:absolute;inset:0;inline-size:100%;block-size:100%;overflow:visible}
+.stop{position:absolute;transform:translateX(-50%);inline-size:44%;display:grid;justify-items:center;gap:4px;background:none;border:0;padding:0;text-align:center;color:inherit}
+.stop .node{inline-size:64px;block-size:64px;border-radius:50%;display:grid;place-items:center;font-weight:700;font-size:22px;color:var(--on-pri);background:var(--pri);box-shadow:0 6px 0 var(--pri2)}
+.stop.new .node{background:var(--paper);color:var(--soft);border:3px solid var(--line);box-shadow:0 6px 0 var(--line)}
+.stop.cur .node{inline-size:78px;block-size:78px;background:var(--acc);box-shadow:0 7px 0 color-mix(in srgb,var(--acc) 70%,#000),0 0 0 9px color-mix(in srgb,var(--acc) 22%,transparent);animation:pulse 1.8s ease-in-out infinite}
+.stop .node svg{inline-size:30px;block-size:30px}
+.stop b{font-size:15px;line-height:1.25}
+.stop small{font-size:13px;color:var(--soft)}
+.stars{display:flex;justify-content:center;gap:2px;min-block-size:16px}
+.stars svg{inline-size:16px;block-size:16px}
+.map .stork{position:absolute;inline-size:76px;block-size:82px;pointer-events:none}
+@keyframes pulse{50%{box-shadow:0 7px 0 color-mix(in srgb,var(--acc) 70%,#000),0 0 0 15px color-mix(in srgb,var(--acc) 10%,transparent)}}
+.fin{text-align:center}
+.fin .bigstars{display:flex;justify-content:center;align-items:flex-end;gap:6px}
+.fin .bigstars svg{inline-size:44px;block-size:44px}
+.fin .bigstars svg:nth-child(2){inline-size:62px;block-size:62px}
+.fin .stork{inline-size:120px;block-size:130px;margin:4px auto}
+.fin h2{font-size:clamp(26px,4.4vw,32px)}
+.stat{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0}
+.stat div{border:1px solid var(--line);border-radius:16px;padding:10px;background:var(--bg);box-shadow:0 3px 0 var(--line)}
+.stat b{display:block;font-size:26px;color:var(--ok);line-height:1.1}
+.stat span{font-size:14px;color:var(--soft)}
+.confetti{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:40}
+.confetti i{position:absolute;top:-20px;inline-size:9px;block-size:14px;border-radius:3px;animation:fall 2.4s cubic-bezier(.25,.6,.5,1) forwards}
+@keyframes fall{to{transform:translateY(105vh) rotate(540deg);opacity:.9}}
+.set{display:grid;gap:6px;padding:14px;border:1px solid var(--line);border-radius:16px;background:var(--bg);margin-bottom:12px}
+.set b{font-size:18px}
+.seg{display:flex;gap:8px;flex-wrap:wrap}
+.seg label{flex:1;display:flex;align-items:center;justify-content:center;gap:8px;min-block-size:48px;border:2px solid var(--line);border-radius:14px;background:var(--paper);font-weight:700;cursor:pointer}
+.seg input{position:absolute;opacity:0;width:1px;height:1px}
+.seg label:has(input:checked){border-color:var(--pri);color:var(--pri);box-shadow:0 3px 0 var(--pri)}
+.seg label:has(input:focus-visible){outline:3px solid var(--acc);outline-offset:2px}
+.tog{display:flex;align-items:center;justify-content:space-between;gap:12px;min-block-size:48px;cursor:pointer}
+.tog input{inline-size:52px;block-size:30px;appearance:none;border-radius:999px;background:var(--line);position:relative;cursor:pointer;flex:none;transition:background .2s}
+.tog input::after{content:"";position:absolute;inset-block-start:3px;inset-inline-start:3px;inline-size:24px;block-size:24px;border-radius:50%;background:#fff;transition:inset-inline-start .2s}
+.tog input:checked{background:var(--pri)}
+.tog input:checked::after{inset-inline-start:25px}
+.set input[type=text]{min-block-size:48px;padding:8px 12px;border:2px solid var(--line);border-radius:12px;background:var(--paper);color:var(--ink)}
+@media(prefers-reduced-motion:reduce){.stop.cur .node{animation:none}.play:active,.btn.pri:active{transform:none}}
 </style>
 </head>
 <body>
 <header>
 <div class="wrap">
-<h1>מיילדות: לומדים מהמקור</h1>
-<p class="sub">הקורס העל בסיסי במיילדות, בעברית, עם הפניה למקור לכל עובדה</p>
+<div class="topbar"><div><h1>מיילדות: לומדים מהמקור</h1>
+<p class="sub">הקורס העל בסיסי במיילדות, בעברית, עם הפניה למקור לכל עובדה</p></div><a class="gear" href="#settings" aria-label="הגדרות"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M19.4 13a7.6 7.6 0 0 0 0-2l2-1.6-2-3.4-2.4 1a7.5 7.5 0 0 0-1.7-1L15 3.5h-4l-.4 2.5a7.5 7.5 0 0 0-1.7 1l-2.4-1-2 3.4 2 1.6a7.6 7.6 0 0 0 0 2l-2 1.6 2 3.4 2.4-1a7.5 7.5 0 0 0 1.7 1l.4 2.5h4l.4-2.5a7.5 7.5 0 0 0 1.7-1l2.4 1 2-3.4zM13 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z" transform="translate(-1 0)"/></svg></a></div>
 <div class="meter"><span id="mtxt"></span><div class="bar"><i id="mbar" style="inline-size:0"></i></div></div>
 </div>
 </header>
@@ -259,7 +340,7 @@ walkCites(c=>{CITES[citeKey(c)]=c});
 const KEY="mw-trainer-v1";
 let st={};
 try{st=JSON.parse(localStorage.getItem(KEY)||"{}")||{}}catch(e){st={}}
-st.ans=st.ans||{};st.pos=st.pos||{};
+st.ans=st.ans||{};st.pos=st.pos||{};st.set=Object.assign({voice:"f",rate:1,autoL:0,autoQ:0,name:""},st.set||{});st.days=st.days||[];
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
 const ALL=[];
 MODULES.forEach(m=>{m.lesson.forEach(s=>s.qs=[]);m.quiz.forEach((q,i)=>{q.id=m.id+"-"+i;q.mod=m;ALL.push(q);const s=m.lesson.find(x=>x.h===q.sec)||m.lesson[m.lesson.length-1];s.qs.push(q)})});
@@ -268,6 +349,59 @@ const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(M
 const mastered=q=>st.ans[q.id]===1;
 const modPct=m=>[m.quiz.filter(mastered).length,m.quiz.length];
 const LET="אבגד";
+/* stars per chapter: a third, two thirds, all questions mastered */
+const starsOf=m=>{const[n,t]=modPct(m);return !t||!n?0:n===t?3:n>=2*t/3?2:n>=t/3?1:0};
+const today=()=>{const d=new Date();return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")};
+function markDay(){const t=today();if(st.days[st.days.length-1]!==t){st.days.push(t);st.days=st.days.slice(-400);save()}}
+function streak(){const set=new Set(st.days);let d=new Date(),n=0;if(!set.has(today()))d.setDate(d.getDate()-1);
+ for(;;){const k=d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");if(!set.has(k))break;n++;d.setDate(d.getDate()-1)}return n}
+/* original mascot: a little stork with a rose beak and a lilac nurse cap (drawn here, not copied) */
+const stork=(cls="")=>`<svg class="stork ${cls}" viewBox="0 0 120 130" aria-hidden="true"><ellipse cx="60" cy="124" rx="30" ry="5" fill="currentColor" opacity=".08"/><path d="M52 100 48 122M68 100l4 22M42 122h12M66 122h12" stroke="#e5467f" stroke-width="4" stroke-linecap="round"/><ellipse cx="60" cy="78" rx="34" ry="30" fill="#fff" stroke="#ecdff3" stroke-width="2"/><path d="M28 78c4 18 22 26 34 24-16-6-26-16-30-30zM92 78c-4 18-22 26-34 24 16-6 26-16 30-30z" fill="#d9c3f0"/><circle cx="60" cy="40" r="25" fill="#fff" stroke="#ecdff3" stroke-width="2"/><path d="M40 24c6-14 34-14 40 0l-4 4H44z" fill="#a865d6"/><path d="M55 17h10M60 12v10" stroke="#fff" stroke-width="3.5" stroke-linecap="round"/><circle cx="51" cy="40" r="5" fill="#3a2148"/><circle cx="69" cy="40" r="5" fill="#3a2148"/><circle cx="52.6" cy="38.3" r="1.7" fill="#fff"/><circle cx="70.6" cy="38.3" r="1.7" fill="#fff"/><circle cx="44" cy="49" r="4.5" fill="#ffc3da"/><circle cx="76" cy="49" r="4.5" fill="#ffc3da"/><path d="M54 48 60 64 66 48Z" fill="#e5467f"/></svg>`;
+const STAR=`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.8-4.9 4.5 1.3 6.5L12 17l-5.9 3.3 1.3-6.5L2.5 9.3l6.6-.8z" fill="#ffd34d" stroke="#d9a520" stroke-width="1.2" stroke-linejoin="round"/></svg>`;
+const STAR0=`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.8-4.9 4.5 1.3 6.5L12 17l-5.9 3.3 1.3-6.5L2.5 9.3l6.6-.8z" fill="none" stroke="currentColor" stroke-opacity=".3" stroke-width="1.5" stroke-linejoin="round"/></svg>`;
+const FLAME=`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2c1 4 6 6 6 12a6 6 0 0 1-12 0c0-3 2-5 3-6 0 2 1 3 2 3 0-4-1-6 1-9z" fill="#e5467f"/><path d="M12 12c1 2 3 3 3 5a3 3 0 0 1-6 0c0-1 1-2 1.5-2.5.3 1 .8 1.5 1.5 1.5 0-1.5-.5-2.5 0-4z" fill="#ffc3da"/></svg>`;
+const PLAY=`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12-7.5z" fill="currentColor"/></svg>`;
+const starRow=k=>`<span class="stars" aria-label="${k} מתוך 3 כוכבים">${STAR.repeat(k)}${STAR0.repeat(3-k)}</span>`;
+function confetti(){
+ if(matchMedia("(prefers-reduced-motion: reduce)").matches)return;
+ const box=document.createElement("div");box.className="confetti";box.setAttribute("aria-hidden","true");
+ const C=["#e5467f","#a865d6","#4c52d0","#ffc3da","#ffd34d","#d9c3f0"];
+ for(let i=0;i<70;i++){const e=document.createElement("i");e.style.left=Math.random()*100+"%";e.style.background=C[i%C.length];e.style.animationDelay=Math.random()*.6+"s";e.style.transform=`rotate(${Math.random()*180}deg)`;box.appendChild(e)}
+ document.body.appendChild(box);setTimeout(()=>box.remove(),3400);
+}
+/* ---------- read aloud: the browser's own Hebrew voices (Web Speech API) ---------- */
+const TTS="speechSynthesis" in window&&"SpeechSynthesisUtterance" in window;
+const SAYICON=`<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 9h4l5-4v14l-5-4H4z"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>`;
+let SAY="",sayKey="",speaking=false;
+const heVoices=()=>TTS?speechSynthesis.getVoices().filter(v=>/^(he|iw)\b/i.test(v.lang)):[];
+const MALE=/avri|asaf|\bmale\b|גבר/i,FEMALE=/hila|carmit|female|woman|אישה/i;
+/* the voice for "f" or "m": a matching Hebrew voice if the browser has one; otherwise the same
+   Hebrew voice, pitched up or down, so the choice still makes an audible difference */
+function pickVoice(g){
+ const vs=heVoices(),want=g==="m"?MALE:FEMALE,other=g==="m"?FEMALE:MALE;
+ const hit=vs.find(v=>want.test(v.name)&&!(g==="f"&&MALE.test(v.name)&&!FEMALE.test(v.name)));
+ if(hit)return{v:hit,pitch:1,exact:true};
+ const any=vs.find(v=>!other.test(v.name))||vs[0]||null;
+ return{v:any,pitch:g==="m"?.72:1.12,exact:false};
+}
+/* what is read: Hebrew text without the parenthesised English (the Hebrew voice can't say it well) */
+const plain=t=>String(t).replace(/\s*\(([^()\u0590-\u05FF]*[A-Za-z][^()\u0590-\u05FF]*)\)/g,"").replace(/\s+/g," ").trim();
+function chunks(t){const out=[];String(t).split(/(?<=[.!?:;])\s+/).forEach(x=>{while(x.length>180){const c=x.lastIndexOf(" ",180);out.push(x.slice(0,c>40?c:180));x=x.slice(c>40?c+1:180)}if(x.trim())out.push(x)});return out}
+function stopSay(){if(TTS)speechSynthesis.cancel();speaking=false;document.querySelectorAll(".say.on").forEach(b=>{b.classList.remove("on");b.setAttribute("aria-pressed","false")})}
+function speak(text){
+ if(!TTS||!text)return;stopSay();
+ const{v,pitch}=pickVoice(st.set.voice),parts=chunks(plain(text));
+ speaking=true;document.querySelectorAll(".say").forEach(b=>{b.classList.add("on");b.setAttribute("aria-pressed","true")});
+ parts.forEach((x,i)=>{const u=new SpeechSynthesisUtterance(x);u.lang="he-IL";if(v)u.voice=v;u.pitch=pitch;u.rate=+st.set.rate||1;
+  if(i===parts.length-1)u.onend=u.onerror=()=>{speaking=false;document.querySelectorAll(".say.on").forEach(b=>{b.classList.remove("on");b.setAttribute("aria-pressed","false")})};
+  speechSynthesis.speak(u)});
+}
+const sayBtn=()=>TTS?`<button type="button" class="say" data-say="1" aria-label="הקראה בקול" aria-pressed="false">${SAYICON}</button>`:"";
+/* set what the card's speaker button reads; read it now if that kind of card reads itself */
+function setSay(text,key,auto){SAY=text;if(auto&&key!==sayKey&&TTS){sayKey=key;speak(text)}else if(key!==sayKey){sayKey=key;stopSay()}}
+const optSay=(q,order)=>order.map((oi,k)=>LET[k]+". "+q.o[oi]).join(". ");
+const fbSay=(right,ans,why)=>(right?"נכון מאוד. ":"לא בדיוק. התשובה: "+ans+". ")+why;
+if(TTS)speechSynthesis.onvoiceschanged=()=>{if(location.hash==="#settings")settings()};
 function header(){const n=ALL.filter(mastered).length;$("#mtxt").textContent=`${n} מתוך ${ALL.length} שאלות נשלטו`;$("#mbar").style.inlineSize=(ALL.length?100*n/ALL.length:0)+"%"}
 function tabs(t){document.querySelectorAll("#tabs a").forEach(a=>a.classList.toggle("on",a.dataset.t===t))}
 const DISC=`<div class="disc" role="note"><span aria-hidden="true">ⓘ</span><span><b>עזר לימוד, לא מקור מידע קליני.</b> התוכן מסכם את המקורות המאושרים בלבד, וכל עובדה מפנה לעמוד שלה. בהחלטות קליניות פועלים לפי הנהלים והמקורות המעודכנים.</span></div>`;
@@ -276,7 +410,7 @@ const exFor=(m,s)=>EX[m.id+"|"+s.h]||null;
 const figFor=s=>s.fig&&FIG[s.fig]?FIG[s.fig]():"";
 const secBody=s=>figFor(s)+`<ul>${s.pts.map(ptHTML).join("")}</ul>`;
 const conceptHTML=m=>{const c=m.concept;if(!c)return"";return `<div class="concept"><div class="cblock"><b>מה זה</b><p>${he(c.what)}</p></div><div class="cblock"><b>למה זה חשוב למיילדת</b><p>${he(c.why)}</p></div><p class="cap">${cite(c.c)}</p></div>`};
-function secSteps(m,s){const e=exFor(m,s),out=[];if(e&&e.k==="guess")out.push({t:"ex",e,s,m});out.push({t:"rule",s,m});if(e&&e.k==="worked")out.push({t:"worked",e,s,m});s.qs.forEach(q=>out.push({t:"q",q,m}));return out}
+function secSteps(m,s){const e=exFor(m,s),out=[];if(e&&e.k==="guess")out.push({t:"ex",e,s,m});s.pts.forEach((p,k)=>out.push({t:"pt",s,m,p,k}));if(e&&e.k==="worked")out.push({t:"worked",e,s,m});s.qs.forEach(q=>out.push({t:"q",q,m}));return out}
 function steps(m){const out=m.concept?[{t:"concept"}]:[];m.lesson.forEach(s=>out.push(...secSteps(m,s)));out.push({t:"end"});return out}
 function exStatic(m,s){const e=exFor(m,s);if(!e)return"";return e.k==="guess"?`<details class="exbox"><summary>מה יקרה? דוגמה</summary><p>${he(e.sit)}</p><p><b>${he(e.o[e.a])}</b><br>${he(e.why)} ${cite(e.c)}</p></details>`:`<details class="exbox"><summary>דוגמה פתורה</summary><p>${he(e.sit)}</p><ol class="wk">${e.steps.map(x=>`<li>${he(x)}</li>`).join("")}</ol><p class="cap">${cite(e.c)}</p></details>`}
 function nextUp(){
@@ -289,14 +423,18 @@ function home(){
  tabs("home");
  const m=nextUp();
  const wrong=ALL.filter(q=>st.ans[q.id]===0).length;
+ const stars=MODULES.reduce((a,x)=>a+starsOf(x),0),mast=ALL.filter(mastered).length,days=streak();
+ const h=new Date().getHours(),hi=h<12?"בוקר טוב":h<17?"צהריים טובים":"ערב טוב",nm=st.set.name?", "+esc(st.set.name):"";
+ const counters=`<div class="counters"><span class="cnt" title="ימים ברצף">${FLAME}<span>${days}</span><span class="soft" style="font-size:13px">ימים ברצף</span></span><span class="cnt" title="כוכבים">${STAR}<span>${stars}</span></span><span class="cnt" title="שאלות שנשלטו"><span style="color:var(--ok)">✓</span><span>${mast}</span></span></div>`;
  let hero;
  if(m){const S=steps(m),p=st.pos[m.id]||0,[n,t]=modPct(m);const started=p>0;
-  hero=`<div class="next card">${MARK}<span class="lab">${started?"להמשיך מאיפה שעצרת":"הבא בתור"}</span><h2>${esc(m.title)}</h2><span>${started?`שלב ${p+1} מתוך ${S.length}`:`${S.length-1} שלבים קצרים`} · ${n} מתוך ${t} שאלות נשלטו</span><div class="bar"><i style="inline-size:${100*(started?p/(S.length-1):n/t)}%"></i></div><button class="btn" data-flow="${m.id}">${started?"המשך":"התחלה"}</button></div>`;
- }else hero=`<div class="next card">${MARK}<span class="lab">כל הפרקים נשלטו</span><h2>כל הכבוד</h2><span>אפשר לחזור על החומר במבחן מעורב.</span></div>`;
+  hero=`<div class="next hero card">${counters}<div class="bubble">${hi}${nm}! ${started?"ממשיכות?":"מתחילות?"}</div>${stork()}<button class="play" data-flow="${m.id}" aria-label="${started?"המשך":"התחלה"}: ${esc(m.title)}">${PLAY}</button><h2>${esc(m.title)}</h2><div class="soft">${started?`כרטיס ${p+1} מתוך ${S.length-1}`:`${S.length-1} כרטיסים קצרים`} · ${n} מתוך ${t} שאלות נשלטו</div><div class="pbar2" style="max-width:320px;margin-inline:auto"><i style="inline-size:${100*(started?p/(S.length-1):n/t)}%"></i></div></div>`;
+ }else hero=`<div class="next hero card">${counters}<div class="bubble">כל הפרקים נשלטו. כל הכבוד!</div>${stork()}<p class="soft">אפשר לחזור על החומר במבחן מעורב.</p></div>`;
  const soon=UNITS.flatMap(u=>(u.chapters||[]).filter(c=>c.soon).map(c=>({u,c})));
+ const mapU=m&&m.unit?m.unit:1;
  V().innerHTML=DISC+`<div id="instcard"></div><div id="srccard"></div>`+hero+
  (soon.length?`<div class="duo">${soon.map(({u,c})=>`<a class="tile" href="#unit-${u.n}"><b>${esc(c.t)} <span class="chip soon">בהכנה</span></b><small>יחידה ${u.n}: ${esc(u.name)}. הפרק ייכתב מתוך הספר, עם הפניה לעמוד לכל עובדה.</small></a>`).join("")}</div>`:"")+
- `<div class="duo"><button class="tile" id="mix"><b>מבחן מעורב</b><small>10 שאלות מכל הפרקים, קודם אלה שעוד לא נשלטו</small></button><button class="tile" id="rev" ${wrong?"":"disabled"}><b>חזרה על טעויות${wrong?` (${wrong})`:""}</b><small>${wrong?"השאלות שטעית בהן, שוב":"אין עדיין טעויות לחזרה"}</small></button><a class="tile" href="#flip"><b>כרטיסיות</b><small>שאלה מצד אחד, תשובה ומקור מצד שני</small></a><a class="tile" href="#sources"><b>המקורות שלי</b><small>הוספת קובצי ה־PDF, כדי שכל הפניה תיפתח בעמוד עם סימון</small></a></div>`;
+ `<div class="duo"><a class="tile" href="#unit-${mapU}"><b>מפת הדרך</b><small>כל הפרקים של היחידה על שביל אחד, עם הכוכבים שצברת</small></a><button class="tile" id="mix"><b>מבחן מעורב</b><small>10 שאלות מכל הפרקים, קודם אלה שעוד לא נשלטו</small></button><button class="tile" id="rev" ${wrong?"":"disabled"}><b>חזרה על טעויות${wrong?` (${wrong})`:""}</b><small>${wrong?"השאלות שטעית בהן, שוב":"אין עדיין טעויות לחזרה"}</small></button><a class="tile" href="#flip"><b>כרטיסיות</b><small>שאלה מצד אחד, תשובה ומקור מצד שני</small></a><a class="tile" href="#sources"><b>המקורות שלי</b><small>הוספת קובצי ה־PDF, כדי שכל הפניה תיפתח בעמוד עם סימון</small></a><a class="tile" href="#settings"><b>הקראה והגדרות</b><small>קול נשי או גברי, והקראה אוטומטית של שיעורים ושאלות</small></a></div>`;
  drawInstall();
  missingSources().then(m=>{const el=$("#srccard");if(!el||!m.length)return;el.innerHTML=`<a class="srcnote" href="#sources"><b>${m.length===Object.keys(SOURCES).length?"עוד לא נוספו ספרים":`חסר${m.length>1?"ים":""} ${m.length} ${m.length>1?"ספרים":"ספר"}`}</b><span>הוספת ה־PDF תאפשר לפתוח כל הפניה בעמוד המסומן. הוספה ←</span></a>`});
  $("#mix").onclick=()=>{const f=ALL.filter(q=>!mastered(q));quizRun(shuffle(f.length>=10?f:ALL).slice(0,10),"מבחן מעורב")};
@@ -312,6 +450,21 @@ function units(){
   const status=mods.length?`${mods.length} פרקים`:soon.length?"בהכנה":"בקרוב";
   return `<a class="mod" href="#unit-${u.n}"><span class="tick">${u.n}</span><span><b>${esc(u.name)}</b><small>${u.hours} שעות · ${u.su} יחידות לימוד</small></span><span class="chip${mods.length?"":" soon"}">${status}</span></a>`}).join("")+`</div>`;
 }
+/* chapter map: a winding path of chapters; finished ones show stars, the next one pulses; none is locked */
+const MAPX=[50,32,25,32,50,68,75,68];
+function mapHTML(mods){
+ if(!mods.length)return"";
+ const cur=nextUp(),gap=172,top=60,H=top+gap*(mods.length-1)+120;
+ const pts=mods.map((m,k)=>[MAPX[k%MAPX.length],top+gap*k]);
+ const d=pts.map((p,k)=>(k?"L":"M")+p[0]+" "+p[1]).join(" ");
+ const ci=mods.indexOf(cur);
+ return `<div class="map" style="block-size:${H}px"><svg class="path" viewBox="0 0 100 ${H}" preserveAspectRatio="none" aria-hidden="true"><path d="${d}" fill="none" stroke="var(--line)" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke" stroke-dasharray="2 18"/></svg>`+
+ mods.map((m,k)=>{const[n,t]=modPct(m),stars=starsOf(m),isCur=m===cur,done=n===t,begun=n>0||(st.pos[m.id]||0)>0;
+  const cls=isCur?"cur":done||begun?"":"new";
+  const icon=isCur?PLAY:done?"✓":String(k+1);
+  return `<button class="stop ${cls}" data-flow="${m.id}" style="left:${pts[k][0]}%;top:${pts[k][1]-38}px" aria-label="${esc(m.title)}: ${n} מתוך ${t} שאלות נשלטו">${starRow(stars)}<span class="node">${icon}</span><b>${esc(m.title)}</b><small>${n}/${t}${m.draft?" · טיוטה":""}</small></button>`}).join("")+
+ (ci>=0?stork().replace('class="stork ','class="stork mapst ').replace("<svg ",`<svg style="left:${pts[ci][0]>50?pts[ci][0]-46:pts[ci][0]+22}%;top:${pts[ci][1]-34}px" `):"")+`</div>`;
+}
 function unit(n){
  const u=UNITS.find(x=>x.n===n);if(!u)return units();
  tabs("units");
@@ -319,7 +472,7 @@ function unit(n){
  const soon=(u.chapters||[]).filter(c=>c.soon);
  V().innerHTML=`<div class="flowtop"><a class="lnk" href="#units">→ יחידות</a></div><h2 style="font-size:clamp(23px,3.6vw,29px)">יחידה ${u.n}: ${esc(u.name)}</h2><div class="unithead"><span class="chip">${u.hours} שעות</span><span class="chip">${u.su} יחידות לימוד</span>${cite([{s:"SYL",p:3,q:u.name}])}</div>`+
  (u.topics?`<h3 class="grp" style="font-size:18px">תכני היחידה בסילבוס ${cite([{s:"SYL",p:u.p,q:u.pq||u.name}])}</h3><ul class="topics">${u.topics.map(t=>`<li>${esc(t)}</li>`).join("")}</ul>`:`<p class="soft">תכני היחידה מפורטים בסילבוס ${cite([{s:"SYL",p:u.p,q:u.pq||u.name}])}. היחידה תיכתב בהמשך, מקור אחרי מקור.</p>`)+
- `<h3 class="grp" style="font-size:18px">פרקים</h3><div class="mods">${mods.map(modRow).join("")}${soon.map(c=>`<button class="mod" disabled><span class="tick">…</span><span><b>${esc(c.t)}</b><small>מקור: ${esc(SOURCES[c.src].titleEn)}</small></span><span class="chip soon">בהכנה</span></button>`).join("")}${!mods.length&&!soon.length?`<p class="soft">בקרוב.</p>`:""}</div>`;
+ `<h3 class="grp" style="font-size:18px">מפת הדרך</h3>${mapHTML(mods)}<div class="mods">${soon.map(c=>`<button class="mod" disabled><span class="tick">…</span><span><b>${esc(c.t)}</b><small>מקור: ${esc(SOURCES[c.src].titleEn)}</small></span><span class="chip soon">בהכנה</span></button>`).join("")}${!mods.length&&!soon.length?`<p class="soft">בקרוב.</p>`:""}</div>`;
  window.scrollTo({top:0});
 }
 /* ---------- lesson flow ---------- */
@@ -333,38 +486,47 @@ function flow(id){
 function drawFlow(){
  const{S,i,m}=F;const s=S[i];
  st.pos[m.id]=s.t==="end"?0:i;save();
- const prog=`<div class="dots">${S.slice(0,-1).map((x,k)=>`<i class="${k<i?"d":k===i?"c":""}"></i>`).join("")}</div>`;
+ const prog=`<div class="pbar2" role="progressbar" aria-label="התקדמות בפרק" aria-valuemin="0" aria-valuemax="${S.length-1}" aria-valuenow="${i}"><i style="inline-size:${100*i/(S.length-1)}%"></i></div>`;
+ let say="",auto=false,key=m.id+"|"+i;
  let body="",canNext=true;
- if(s.t==="concept")body=`<div class="card rule"><div class="kind">הרעיון${m.draft?` <span class="chip soon">טיוטה לאישור</span>`:""}</div><h2>${esc(m.title)}</h2>${conceptHTML(m)}</div>`;
- else if(s.t==="ex"){const e=s.e,done=s.pick!==undefined;if(!s.order)s.order=shuffle(e.o.map((_,k)=>k));
-  body=`<div class="card"><div class="kind">מה יקרה? · חימום</div><p class="exq">${he(e.sit)}</p><div class="opts">${s.order.map((oi,k)=>`<button class="opt${done&&oi===e.a?" good":""}${done&&oi===s.pick&&s.pick!==e.a?" wrong":""}" data-x="${oi}" ${done?"disabled":""}><span class="k">${LET[k]}</span><span>${he(e.o[oi])}</span></button>`).join("")}</div>${done?`<div class="fb${s.pick===e.a?"":" x"}"><b>${s.pick===e.a?"ניחוש טוב.":"לא בדיוק: "+he(e.o[e.a])}</b>${he(e.why)} ${cite(e.c)}</div>`:""}<p class="warm">חימום לפני הכלל: מנחשים, ואז רואים למה. זה לא נספר בציון.</p></div>`}
- else if(s.t==="worked")body=`<div class="card rule"><div class="kind">דוגמה פתורה</div><p class="exq" style="font-weight:600">${he(s.e.sit)}</p><ol class="wk">${s.e.steps.map(x=>`<li>${he(x)}</li>`).join("")}</ol><p class="cap">${cite(s.e.c)}</p></div>`;
- else if(s.t==="rule")body=`<div class="card rule"><div class="kind">שיעור</div><h2>${esc(s.s.h)}</h2>${secBody(s.s)}</div>`;
- else if(s.t==="q"){if(!s.order)s.order=shuffle(s.q.o.map((_,k)=>k));body=`<div class="card"><div class="kind">בדיקה מהירה</div>${qHTML(s.q,s.order,s.ans)}</div>`;canNext=s.ans!==undefined}
+ if(s.t==="concept"){say=m.title+". מה זה. "+m.concept.what+" למה זה חשוב למיילדת. "+m.concept.why;auto=st.set.autoL;body=`<div class="card rule"><div class="kind">הרעיון${m.draft?` <span class="chip soon">טיוטה לאישור</span>`:""}${sayBtn()}</div><h2>${esc(m.title)}</h2>${conceptHTML(m)}</div>`}
+ else if(s.t==="ex"){const e=s.e,done=s.pick!==undefined;if(!s.order)s.order=shuffle(e.o.map((_,k)=>k));auto=st.set.autoL;
+  say=done?(s.pick===e.a?"ניחוש טוב. ":"לא בדיוק. התשובה: "+e.o[e.a]+". ")+e.why:"מה יקרה? "+e.sit+" "+s.order.map((oi,k)=>LET[k]+". "+e.o[oi]).join(". ");if(done)key+="|a";
+  body=`<div class="card"><div class="kind">מה יקרה? · חימום${sayBtn()}</div><p class="exq">${he(e.sit)}</p><div class="opts">${s.order.map((oi,k)=>`<button class="opt${done&&oi===e.a?" good":""}${done&&oi===s.pick&&s.pick!==e.a?" wrong":""}" data-x="${oi}" ${done?"disabled":""}><span class="k">${LET[k]}</span><span>${he(e.o[oi])}</span></button>`).join("")}</div>${done?`<div class="fb${s.pick===e.a?"":" x"}">${stork()}<b>${s.pick===e.a?"ניחוש טוב!":"לא בדיוק: "+he(e.o[e.a])}</b><span>${he(e.why)} ${cite(e.c)}</span></div>`:""}<p class="warm">חימום לפני הכלל: מנחשים, ואז רואים למה. זה לא נספר בציון.</p></div>`}
+ else if(s.t==="worked"){say="דוגמה פתורה. "+s.e.sit+" "+s.e.steps.join(" ");auto=st.set.autoL;body=`<div class="card rule"><div class="kind">דוגמה פתורה${sayBtn()}</div><p class="exq" style="font-weight:600">${he(s.e.sit)}</p><ol class="wk">${s.e.steps.map(x=>`<li>${he(x)}</li>`).join("")}</ol><p class="cap">${cite(s.e.c)}</p></div>`}
+ else if(s.t==="pt"){const n=s.s.pts.length;say=(s.k===0?s.s.h+". ":"")+s.p.t;auto=st.set.autoL;
+  body=`<div class="card rule fact"><div class="kind">שיעור · ${s.k+1} מתוך ${n}${sayBtn()}</div><h2 class="sech">${esc(s.s.h)}</h2>${s.k===0?figFor(s.s):""}<p class="ft">${he(s.p.t)}</p><p class="cites">${cite(s.p.c)}</p></div>`}
+ else if(s.t==="q"){if(!s.order)s.order=shuffle(s.q.o.map((_,k)=>k));auto=st.set.autoQ;
+  if(s.ans===undefined)say=s.q.q+" "+optSay(s.q,s.order);else{say=fbSay(s.ans===s.q.a,s.q.o[s.q.a],s.q.e);key+="|a"}
+  body=`<div class="card"><div class="kind">בדיקה מהירה${sayBtn()}</div>${qHTML(s.q,s.order,s.ans)}</div>`;canNext=s.ans!==undefined}
  else{const nx=MODULES[MODULES.indexOf(m)+1];const[n,t]=modPct(m);
-  body=`<div class="card done"><div class="big">${n}/${t}</div><p>סיימת את "${esc(m.title)}"${F.total?` · ${F.right} מתוך ${F.total} נכונות הפעם`:""}.</p><div class="act" style="justify-content:center;position:static;background:none;flex-wrap:wrap">${n<t?`<button class="btn" id="again">תרגול השאלות שנשארו</button>`:""}${nx?`<button class="btn pri" data-flow="${nx.id}" data-fresh="1">הבא: ${esc(nx.title)}</button>`:`<a class="btn pri" href="#units" style="text-decoration:none;display:inline-flex;align-items:center">ליחידות</a>`}</div></div>`}
+  const k=starsOf(m);
+  body=`<div class="card done fin"><div class="bigstars" aria-label="${k} מתוך 3 כוכבים">${[0,1,2].map(j=>j<k?STAR:STAR0).join("")}</div>${stork()}<h2>סיימת את הפרק!</h2><p class="soft" style="margin:2px 0 0">${esc(m.title)}${F.total?` · ${F.right} מתוך ${F.total} נכונות הפעם`:""}</p><div class="stat"><div><b>${n}/${t}</b><span>שאלות נשלטו</span></div><div><b style="color:var(--acc)">${streak()}</b><span>ימים ברצף</span></div></div><div class="act" style="justify-content:center;position:static;background:none;flex-wrap:wrap">${n<t?`<button class="btn" id="again">תרגול השאלות שנשארו</button>`:""}${nx?`<button class="btn pri" data-flow="${nx.id}" data-fresh="1">הבא: ${esc(nx.title)}</button>`:`<a class="btn pri" href="#units" style="text-decoration:none;display:inline-flex;align-items:center">ליחידות</a>`}</div></div>`;if(!F.party){F.party=1;confetti()}}
  V().innerHTML=`<div class="flowtop"><a class="lnk" href="#units">→ יחידות</a><button class="lnk" data-read="${m.id}">קריאת הפרק כולו</button></div><h2 style="font-size:clamp(20px,3.2vw,24px)">${esc(m.title)}</h2>${prog}${body}${s.t==="end"?"":`<div class="act"><button class="btn" id="fb" ${i===0?"disabled":""}>הקודם</button><button class="btn pri" id="fn" ${canNext?"":"disabled"}>${s.t==="q"?"הבא":s.t==="ex"?(s.pick===undefined?"דילוג לכלל":"לכלל"):"הבנתי"}</button></div>`}`;
+ setSay(say,key,auto);
  const a=$("#again");if(a)a.onclick=()=>quizRun(m.quiz.filter(q=>!mastered(q)),m.title);
  const fb=$("#fb"),fn=$("#fn");
  if(fb)fb.onclick=()=>{if(F.i>0){F.i--;drawFlow()}};
- if(fn)fn.onclick=()=>{F.i++;drawFlow();window.scrollTo({top:0})};
+ if(fn)fn.onclick=()=>{F.i++;markDay();drawFlow();window.scrollTo({top:0})};
 }
 function qHTML(q,order,ans){
  const done=ans!==undefined;
  const opts=order.map((oi,k)=>`<button class="opt${done&&oi===q.a?" good":""}${done&&oi===ans&&ans!==q.a?" wrong":""}" data-o="${oi}" ${done?"disabled":""}><span class="k">${LET[k]}</span><span>${he(q.o[oi])}</span></button>`).join("");
- const fb=done?`<div class="fb${ans===q.a?"":" x"}"><b>${ans===q.a?"נכון.":"לא בדיוק. התשובה: "+he(q.o[q.a])}</b>${he(q.e)} ${cite(q.c)}</div>`:"";
+ const fb=done?`<div class="fb${ans===q.a?"":" x"}" role="status">${stork()}<b>${ans===q.a?"נכון מאוד!":"לא בדיוק. התשובה: "+he(q.o[q.a])}</b><span>${he(q.e)} ${cite(q.c)}</span></div>`:"";
  return `<p class="q">${he(q.q)}</p><div class="opts">${opts}</div>${fb}`;
 }
-function record(q,oi){st.ans[q.id]=oi===q.a?1:0;save();header()}
+function record(q,oi){st.ans[q.id]=oi===q.a?1:0;markDay();save();header()}
 function quizRun(list,label){if(!list.length)return;F=null;R={list:shuffle(list).map(q=>({q,order:shuffle(q.o.map((_,k)=>k))})),i:0,score:0,label};drawRun()}
 function drawRun(){
  const z=R;
  if(z.i>=z.list.length){const miss=z.list.filter(x=>x.ans!==x.q.a).map(x=>x.q);
-  V().innerHTML=`<div class="card done"><div class="big">${z.score}/${z.list.length}</div><p>${esc(z.label)}: הסתיים.</p><div class="act" style="justify-content:center;position:static;background:none">${miss.length?`<button class="btn" id="again">שוב את ${miss.length} הטעויות</button>`:""}<a class="btn pri" href="#home" style="text-decoration:none;display:inline-flex;align-items:center">לדף הבית</a></div></div>`;
+  setSay("","end",false);if(!z.party&&z.score){z.party=1;confetti()}
+  V().innerHTML=`<div class="card done fin">${stork()}<div class="big">${z.score}/${z.list.length}</div><p>${esc(z.label)}: הסתיים.</p><div class="act" style="justify-content:center;position:static;background:none">${miss.length?`<button class="btn" id="again">שוב את ${miss.length} הטעויות</button>`:""}<a class="btn pri" href="#home" style="text-decoration:none;display:inline-flex;align-items:center">לדף הבית</a></div></div>`;
   const a=$("#again");if(a)a.onclick=()=>quizRun(miss,"שוב");return}
  const x=z.list[z.i];
- V().innerHTML=`<div class="flowtop"><a class="lnk" href="#home">→ עצירה</a><span class="soft">${esc(z.label)} · ${z.i+1} מתוך ${z.list.length}</span></div><div class="dots">${z.list.map((_,k)=>`<i class="${k<z.i?"d":k===z.i?"c":""}"></i>`).join("")}</div><div class="card"><div class="kind">${esc(x.q.mod.title)}</div>${qHTML(x.q,x.order,x.ans)}</div><div class="act"><button class="btn" data-flow="${x.q.mod.id}" data-fresh="1">ללמוד את הפרק</button><button class="btn pri" id="fn" ${x.ans===undefined?"disabled":""}>${z.i+1<z.list.length?"הבא":"לתוצאה"}</button></div>`;
+ V().innerHTML=`<div class="flowtop"><a class="lnk" href="#home">→ עצירה</a><span class="soft">${esc(z.label)} · ${z.i+1} מתוך ${z.list.length}</span></div><div class="pbar2" role="progressbar" aria-label="התקדמות" aria-valuemin="0" aria-valuemax="${z.list.length}" aria-valuenow="${z.i}"><i style="inline-size:${100*z.i/z.list.length}%"></i></div><div class="card"><div class="kind">${esc(x.q.mod.title)}${sayBtn()}</div>${qHTML(x.q,x.order,x.ans)}</div><div class="act"><button class="btn" data-flow="${x.q.mod.id}" data-fresh="1">ללמוד את הפרק</button><button class="btn pri" id="fn" ${x.ans===undefined?"disabled":""}>${z.i+1<z.list.length?"הבא":"לתוצאה"}</button></div>`;
  $("#fn").onclick=()=>{z.i++;drawRun();window.scrollTo({top:0})};
+ setSay(x.ans===undefined?x.q.q+" "+optSay(x.q,x.order):fbSay(x.ans===x.q.a,x.q.o[x.q.a],x.q.e),"run|"+z.i+(x.ans===undefined?"":"|a")+"|"+x.q.id,st.set.autoQ);
 }
 function answer(oi){
  if(R&&!F){const x=R.list[R.i];if(x.ans!==undefined)return;x.ans=oi;if(oi===x.q.a)R.score++;record(x.q,oi);drawRun();return}
@@ -415,6 +577,26 @@ function find(){
   $("#hits").innerHTML=hits.length?hits.slice(0,60).join(""):`<p class="soft">לא נמצא דבר עבור "${esc(t)}".</p>`;
  };
 }
+/* ---------- settings: read-aloud voice, automatic reading, name ---------- */
+function settings(){
+ tabs("");F=null;
+ const vs=heVoices(),f=pickVoice("f"),m=pickVoice("m"),S=st.set;
+ const vnote=!TTS?"הדפדפן הזה לא תומך בהקראה בקול.":!vs.length?"לא נמצא בדפדפן הזה קול בעברית. ננסה בכל זאת לבקש עברית; באייפון, באנדרואיד ובדפדפן Edge יש בדרך כלל קול עברי.":
+  (S.voice==="m"?(m.exact?`קול גברי: ${m.v.name}`:`אין כאן קול גברי בעברית, ולכן משתמשות בקול ${m.v?m.v.name:""} בגובה נמוך יותר.`):(f.exact?`קול נשי: ${f.v.name}`:`קול: ${f.v?f.v.name:""}, בגובה מעט גבוה יותר.`));
+ const rd=(n,v,l)=>`<label><input type="radio" name="${n}" value="${v}" ${String(S[n])===String(v)?"checked":""}>${l}</label>`;
+ V().innerHTML=`<div class="flowtop"><a class="lnk" href="#home">→ בית</a></div><h2 class="grp" style="margin-top:4px">הקראה והגדרות</h2>
+ <div class="set"><b>קול ההקראה</b><div class="seg">${rd("voice","f","קול נשי")}${rd("voice","m","קול גברי")}</div><span class="soft" id="vnote" style="font-size:15px">${esc(vnote)}</span>
+  <b style="margin-top:6px">מהירות</b><div class="seg">${rd("rate","0.85","איטית")}${rd("rate","1","רגילה")}${rd("rate","1.2","מהירה")}</div>
+  ${TTS?`<button class="btn" id="tryv" style="justify-self:start">${SAYICON.replace("<svg ",'<svg style="inline-size:20px;block-size:20px;vertical-align:middle" ')} לשמוע דוגמה</button>`:""}</div>
+ <div class="set"><b>הקראה אוטומטית</b><span class="soft" style="font-size:15px">כרטיס שנפתח מוקרא מעצמו. בכל כרטיס יש גם כפתור רמקול להקראה ידנית.</span>
+  <label class="tog"><span>שיעורים: כל כרטיס עובדה</span><input type="checkbox" id="autoL" ${S.autoL?"checked":""}></label>
+  <label class="tog"><span>שאלות: השאלה, התשובות וההסבר</span><input type="checkbox" id="autoQ" ${S.autoQ?"checked":""}></label></div>
+ <div class="set"><label for="nm"><b>איך לקרוא לך?</b></label><span class="soft" style="font-size:15px">לא חובה. החסידה תברך אותך בשמך במסך הבית. נשמר בדפדפן הזה בלבד.</span><input type="text" id="nm" maxlength="24" value="${esc(S.name||"")}" autocomplete="given-name"></div>`;
+ V().querySelectorAll("input[type=radio]").forEach(r=>r.onchange=()=>{st.set[r.name]=r.name==="rate"?+r.value:r.value;save();settings()});
+ ["autoL","autoQ"].forEach(k=>$("#"+k).onchange=e=>{st.set[k]=e.target.checked?1:0;save()});
+ $("#nm").oninput=e=>{st.set.name=e.target.value.trim().slice(0,24);save()};
+ const t=$("#tryv");if(t)t.onclick=()=>speak("שלום! כך אני מקריאה את השיעורים ואת השאלות.");
+}
 /* ---------- about and sources ---------- */
 function about(){
  tabs("");F=null;
@@ -447,7 +629,7 @@ async function sources(){
 async function welcome(){
  tabs("");F=null;
  const miss=await missingSources(),rows=await srcRows();
- V().innerHTML=`<div class="welcome"><div class="whead">${MARK}<div><h2>ברוכה הבאה</h2><p>לפני שמתחילות: כדאי להוסיף את קובצי ה־PDF של ספרי הקורס.</p></div></div>
+ V().innerHTML=`<div class="welcome"><div class="whead">${stork()}<div><h2>ברוכה הבאה</h2><p>לפני שמתחילות: כדאי להוסיף את קובצי ה־PDF של ספרי הקורס.</p></div></div>
  <p>כל עובדה באפליקציה מפנה לעמוד בספר. כשהקובץ שמור, הקשה על הפניה פותחת את העמוד עם הקטע המסומן. הקבצים נשמרים בדפדפן הזה בלבד, ואינם מועלים לשום מקום.</p>
  ${rows}
  <div class="wact">${miss.length?`<button class="btn pri" id="wDone" ${miss.length===Object.keys(SOURCES).length?"disabled":""}>להתחיל ללמוד</button><button class="btn" id="wSkip">דילוג, אוסיף אחר כך</button>`:`<button class="btn pri" id="wDone">הכול מוכן, להתחיל ללמוד</button>`}</div>
@@ -458,7 +640,7 @@ async function welcome(){
 }
 /* ---------- routing ---------- */
 function route(){
- const h=decodeURIComponent(location.hash.slice(1));R=null;if(pvEl.classList.contains("open"))pvClose();
+ const h=decodeURIComponent(location.hash.slice(1));R=null;stopSay();sayKey="";document.querySelectorAll(".confetti").forEach(e=>e.remove());if(pvEl.classList.contains("open"))pvClose();
  if(h.startsWith("ch-"))return flow(h.slice(3));
  if(h.startsWith("read-"))return read(h.slice(5));
  if(h.startsWith("unit-"))return unit(+h.slice(5));
@@ -470,6 +652,7 @@ function route(){
  if(h==="about")return about();
  if(h==="sources")return sources();
  if(h==="welcome")return welcome();
+ if(h==="settings")return settings();
  F=null;
  if(!st.pdfAsked)return missingSources().then(m=>{if(m.length&&!st.pdfAsked&&!location.hash.slice(1))welcome();else home()});
  home();
@@ -477,6 +660,7 @@ function route(){
 function go(h){if(location.hash==="#"+h)route();else location.hash=h}
 document.addEventListener("click",e=>{
  const t=e.target.closest("button");if(!t||!V().contains(t))return;
+ if(t.dataset.say){if(speaking)stopSay();else speak(SAY);return}
  if(t.dataset.o!==undefined)return answer(+t.dataset.o);
  if(t.dataset.x!==undefined){if(F){const s=F.S[F.i];if(s.t==="ex"&&s.pick===undefined){s.pick=+t.dataset.x;drawFlow()}}return}
  if(t.dataset.flow){const id=t.dataset.flow;if(t.dataset.fresh)st.pos[id]=0;save();R=null;if(location.hash==="#ch-"+id)flow(id);else location.hash="ch-"+id;return}

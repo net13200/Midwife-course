@@ -6,6 +6,8 @@ A phone-first, installable Hebrew study app for the Israeli accredited post-basi
 
 - **Structure follows the syllabus**: 12 units with their hours. Embryology (unit 1) is being written first; the other units follow, one source at a time.
 - **Lessons**: each chapter opens with what it is and why it matters for a midwife, then short cards with diagrams, a "guess first" warm-up where prior knowledge helps, worked examples for new processes, and quick checks.
+- **Playful study companion**: a stork mascot greets you on the home screen, a chapter map shows each unit as a winding path with stars per chapter, lessons come one fact per card, answers get mascot feedback, and a finished chapter gets confetti. Counters show days in a row, stars and mastered questions.
+- **Read aloud**: every card and question has a speaker button (the browser's own Hebrew voices, female or male). In "הקראה והגדרות" you can turn on automatic reading for lesson cards and for questions separately. Parenthesised English terms are skipped when reading.
 - **Review**: mixed quiz, mistakes review, flip cards, glossary (Hebrew term + English term + citation), search.
 - **Your PDFs stay with you**: add each source PDF in "המקורות שלי". It's stored in this browser (IndexedDB) and never uploaded or cached by the service worker.
 - **Installable, works offline.**

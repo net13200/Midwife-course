@@ -50,6 +50,8 @@ A phone-first, installable Hebrew (RTL) study app for the Israeli accredited pos
 - Openly licensed images only with source URL, author and license in `assets/CREDITS.md` and under the image.
 
 ## Conventions
+- Playful layer (user-approved): stork mascot `stork()` (original art, in the template), chapter map `mapHTML()` on unit pages, one fact per lesson card (`{t:"pt"}` steps; the section's figure on its first card), stars per chapter `starsOf()` (a third / two thirds / all questions mastered), days in a row `st.days`, confetti at the end of a chapter or a quiz. No chapter is ever locked.
+- Read aloud: Web Speech API only (no external service). `st.set` = `{voice:"f"|"m", rate, autoL, autoQ, name}`. `pickVoice()` takes a matching Hebrew voice when the browser has one, otherwise pitches the available Hebrew voice up or down; parenthesised English is stripped before speaking (`plain()`). Every card sets its text with `setSay()`.
 - A module with `draft: 1` shows "טיוטה לאישור": content the user hasn't approved yet.
 - Render content text with `he()`, not `esc()`: it isolates parenthesised English runs as LTR.
 - Question ids are `"<module id>-<index>"`: they key saved progress (localStorage `mw-trainer-v1`). Append, never reorder or delete.

@@ -54,6 +54,13 @@ check(!/UNMAPPED/.test(cov), "coverage: every source heading maps to an app sect
 }
 
 const ctx = await browser.newContext({ viewport: { width: 400, height: 860 }, serviceWorkers: "block" });
+// read-aloud: a stand-in speechSynthesis that records what would be said, with one female and one male Hebrew voice
+await ctx.addInitScript(() => {
+  window.__said = [];
+  const voices = [{ name: "Microsoft Hila Online (Natural) - Hebrew (Israel)", lang: "he-IL" }, { name: "Microsoft Avri Online (Natural) - Hebrew (Israel)", lang: "he-IL" }];
+  window.SpeechSynthesisUtterance = function (t) { this.text = t; };
+  Object.defineProperty(window, "speechSynthesis", { value: { getVoices: () => voices, cancel() {}, speak(u) { window.__said.push({ text: u.text, voice: u.voice && u.voice.name, pitch: u.pitch }); setTimeout(() => u.onend && u.onend(), 0); }, onvoiceschanged: null }, configurable: true });
+});
 const page = await ctx.newPage();
 const errors = [];
 page.on("pageerror", e => errors.push(String(e)));
@@ -101,7 +108,7 @@ const ids = await page.evaluate("ALL.map(q=>q.id)");
 check(new Set(ids).size === ids.length, "question ids are unique");
 
 // --- every page: renders, no sideways scroll, citations highlighted, tap targets
-const routes = ["#home", "#units", "#review", "#flip", "#gloss", "#find", "#about", "#sources",
+const routes = ["#home", "#units", "#review", "#flip", "#gloss", "#find", "#about", "#sources", "#settings",
   ...(await page.evaluate("UNITS.map(u=>'#unit-'+u.n)")), ...(await page.evaluate("MODULES.map(m=>'#read-'+m.id)"))];
 for (const r of routes) {
   await page.goto(url + r);
@@ -125,7 +132,7 @@ await page.goto(url + "#ch-course");
 await page.waitForTimeout(150);
 const kinds = [];
 let guessOk = false;
-for (let i = 0; i < 60; i++) {
+for (let i = 0; i < 300; i++) {
   if (!(await page.locator(".kind").count())) break;
   const k = (await page.innerText(".kind")).split("\n")[0];
   kinds.push(k);
@@ -141,10 +148,86 @@ for (let i = 0; i < 60; i++) {
   await page.click("#fn");
 }
 async function noSidewaysQuiet() { if (await page.evaluate("document.documentElement.scrollWidth") > 400) failures.push("lesson flow: sideways scroll at step " + kinds.length); }
-check(kinds[0] === "הרעיון" && kinds.includes("שיעור") && kinds.includes("בדיקה מהירה") && kinds.includes("מה יקרה? · חימום"), "lesson flow: idea, guess, lessons and quick checks " + JSON.stringify([...new Set(kinds)]));
+check(kinds[0] === "הרעיון" && kinds.some(k => k.startsWith("שיעור")) && kinds.includes("בדיקה מהירה") && kinds.includes("מה יקרה? · חימום"), "lesson flow: idea, guess, lessons and quick checks " + JSON.stringify([...new Set(kinds)]));
 check(guessOk, "a guess shows why and isn't scored");
 check(await page.locator(".done").count() === 1, "lesson flow reaches the end");
+check(await page.locator(".done .stork").count() === 1 && await page.locator(".confetti i").count() > 0, "end of chapter: mascot, stars and confetti");
 check(await page.evaluate("Object.keys(JSON.parse(localStorage.getItem('mw-trainer-v1')).ans).length") > 0, "answers are saved");
+
+// --- one fact per card
+await page.goto(url + "#home");
+await page.evaluate("localStorage.setItem('mw-trainer-v1',JSON.stringify(Object.assign(JSON.parse(localStorage.getItem('mw-trainer-v1')),{pos:{}})))");
+await page.goto(url + "#ch-fcirc");
+await page.waitForTimeout(150);
+{
+  let facts = 0, okOne = true;
+  for (let i = 0; i < 40; i++) {
+    if (await page.locator(".fact").count()) { facts++; if ((await page.locator(".fact .ft").count()) !== 1 || !(await page.locator(".fact .cites button.cite").count())) okOne = false; }
+    if (await page.locator(".opt:not([disabled])").count()) await page.locator(".opt:not([disabled])").first().click();
+    if (!(await page.locator("#fn").count())) break;
+    await page.click("#fn");
+  }
+  const want = await page.evaluate("byId.fcirc.lesson.reduce((a,s)=>a+s.pts.length,0)");
+  check(facts === want && okOne, `one fact per card, each with its citation (${facts}/${want})`);
+}
+
+// --- home: mascot, counters, big play button
+await page.goto(url + "#home");
+await page.waitForTimeout(150);
+check(await page.locator(".hero .stork").count() === 1 && await page.locator(".hero .play").count() === 1 && await page.locator(".counters .cnt").count() === 3, "home: mascot, play button and counters");
+check(await page.evaluate("[...document.querySelectorAll('*')].every(e=>{const c=getComputedStyle(e).backgroundColor.match(/\\d+/g);if(!c)return true;const[r,g,b]=c.map(Number);return !(g>r+25&&g>b)})"), "palette: no green backgrounds on the new home");
+
+// --- chapter map
+await page.goto(url + "#unit-1");
+await page.waitForTimeout(150);
+check(await page.locator(".map .stop").count() === await page.evaluate("MODULES.filter(m=>m.unit===1).length"), "unit map: one stop per chapter");
+check(await page.locator(".map .stop.cur").count() <= 1 && await page.locator(".map .stop .stars").count() === await page.locator(".map .stop").count(), "unit map: stars on every stop, at most one current");
+await page.locator(".map .stop").nth(2).click();
+await page.waitForTimeout(150);
+check(page.url().includes("#ch-"), "unit map: a stop opens its chapter");
+
+// --- read aloud: buttons, voices, automatic reading
+await page.goto(url + "#ch-fcirc");
+await page.waitForTimeout(150);
+check(await page.locator(".card .say").count() === 1, "every card has a read-aloud button");
+await page.evaluate("window.__said=[]");
+await page.click(".card .say");
+await page.waitForTimeout(50);
+let said = await page.evaluate("window.__said");
+check(said.length > 0 && said.every(x => /Hila/.test(x.voice)) && !said.some(x => /[A-Za-z]{4,}\)/.test(x.text)), "read-aloud: female voice by default, without the English in parentheses");
+await page.goto(url + "#settings");
+await page.waitForTimeout(100);
+await noSideways("#settings");
+{ const t = await smallTargets(); check(!t.length, "#settings: tap targets >= 44px " + JSON.stringify(t.slice(0, 4))); }
+await page.locator("input[name=voice][value=m]").check();
+await page.locator("#autoL").check();
+await page.locator("#autoQ").check();
+check(await page.evaluate("(s=>s.voice==='m'&&s.autoL===1&&s.autoQ===1)(JSON.parse(localStorage.getItem('mw-trainer-v1')).set)"), "settings: voice and automatic reading are saved");
+await page.evaluate("window.__said=[]");
+await page.goto(url + "#ch-fcirc");
+await page.waitForTimeout(150);
+said = await page.evaluate("window.__said");
+check(said.length > 0 && said.every(x => /Avri/.test(x.voice)), "automatic reading: a card reads itself in the chosen (male) voice");
+for (let i = 0; i < 40 && !(await page.locator(".opt:not([disabled])").count()); i++) await page.click("#fn");
+await page.evaluate("window.__said=[]");
+await page.click("#fn").catch(() => {});
+await page.goto(url + "#review");
+await page.waitForTimeout(100);
+await page.evaluate("window.__said=[]");
+await page.click("#mix");
+await page.waitForTimeout(100);
+said = await page.evaluate("window.__said");
+const qText = await page.innerText(".q");
+check(said.length > 0 && said.map(x => x.text).join(" ").includes(qText.replace(/\s*\([^)]*[A-Za-z][^)]*\)/g, "").slice(0, 12)), "automatic reading: a question reads itself with its answers");
+await page.evaluate("window.__said=[]");
+await page.locator(".opt").first().click();
+await page.waitForTimeout(50);
+said = await page.evaluate("window.__said");
+check(said.length > 0 && /נכון מאוד|לא בדיוק/.test(said[0].text) && await page.locator(".fb .stork").count() === 1, "after an answer: mascot feedback, read aloud");
+await page.goto(url + "#settings");
+await page.locator("input[name=voice][value=f]").check();
+await page.locator("#autoL").uncheck();
+await page.locator("#autoQ").uncheck();
 
 // --- quizzes and review
 await page.goto(url + "#review");
